@@ -1,8 +1,368 @@
 {
-  "updated_at": "2026-11-27T17:28:35.756883+00:00",
-  "as_of": "2026-11-27",
-  "count": 226,
+  "updated_at": "2026-11-28T16:11:58.601841+00:00",
+  "as_of": "2026-11-28",
+  "count": 229,
   "documents": [
+    {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the streaked horned lark (Eremophila alpestris strigata), a subspecies of grassland songbird from Oregon and Washington, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would maintain the species as a threatened species on the List of Endangered and Threatened Wildlife and continue to extend the Act's protections to the species.",
+      "document_number": "2026-24304",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24304.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BJ18"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Piebald Madtom",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the piebald madtom (Noturus gladiator), a fish species from Mississippi and Tennessee, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the piebald madtom. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the species.",
+      "document_number": "2026-24292",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24292/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24292.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH43"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Reportable Events and Certain Other Notification Requirements",
+      "type": "Proposed Rule",
+      "abstract": "The Pension Benefit Guaranty Corporation (PBGC) is proposing to simplify and clarify its regulation governing the active participant reduction reportable event. The proposed rule would waive notice for active participant reductions solely attributable to attrition, clarify the meaning of a \"single cause,\" and clarify that certain transactions where participants are expected to remain employed do not, by themselves, constitute a single cause under the regulation.",
+      "document_number": "2026-24270",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24270/reportable-events-and-certain-other-notification-requirements",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24270.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "PENSION BENEFIT GUARANTY CORPORATION",
+          "name": "Pension Benefit Guaranty Corporation",
+          "id": 405,
+          "url": "https://www.federalregister.gov/agencies/pension-benefit-guaranty-corporation",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/405",
+          "parent_id": null,
+          "slug": "pension-benefit-guaranty-corporation"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1212-AB65"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
+      "type": "Proposed Rule",
+      "abstract": "NMFS proposes 2027 and 2028 harvest specifications, apportionments, and Pacific halibut prohibited species catch (PSC) limits for the groundfish fishery of the Gulf of Alaska (GOA). This action is necessary to establish harvest limits for groundfish during the 2027 and 2028 fishing years and to accomplish the goals and objectives of the Fishery Management Plan for the Groundfish fisheries of the Gulf of Alaska (FMP). The 2027 harvest specifications supersede those previously set in the final 2026 and 2027 harvest specifications, and the 2028 harvest specifications will be superseded in early 2028 when the final 2028 and 2029 harvest specifications are published. The intended effect of this action is to conserve and manage the groundfish resources in the GOA in accordance with the Magnuson-Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act).",
+      "document_number": "2026-24248",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24248/fisheries-of-the-exclusive-economic-zone-off-alaska-gulf-of-alaska-2027-and-2028-harvest",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24248.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": "2026-12-30",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period",
+      "type": "Proposed Rule",
+      "abstract": "The FDIC is extending the public comment period on the proposed rule \"Large-Bank Deposit Insurance Determination Modernization,\" which was published in the Federal Register on November 4, 2026. The FDIC is extending the public comment period from January 4, 2027, to February 3, 2027, to provide interested parties with additional time to analyze the proposal and prepare comments.",
+      "document_number": "2026-24242",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24242/large-bank-deposit-insurance-determination-modernization-extension-of-comment-period",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24242.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+          "name": "Federal Deposit Insurance Corporation",
+          "id": 164,
+          "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+          "parent_id": null,
+          "slug": "federal-deposit-insurance-corporation"
+        }
+      ],
+      "comments_close_on": "2027-02-03",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3064-AG35"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
+      "type": "Proposed Rule",
+      "abstract": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
+      "document_number": "2026-24239",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24239.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Administration for Children and Families",
+          "name": "Children and Families Administration",
+          "id": 49,
+          "url": "https://www.federalregister.gov/agencies/children-and-families-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/49",
+          "parent_id": 221,
+          "slug": "children-and-families-administration"
+        }
+      ],
+      "comments_close_on": "2026-12-30",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0970-AD45"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With a Section 4(d) Rule for Blanding's Turtle",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Blanding's turtle (Emydoidea blandingii), a reptile species from 14 States in the midwestern and eastern regions of the United States and 3 Provinces in eastern Canada, as a threatened species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the Blanding's turtle. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the species. We find that designating critical habitat for this species is not prudent.",
+      "document_number": "2026-24221",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24221/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-a-section-4d-rule-for",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24221.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH36"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Cascade torrent salamander (Rhyacotriton cascadae), a species endemic to the western slope of the Cascade Range in Washington and Oregon, and the Columbia torrent salamander (Rhyacotriton kezeri), a species endemic to the Coast Range in Washington and Oregon, as threatened species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the Cascade torrent salamander and the Columbia torrent salamander. After a review of the best scientific and commercial data available, we find that listing these species is warranted. Accordingly, we propose to list the Cascade torrent salamander and Columbia torrent salamander as threatened species with a rule issued under section 4(d) of the Act (\"4(d) rule\"). If finalized as proposed, this rulemaking action would add these species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the two species. We find that designating critical habitat for this species is not determinable at this time.",
+      "document_number": "2026-24220",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24220/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24220.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH31"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Ferris's Copper",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Ferris's copper (Lycaena ferrisi), a butterfly species from Arizona, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12- month finding on a petition to list the Ferris's copper. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the species. We find that designating critical habitat for this species is not prudent.",
+      "document_number": "2026-24219",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24219/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24219.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH95"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tharp's Bluestar",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Tharp's bluestar (Amsonia tharpii), a plant species in New Mexico and Texas, as an endangered species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list Tharp's bluestar. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Plants and extend the Act's protections to the species.",
+      "document_number": "2026-24218",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24218/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tharps-bluestar",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24218.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH07"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
     {
       "title": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
       "type": "Proposed Rule",
@@ -38,7 +398,7 @@
         "1685-AA47"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "USCBP-2026-1058"
     },
     {
@@ -67,7 +427,7 @@
         "0560-AI70"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "USDA-2026-0001"
     },
     {
@@ -105,7 +465,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 0,
+      "comments_count": 3,
       "docket_id": "NHTSA-2026-2476"
     },
     {
@@ -137,7 +497,7 @@
         }
       ],
       "comments_close_on": "2027-01-11",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15285-0001",
       "effective_on": "2026-12-14",
       "regulation_id_numbers": [
         "2120-AA64"
@@ -181,7 +541,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 0,
+      "comments_count": 9,
       "docket_id": "FS-2018-0052"
     },
     {
@@ -219,7 +579,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-13833"
     },
     {
@@ -257,7 +617,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15286"
     },
     {
@@ -295,7 +655,7 @@
         "0648-BO32"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "NOAA-NMFS-2026-2938"
     },
     {
@@ -360,7 +720,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-13834"
     },
     {
@@ -398,7 +758,7 @@
         "1018-BI19"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FWS-R4-ES-2026-0892"
     },
     {
@@ -427,7 +787,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -456,7 +816,7 @@
         "2070-AB27"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OPPT-2026-9934"
     },
     {
@@ -485,7 +845,7 @@
         "2050-AH51"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OLEM-2026-2773"
     },
     {
@@ -512,7 +872,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-R03-OAR-2026-4951"
     },
     {
@@ -539,7 +899,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-R03-OAR-2018-0042"
     },
     {
@@ -562,12 +922,12 @@
         }
       ],
       "comments_close_on": "2026-12-28",
-      "comment_url": "http://www.regulations.gov/commenton/EPA_FRDOC_0001-33309",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R08-OAR-2026-4555-0001",
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
-      "docket_id": "EPA_FRDOC_0001"
+      "comments_count": 1,
+      "docket_id": "EPA-R08-OAR-2026-4555"
     },
     {
       "title": "Air Plan Approval; Texas; Attainment Plan for the Navarro County 2010 Sulfur Dioxide Primary National Ambient Air Quality Standard Nonattainment Area",
@@ -589,12 +949,12 @@
         }
       ],
       "comments_close_on": "2026-12-28",
-      "comment_url": "http://www.regulations.gov/commenton/EPA_FRDOC_0001-33311",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2024-0069-0001",
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
-      "docket_id": "EPA_FRDOC_0001"
+      "comments_count": 1,
+      "docket_id": "EPA-R06-OAR-2024-0069"
     },
     {
       "title": "Airworthiness Directives; The Boeing Company Airplanes",
@@ -922,7 +1282,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 43,
+      "comments_count": 55,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -1553,7 +1913,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2010,
+      "comments_count": 2126,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -2012,7 +2372,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 29,
+      "comments_count": 30,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -2167,7 +2527,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -2346,7 +2706,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 850,
+      "comments_count": 873,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -2377,33 +2737,6 @@
       "significant": null,
       "comments_count": 22,
       "docket_id": "VA-2026-VBA-0430"
-    },
-    {
-      "title": "Periodic Reporting",
-      "type": "Proposed Rule",
-      "abstract": "The Commission is acknowledging a recent Postal Service filing requesting the Commission initiate a rulemaking proceeding to consider changes to analytical principles relating to periodic reports. This document informs the public of the filing, invites public comment, and takes other administrative steps.",
-      "document_number": "2026-23363",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23363/periodic-reporting",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23363.pdf",
-      "publication_date": "2026-11-17",
-      "agencies": [
-        {
-          "raw_name": "POSTAL REGULATORY COMMISSION",
-          "name": "Postal Regulatory Commission",
-          "id": 409,
-          "url": "https://www.federalregister.gov/agencies/postal-regulatory-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/409",
-          "parent_id": null,
-          "slug": "postal-regulatory-commission"
-        }
-      ],
-      "comments_close_on": "2026-11-27",
-      "comment_url": null,
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": null
     },
     {
       "title": "Small Business Investment Company (SBIC) Leverage Availability",
@@ -2527,7 +2860,7 @@
         "3150-AL43"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "NRC-2025-0974"
     },
     {
@@ -2706,7 +3039,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 46,
+      "comments_count": 47,
       "docket_id": "NPS-2026-0265"
     },
     {
@@ -3113,7 +3446,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 164,
+      "comments_count": 166,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -3328,7 +3661,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 837,
+      "comments_count": 845,
       "docket_id": "FS-2026-0199"
     },
     {
@@ -3541,7 +3874,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 68,
+      "comments_count": 69,
       "docket_id": "FNA-2026-0628"
     },
     {
@@ -3579,7 +3912,7 @@
         "0584-AF10"
       ],
       "significant": true,
-      "comments_count": 4767,
+      "comments_count": 4825,
       "docket_id": "FNA-2026-0661"
     },
     {
@@ -3841,7 +4174,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 9835,
+      "comments_count": 10019,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -3879,7 +4212,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 14444,
+      "comments_count": 14546,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -3980,7 +4313,7 @@
         "0648-BN99"
       ],
       "significant": null,
-      "comments_count": 18379,
+      "comments_count": 19182,
       "docket_id": "NOAA-NMFS-2026-2410"
     },
     {
@@ -5296,7 +5629,7 @@
         "0970-AD49"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "ACF_FRDOC_0001"
     },
     {
@@ -5410,7 +5743,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 9733,
+      "comments_count": 9768,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -5437,7 +5770,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EPA-R04-OAR-2026-0034"
     },
     {
@@ -5464,7 +5797,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "EPA-R09-OAR-2026-7129"
     },
     {
@@ -5538,7 +5871,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 62,
+      "comments_count": 63,
       "docket_id": "COLC-2026-0100"
     },
     {
@@ -5618,109 +5951,6 @@
       "docket_id": "PHMSA-2025-0048"
     },
     {
-      "title": "Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone",
-      "type": "Proposed Rule",
-      "abstract": "The Coast Guard is proposing to amend the Southern California Firework Events for Los Angeles-Long Beach Captain of the Port Zone Annual Safety Zones. The Coast Guard proposes eight new events to be added, thirteen events to be updated, and two events removed. The safety zones are needed to protect waterways users and keep them clear of potentially harmful debris within the fallout zone. This proposed rulemaking would prohibit persons and vessels from being in the safety zone unless specifically authorized by the Captain of the Port Los Angeles-Long Beach. We invite your comments on this proposed rulemaking.",
-      "document_number": "2026-21918",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21918/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-27/pdf/2026-21918.pdf",
-      "publication_date": "2026-10-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": "2026-11-27",
-      "comment_url": "http://www.regulations.gov/commenton/USCG-2026-0941-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1625-AA00"
-      ],
-      "significant": false,
-      "comments_count": 5,
-      "docket_id": "USCG-2026-0941"
-    },
-    {
-      "title": "Special Conditions: Embraer S.A. Model ERJ 190-400 Airplane; Embraer Enhanced Takeoff System",
-      "type": "Proposed Rule",
-      "abstract": "This action proposes special conditions for the Embraer S.A. (Embraer) Model ERJ 190-400 series airplane. This airplane will have a novel or unusual design feature when compared to the state of technology envisioned in the airworthiness standards for transport category airplanes. This design feature is a functionality known as the Embraer Enhanced Takeoff System (E\\2\\TS). The applicable airworthiness regulations do not contain adequate or appropriate safety standards for this design feature. These proposed special conditions contain the additional safety standards that the Administrator considers necessary to establish a level of safety equivalent to that established by the existing airworthiness standards.",
-      "document_number": "2026-21907",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21907/special-conditions-embraer-sa-model-erj-190-400-airplane-embraer-enhanced-takeoff-system",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-27/pdf/2026-21907.pdf",
-      "publication_date": "2026-10-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-11-27",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-10627-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 6,
-      "docket_id": "FAA-2026-10627"
-    },
-    {
-      "title": "Patient Protection and Affordable Care Act, Exchange Pre-Eligibility Verification",
-      "type": "Proposed Rule",
-      "abstract": "This proposed rule would implement new requirements specified under the Working Families Tax Cut (WFTC) legislation related to Exchange eligibility and verification. This proposed rule contains related updates to provisions affecting inconsistency periods, inconsistency verification procedures, annual eligibility redeterminations and eligibility redeterminations during the plan year, as well as expanding enrollment methods during the verification process and establishing new coverage effective dates.",
-      "document_number": "2026-21891",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21891/patient-protection-and-affordable-care-act-exchange-pre-eligibility-verification",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-27/pdf/2026-21891.pdf",
-      "publication_date": "2026-10-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        }
-      ],
-      "comments_close_on": "2026-11-27",
-      "comment_url": "http://www.regulations.gov/commenton/CMS-2026-3367-0002",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0938-AW03"
-      ],
-      "significant": null,
-      "comments_count": 107,
-      "docket_id": "CMS-2026-3367"
-    },
-    {
       "title": "Airworthiness Directives; Airbus Helicopters",
       "type": "Rule",
       "abstract": "The FAA is adopting a new airworthiness directive (AD) for all Airbus Helicopters Model AS350B2, AS350B3, AS355N, AS355NP, and EC130B4 helicopters. This AD was prompted by a report of a release of the load on the cargo hook without manual release initiation by the pilot. This AD requires inspecting the load dropping control system, inspecting the manual release lever for free play, and, depending on the results, performing corrective actions. The FAA is issuing this AD to address the unsafe condition on these products.",
@@ -5797,44 +6027,6 @@
       "docket_id": "FAA-2026-11815"
     },
     {
-      "title": "Airworthiness Directives; CFM International, S.A. Engines",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all CFM International, S.A. (CFM) Model CFM56-7B engines. This proposed AD was prompted by an event involving a CFM Model CFM56-7B26/3 engine where a fan blade separated and resulted in an engine in-flight shutdown (IFSD) with debris penetrating the fuselage, which caused a loss of pressurization and prompted an emergency descent. This proposed AD would require a visual inspection of the fan blades for findings considered not serviceable and, depending on the results of the inspection, replacement with a serviceable part and additional fan blade inspections. This proposed AD would also require sending the inspection results to CFM if any finding considered not serviceable is found. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-21852",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21852/airworthiness-directives-cfm-international-sa-engines",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-27/pdf/2026-21852.pdf",
-      "publication_date": "2026-10-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-11-27",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11817-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 19,
-      "docket_id": "FAA-2026-11817"
-    },
-    {
       "title": "Outbound Investment Security Program Regulations",
       "type": "Proposed Rule",
       "abstract": "This proposed rule sets forth regulations that would implement Subtitle C of the Comprehensive Outbound Investment National Security Act, which is codified at Title VIII of the Defense Production Act. The proposed rule would require United States persons to provide notification to the U.S. Department of the Treasury regarding certain transactions involving foreign persons that are engaged in notifiable technologies; and prohibit United States persons from engaging in certain other transactions involving foreign persons that are engaged in prohibited technologies. Where consistent with Title VIII, the proposed rule incorporates certain definitions and concepts from the current regulations governing the Outbound Investment Security Program. The proposed rule also would add applicability dates to the regulations, such that those regulations would continue to apply to activities that occurred within the relevant timeframe.",
@@ -5869,7 +6061,7 @@
         "1505-AC94"
       ],
       "significant": null,
-      "comments_count": 53,
+      "comments_count": 55,
       "docket_id": "TREAS-DO-2026-0595"
     },
     {
@@ -6236,7 +6428,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 34,
+      "comments_count": 36,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -6681,7 +6873,7 @@
         "1545-BS15"
       ],
       "significant": null,
-      "comments_count": 34,
+      "comments_count": 38,
       "docket_id": "IRS-2026-1420"
     },
     {
@@ -6924,44 +7116,6 @@
       "docket_id": "CFTC-2026-2179"
     },
     {
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Model H160-B helicopters. This proposed AD was prompted by a report of the inability to operate the jettisoning function of a window due to a blocked jettisoning mechanism. This proposed AD would require removing the jettisonable windows, cleaning the ropes of the jettisonable windows, and performing an operational test of the windows jettison systems. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-20885",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/13/2026-20885/airworthiness-directives-airbus-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-13/pdf/2026-20885.pdf",
-      "publication_date": "2026-10-13",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-11-27",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11806-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 5,
-      "docket_id": "FAA-2026-11806"
-    },
-    {
       "title": "Advance Traveler Information for Rail",
       "type": "Proposed Rule",
       "abstract": "U.S. Customs and Border Protection (CBP) is proposing to require rail carriers to transmit advance electronic traveler information to CBP for any individual (crew and passengers) who is arriving in or departing from the United States on board a train. The rail carrier also would be required to transmit an advance notice of arrival or departure, as applicable, for the train. This rule would enhance security while facilitating legitimate international travel on board trains.",
@@ -6998,44 +7152,6 @@
       "significant": true,
       "comments_count": 10,
       "docket_id": "USCBP-2026-0992"
-    },
-    {
-      "title": "Airworthiness Directives; Elixir Aircraft",
-      "type": "Rule",
-      "abstract": "The FAA is adopting a new airworthiness directive (AD) for all Elixir Aircraft Model Elixir airplanes. This AD was prompted by a fatal accident on a Model Elixir airplane during a production flight. The cause of the accident is still under investigation. This AD prohibits operation until approved inspection or modification procedures are identified, accomplished, and incorporated. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-20818",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/13/2026-20818/airworthiness-directives-elixir-aircraft",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-13/pdf/2026-20818.pdf",
-      "publication_date": "2026-10-13",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-11-27",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11804-0001",
-      "effective_on": "2026-10-14",
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 2,
-      "docket_id": "FAA-2026-11804"
     },
     {
       "title": "Low-Value Shipments",
@@ -7110,7 +7226,7 @@
         "0938-AV89"
       ],
       "significant": null,
-      "comments_count": 543,
+      "comments_count": 553,
       "docket_id": "CMS-2026-3235"
     },
     {
@@ -7289,7 +7405,7 @@
         "1545-BR97"
       ],
       "significant": null,
-      "comments_count": 29047,
+      "comments_count": 29157,
       "docket_id": "IRS-2026-1354"
     },
     {
@@ -7356,7 +7472,7 @@
         "3084-AB90"
       ],
       "significant": null,
-      "comments_count": 242,
+      "comments_count": 251,
       "docket_id": "FTC-2026-1552"
     },
     {
@@ -7537,7 +7653,7 @@
         "1545-BR91"
       ],
       "significant": null,
-      "comments_count": 149,
+      "comments_count": 153,
       "docket_id": "IRS-2026-1321"
     },
     {
@@ -7566,7 +7682,7 @@
         "1505-AC97"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "TREAS-DO-2026-0562"
     },
     {
@@ -7662,7 +7778,7 @@
         "0910-AJ27"
       ],
       "significant": null,
-      "comments_count": 4938,
+      "comments_count": 5000,
       "docket_id": "FDA-2026-N-5347"
     },
     {
@@ -7700,7 +7816,7 @@
         "0910-AJ27"
       ],
       "significant": null,
-      "comments_count": 413,
+      "comments_count": 416,
       "docket_id": "FDA-2026-N-5347"
     },
     {
@@ -7765,7 +7881,7 @@
         "1685-AA47"
       ],
       "significant": null,
-      "comments_count": 111,
+      "comments_count": 112,
       "docket_id": "USCBP-2026-1058"
     },
     {
@@ -7803,7 +7919,7 @@
         "0910-AJ02"
       ],
       "significant": true,
-      "comments_count": 1340,
+      "comments_count": 1351,
       "docket_id": "FDA-2025-N-3262"
     }
   ]

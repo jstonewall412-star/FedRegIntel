@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-27T17:28:35.756883+00:00",
-  "count": 413,
+  "updated_at": "2026-11-28T16:11:58.601841+00:00",
+  "count": 422,
   "documents": {
     "2026-11545": {
       "title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
@@ -2439,7 +2439,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": true,
-      "comments_count": 1340,
+      "comments_count": 1351,
       "docket_id": "FDA-2025-N-3262"
     },
     "2026-16313": {
@@ -4926,7 +4926,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 111,
+      "comments_count": 112,
       "docket_id": "USCBP-2026-1058"
     },
     "2026-17939": {
@@ -5948,7 +5948,7 @@
       "significant": false,
       "comments_count": 57,
       "docket_id": "FAA-2026-10991",
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-18828": {
       "title": "Shared Certificates and Pooled Hiring Actions",
@@ -6046,7 +6046,7 @@
       "significant": false,
       "comments_count": 1,
       "docket_id": "FAA-2026-11287",
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-18914": {
       "title": "International Traffic in Arms Regulations: Modification of Civil Aircraft To Incorporate Aircraft Survivability Equipment",
@@ -6598,7 +6598,7 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": null,
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-19260": {
       "title": "Rescission of Rule 14a-8's Federal Regulation of Shareholder Proposals and Amendments to Rule 14a-4",
@@ -6629,7 +6629,7 @@
       "significant": true,
       "comments_count": 0,
       "docket_id": null,
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-19290": {
       "title": "Privacy Act Regulations",
@@ -6859,7 +6859,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 413,
+      "comments_count": 416,
       "docket_id": "FDA-2026-N-5347"
     },
     "2026-19350": {
@@ -6898,7 +6898,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 4938,
+      "comments_count": 5000,
       "docket_id": "FDA-2026-N-5347"
     },
     "2026-19361": {
@@ -7183,7 +7183,7 @@
       "significant": null,
       "comments_count": 728,
       "docket_id": "SBA-2026-0199",
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-19568": {
       "title": "Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight",
@@ -7575,7 +7575,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "TREAS-DO-2026-0562"
     },
     "2026-20027": {
@@ -7614,7 +7614,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 149,
+      "comments_count": 153,
       "docket_id": "IRS-2026-1321"
     },
     "2026-20038": {
@@ -7875,7 +7875,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 242,
+      "comments_count": 251,
       "docket_id": "FTC-2026-1552"
     },
     "2026-20169": {
@@ -8020,7 +8020,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 29047,
+      "comments_count": 29157,
       "docket_id": "IRS-2026-1354"
     },
     "2026-20296": {
@@ -8842,7 +8842,7 @@
         "0938-AV89"
       ],
       "significant": null,
-      "comments_count": 543,
+      "comments_count": 553,
       "docket_id": "CMS-2026-3235",
       "first_seen": "2026-10-08"
     },
@@ -9110,7 +9110,7 @@
       "comments_count": 1105,
       "docket_id": "USCIS-2026-0529",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-20956": {
       "title": "Removing 30-Day Refugee Termination Notice",
@@ -9171,7 +9171,7 @@
       "comments_count": 6,
       "docket_id": "EPA-HQ-OPPT-2026-7327",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-20979": {
       "title": "Food Additives Permitted in Feed and Drinking Water of Animals; Chromium Propionate",
@@ -9306,7 +9306,7 @@
       "comments_count": 2,
       "docket_id": "ACF-2026-0826",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-21030": {
       "title": "AP1000 Design Certification Renewal",
@@ -9367,7 +9367,7 @@
       "comments_count": 6,
       "docket_id": "NRC-2026-2377",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-11-21"
+      "final_checked": "2026-11-28"
     },
     "2026-21037": {
       "title": "Investment Company Cross Trading",
@@ -9434,7 +9434,7 @@
         "1545-BS15"
       ],
       "significant": null,
-      "comments_count": 34,
+      "comments_count": 38,
       "docket_id": "IRS-2026-1420",
       "first_seen": "2026-10-25"
     },
@@ -10091,7 +10091,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 34,
+      "comments_count": 36,
       "docket_id": "CMS-2026-3533",
       "first_seen": "2026-10-25"
     },
@@ -10650,7 +10650,7 @@
         "1505-AC94"
       ],
       "significant": null,
-      "comments_count": 53,
+      "comments_count": 55,
       "docket_id": "TREAS-DO-2026-0595",
       "first_seen": "2026-10-25"
     },
@@ -10778,7 +10778,8 @@
       "significant": null,
       "comments_count": 107,
       "docket_id": "CMS-2026-3367",
-      "first_seen": "2026-10-27"
+      "first_seen": "2026-10-27",
+      "final_checked": "2026-11-28"
     },
     "2026-21907": {
       "title": "Special Conditions: Embraer S.A. Model ERJ 190-400 Airplane; Embraer Enhanced Takeoff System",
@@ -10889,7 +10890,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 62,
+      "comments_count": 63,
       "docket_id": "COLC-2026-0100",
       "first_seen": "2026-10-28"
     },
@@ -10919,7 +10920,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 9733,
+      "comments_count": 9768,
       "docket_id": "EPA-HQ-OAR-2025-0163",
       "first_seen": "2026-10-29"
     },
@@ -11046,7 +11047,7 @@
         "0970-AD49"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "ACF_FRDOC_0001",
       "first_seen": "2026-10-29"
     },
@@ -11809,7 +11810,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 14444,
+      "comments_count": 14546,
       "docket_id": "CMS-2026-3631",
       "first_seen": "2026-11-10"
     },
@@ -11848,7 +11849,7 @@
         "0648-BN99"
       ],
       "significant": null,
-      "comments_count": 18379,
+      "comments_count": 19182,
       "docket_id": "NOAA-NMFS-2026-2410",
       "first_seen": "2026-11-09"
     },
@@ -11952,7 +11953,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 9835,
+      "comments_count": 10019,
       "docket_id": "BLM-2026-0298",
       "first_seen": "2026-11-10"
     },
@@ -12104,7 +12105,7 @@
         "0584-AF10"
       ],
       "significant": true,
-      "comments_count": 4767,
+      "comments_count": 4825,
       "docket_id": "FNA-2026-0661",
       "first_seen": "2026-11-10"
     },
@@ -12143,7 +12144,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 68,
+      "comments_count": 69,
       "docket_id": "FNA-2026-0628",
       "first_seen": "2026-11-10"
     },
@@ -12334,7 +12335,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 837,
+      "comments_count": 845,
       "docket_id": "FS-2026-0199",
       "first_seen": "2026-11-11"
     },
@@ -12477,7 +12478,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 164,
+      "comments_count": 166,
       "docket_id": "APHIS-2026-0067",
       "first_seen": "2026-11-13"
     },
@@ -12594,7 +12595,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 46,
+      "comments_count": 47,
       "docket_id": "NPS-2026-0265",
       "first_seen": "2026-11-14"
     },
@@ -12663,7 +12664,7 @@
         "3150-AL43"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "NRC-2025-0974",
       "first_seen": "2026-11-17"
     },
@@ -12859,7 +12860,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 850,
+      "comments_count": 873,
       "docket_id": "ETA-2026-0133",
       "first_seen": "2026-11-17"
     },
@@ -12965,7 +12966,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "NOAA-NMFS-2026-2014",
       "first_seen": "2026-11-18"
     },
@@ -13007,7 +13008,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 29,
+      "comments_count": 30,
       "docket_id": "CMS-2026-0826",
       "first_seen": "2026-11-19"
     },
@@ -13279,7 +13280,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2010,
+      "comments_count": 2126,
       "docket_id": "FWS-R8-ES-2026-2938",
       "first_seen": "2026-11-20"
     },
@@ -13616,7 +13617,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 43,
+      "comments_count": 55,
       "docket_id": "CMS-2026-3533",
       "first_seen": "2026-11-25"
     },
@@ -13789,7 +13790,7 @@
         "2050-AH51"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OLEM-2026-2773",
       "first_seen": "2026-11-26"
     },
@@ -13819,7 +13820,7 @@
         "2070-AB27"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OPPT-2026-9934",
       "first_seen": "2026-11-26"
     },
@@ -13849,7 +13850,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OLEM-2024-0124",
       "first_seen": "2026-11-26"
     },
@@ -13888,7 +13889,7 @@
         "1018-BI19"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FWS-R4-ES-2026-0892",
       "first_seen": "2026-11-26"
     },
@@ -13955,7 +13956,7 @@
         "0648-BO32"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "NOAA-NMFS-2026-2938",
       "first_seen": "2026-11-26"
     },
@@ -13994,7 +13995,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 0,
+      "comments_count": 9,
       "docket_id": "FS-2018-0052",
       "first_seen": "2026-11-26"
     },
@@ -14033,7 +14034,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 0,
+      "comments_count": 3,
       "docket_id": "NHTSA-2026-2476",
       "first_seen": "2026-11-26"
     },
@@ -14063,7 +14064,7 @@
         "0560-AI70"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "USDA-2026-0001",
       "first_seen": "2026-11-26"
     },
@@ -14102,9 +14103,342 @@
         "1685-AA47"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "USCBP-2026-1058",
       "first_seen": "2026-11-26"
+    },
+    "2026-24218": {
+      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tharp's Bluestar",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Tharp's bluestar (Amsonia tharpii), a plant species in New Mexico and Texas, as an endangered species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list Tharp's bluestar. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Plants and extend the Act's protections to the species.",
+      "document_number": "2026-24218",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24218/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tharps-bluestar",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24218.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH07"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24219": {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Ferris's Copper",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Ferris's copper (Lycaena ferrisi), a butterfly species from Arizona, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12- month finding on a petition to list the Ferris's copper. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the species. We find that designating critical habitat for this species is not prudent.",
+      "document_number": "2026-24219",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24219/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24219.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH95"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24220": {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Cascade torrent salamander (Rhyacotriton cascadae), a species endemic to the western slope of the Cascade Range in Washington and Oregon, and the Columbia torrent salamander (Rhyacotriton kezeri), a species endemic to the Coast Range in Washington and Oregon, as threatened species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the Cascade torrent salamander and the Columbia torrent salamander. After a review of the best scientific and commercial data available, we find that listing these species is warranted. Accordingly, we propose to list the Cascade torrent salamander and Columbia torrent salamander as threatened species with a rule issued under section 4(d) of the Act (\"4(d) rule\"). If finalized as proposed, this rulemaking action would add these species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the two species. We find that designating critical habitat for this species is not determinable at this time.",
+      "document_number": "2026-24220",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24220/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24220.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH31"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24221": {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With a Section 4(d) Rule for Blanding's Turtle",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Blanding's turtle (Emydoidea blandingii), a reptile species from 14 States in the midwestern and eastern regions of the United States and 3 Provinces in eastern Canada, as a threatened species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the Blanding's turtle. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the species. We find that designating critical habitat for this species is not prudent.",
+      "document_number": "2026-24221",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24221/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-a-section-4d-rule-for",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24221.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH36"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24239": {
+      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
+      "type": "Proposed Rule",
+      "abstract": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
+      "document_number": "2026-24239",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24239.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Administration for Children and Families",
+          "name": "Children and Families Administration",
+          "id": 49,
+          "url": "https://www.federalregister.gov/agencies/children-and-families-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/49",
+          "parent_id": 221,
+          "slug": "children-and-families-administration"
+        }
+      ],
+      "comments_close_on": "2026-12-30",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0970-AD45"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24242": {
+      "title": "Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period",
+      "type": "Proposed Rule",
+      "abstract": "The FDIC is extending the public comment period on the proposed rule \"Large-Bank Deposit Insurance Determination Modernization,\" which was published in the Federal Register on November 4, 2026. The FDIC is extending the public comment period from January 4, 2027, to February 3, 2027, to provide interested parties with additional time to analyze the proposal and prepare comments.",
+      "document_number": "2026-24242",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24242/large-bank-deposit-insurance-determination-modernization-extension-of-comment-period",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24242.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+          "name": "Federal Deposit Insurance Corporation",
+          "id": 164,
+          "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+          "parent_id": null,
+          "slug": "federal-deposit-insurance-corporation"
+        }
+      ],
+      "comments_close_on": "2027-02-03",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3064-AG35"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24270": {
+      "title": "Reportable Events and Certain Other Notification Requirements",
+      "type": "Proposed Rule",
+      "abstract": "The Pension Benefit Guaranty Corporation (PBGC) is proposing to simplify and clarify its regulation governing the active participant reduction reportable event. The proposed rule would waive notice for active participant reductions solely attributable to attrition, clarify the meaning of a \"single cause,\" and clarify that certain transactions where participants are expected to remain employed do not, by themselves, constitute a single cause under the regulation.",
+      "document_number": "2026-24270",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24270/reportable-events-and-certain-other-notification-requirements",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24270.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "PENSION BENEFIT GUARANTY CORPORATION",
+          "name": "Pension Benefit Guaranty Corporation",
+          "id": 405,
+          "url": "https://www.federalregister.gov/agencies/pension-benefit-guaranty-corporation",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/405",
+          "parent_id": null,
+          "slug": "pension-benefit-guaranty-corporation"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1212-AB65"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24292": {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Piebald Madtom",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the piebald madtom (Noturus gladiator), a fish species from Mississippi and Tennessee, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the piebald madtom. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the species.",
+      "document_number": "2026-24292",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24292/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24292.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BH43"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
+    },
+    "2026-24304": {
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+      "type": "Proposed Rule",
+      "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the streaked horned lark (Eremophila alpestris strigata), a subspecies of grassland songbird from Oregon and Washington, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would maintain the species as a threatened species on the List of Endangered and Threatened Wildlife and continue to extend the Act's protections to the species.",
+      "document_number": "2026-24304",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24304.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Fish and Wildlife Service",
+          "name": "Fish and Wildlife Service",
+          "id": 197,
+          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
+          "parent_id": 253,
+          "slug": "fish-and-wildlife-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1018-BJ18"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-11-28"
     },
     "C1-2026-20360": {
       "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
