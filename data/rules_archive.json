@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T08:34:58.471283+00:00",
-  "count": 424,
+  "updated_at": "2026-12-03T09:04:53.406695+00:00",
+  "count": 426,
   "documents": {
     "2026-11545": {
       "title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
@@ -2445,7 +2445,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": true,
-      "comments_count": 1392,
+      "comments_count": 1401,
       "docket_id": "FDA-2025-N-3262"
     },
     "2026-16313": {
@@ -5788,7 +5788,7 @@
       "significant": null,
       "comments_count": 28819,
       "docket_id": "USCIS-2026-0364",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-18648": {
       "title": "Special Areas; Roadless Area Conservation",
@@ -5828,7 +5828,7 @@
       "significant": true,
       "comments_count": 15936,
       "docket_id": "FS-2025-0001",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-18755": {
       "title": "Clean Data Determination; 1997 8-Hour Ozone Standards; California; Sacramento Metro Area",
@@ -6262,7 +6262,7 @@
       "significant": null,
       "comments_count": 7,
       "docket_id": "FAR-2026-0010",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19159": {
       "title": "Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 9, 27, and 47",
@@ -6329,7 +6329,7 @@
       "significant": null,
       "comments_count": 7,
       "docket_id": "FAR-2026-0011",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19160": {
       "title": "Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 16, 17, and 35",
@@ -6396,7 +6396,7 @@
       "significant": null,
       "comments_count": 13,
       "docket_id": "FAR-2026-0006",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19162": {
       "title": "Federal Acquisition Regulation: Revolutionary FAR Overhaul Parts 8, 12, 13, 15, 38, 44, and 51",
@@ -6463,7 +6463,7 @@
       "significant": null,
       "comments_count": 26,
       "docket_id": "FAR-2026-0003",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19182": {
       "title": "Coral, Coral Reefs, and Live/Hardbottom Habitats of the South Atlantic and the Shrimp Fishery of the South Atlantic Region; Amendments 11/12",
@@ -6503,7 +6503,7 @@
       "significant": false,
       "comments_count": 537,
       "docket_id": "NOAA-NMFS-2026-1750",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19222": {
       "title": "Employment in the Excepted Service",
@@ -6534,7 +6534,7 @@
       "significant": true,
       "comments_count": 19,
       "docket_id": "OPM-2026-0166",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-19254": {
       "title": "Great Lakes Pilotage Rates-2027 Annual Review and Revisions to Methodology",
@@ -6574,7 +6574,7 @@
       "significant": null,
       "comments_count": 2,
       "docket_id": "USCG-2026-0049",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19259": {
       "title": "Proxy Solicitation Modernization",
@@ -6664,7 +6664,7 @@
         "3038-AF26"
       ],
       "first_seen": "2026-09-01",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19308": {
       "title": "Merger Transactions",
@@ -6757,7 +6757,7 @@
       "significant": null,
       "comments_count": 4,
       "docket_id": "GSA-GSAR-2026-0563",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-19332": {
       "title": "Revisions to the Office of Hearings and Appeals Procedural Regulations for the DOE Contractor Employee Protection Program",
@@ -6788,7 +6788,7 @@
       "significant": false,
       "comments_count": 1,
       "docket_id": "DOE-HQ-2026-0496",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-19346": {
       "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; Amendment 38; 2027-28 Biennial Specifications and Management Measures",
@@ -6828,7 +6828,13 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": "NOAA-NMFS-2026-1354",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03",
+      "final_rule": {
+        "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; Amendment 38; 2027-28 Biennial Specifications and Management Measures",
+        "document_number": "2026-24262",
+        "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
+        "publication_date": "2026-11-30"
+      }
     },
     "2026-19349": {
       "title": "Nonclinical Testing Terminology",
@@ -6905,7 +6911,7 @@
       ],
       "first_seen": "2026-10-03",
       "significant": null,
-      "comments_count": 5127,
+      "comments_count": 5155,
       "docket_id": "FDA-2026-N-5347"
     },
     "2026-19361": {
@@ -7014,7 +7020,7 @@
       "significant": false,
       "comments_count": 1,
       "docket_id": "NHTSA-2023-0031",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-19400": {
       "title": "Schedules of Controlled Substances: Placement of 4-Hydroxy-N,N-Diisopropyltryptamine (4-OH-DiPT), 5-Methoxy-alpha-Methyltryptamine (5-MeO-AMT), 5-Methoxy-N-Methyl-N-Isopropyltryptamine (5-MeO-MiPT), 5-Methoxy-N,N-Diethyltryptamine (5-MeO-DET), and N,N-Diisopropyltryptamine (DiPT) Into Schedule I",
@@ -7221,7 +7227,7 @@
       "significant": null,
       "comments_count": 51,
       "docket_id": "NRC-2025-1138",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-19579": {
       "title": "Substantial Product Hazard List: Amendments to Requirements for Window Covering Cords",
@@ -7366,7 +7372,7 @@
       "significant": null,
       "comments_count": 14,
       "docket_id": "ATF-2026-0364",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19692": {
       "title": "Revising Requirements and Exceptions for Storing Explosives",
@@ -7406,7 +7412,7 @@
       "significant": null,
       "comments_count": 10,
       "docket_id": "ATF-2026-0365",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-19710": {
       "title": "Modernization of Regulations Under 9 CFR Parts 101-118 and 123-124; Extension of Comment Period",
@@ -8068,7 +8074,7 @@
       "significant": false,
       "comments_count": 0,
       "docket_id": "CPSC_FRDOC_0001",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20317": {
       "title": "General Services Administration Acquisition Regulation; GSAR Implementation of Executive Order 14275, Acquisition of Utility Services",
@@ -8099,7 +8105,7 @@
       "significant": null,
       "comments_count": 4,
       "docket_id": "GSA-GSAR-2026-0595",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20328": {
       "title": "Decennial Census of the Population of Americans; Proposed Residence Criteria and Proposed Regulations for Demographic Questions; Extension of Comment Period",
@@ -8139,7 +8145,7 @@
       "significant": null,
       "comments_count": null,
       "docket_id": "USBC_FRDOC_0001",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20329": {
       "title": "Reforming Federal Reporting and Assessments in Child Welfare",
@@ -8179,7 +8185,7 @@
       "significant": null,
       "comments_count": 170,
       "docket_id": "ACF-2026-0562",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20335": {
       "title": "Exemptions From Materials Licensing",
@@ -8210,7 +8216,7 @@
       "significant": null,
       "comments_count": 739,
       "docket_id": "NRC-2025-1568",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20336": {
       "title": "Exemptions From Materials Licensing",
@@ -8347,7 +8353,7 @@
       "significant": null,
       "comments_count": 6,
       "docket_id": "FINCEN-2026-0265",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20372": {
       "title": "Amendment of Domestic Very High Frequency Omnidirectional Range (VOR) Federal Airways V-16, V-184, and Revocation of V-284 and V-577; Eastern United States",
@@ -8455,7 +8461,7 @@
       "significant": null,
       "comments_count": 4,
       "docket_id": "FAA-2026-9934",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20387": {
       "title": "Digital Modernization for Licensing Electronic Application Submissions",
@@ -8495,7 +8501,7 @@
       "significant": null,
       "comments_count": 8,
       "docket_id": "FAA-2026-9935",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20388": {
       "title": "Streamlining Flight Safety Analysis Methodology Means of Compliance",
@@ -8535,7 +8541,7 @@
       "significant": null,
       "comments_count": 6,
       "docket_id": "FAA-2026-9936",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20391": {
       "title": "Lightning Hazard Mitigation Burden-Reducing Exception",
@@ -8575,7 +8581,7 @@
       "significant": null,
       "comments_count": 5,
       "docket_id": "FAA-2026-9940",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20392": {
       "title": "Overpressure Blast Effects Analysis Burden Reducing Clarification",
@@ -8615,7 +8621,7 @@
       "significant": null,
       "comments_count": 6,
       "docket_id": "FAA-2026-9941",
-      "final_checked": "2026-11-26"
+      "final_checked": "2026-12-03"
     },
     "2026-20466": {
       "title": "Adviser and Regulated Fund Custody Rules; Crypto Custody Rules",
@@ -8858,7 +8864,7 @@
         "0938-AV89"
       ],
       "significant": null,
-      "comments_count": 616,
+      "comments_count": 668,
       "docket_id": "CMS-2026-3235",
       "first_seen": "2026-10-08"
     },
@@ -8897,7 +8903,7 @@
         "1685-AA38"
       ],
       "significant": null,
-      "comments_count": 224,
+      "comments_count": 4640,
       "docket_id": "USCBP-2026-0298",
       "first_seen": "2026-10-08"
     },
@@ -9063,7 +9069,7 @@
         "1651-AB60"
       ],
       "significant": true,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "USCBP-2026-0992",
       "first_seen": "2026-10-25"
     },
@@ -9093,7 +9099,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 39,
+      "comments_count": 40,
       "docket_id": "CFTC-2026-2179",
       "first_seen": "2026-10-25"
     },
@@ -9761,7 +9767,7 @@
         "2060-AX09"
       ],
       "significant": null,
-      "comments_count": 386,
+      "comments_count": 408,
       "docket_id": "EPA-HQ-OAR-2024-0505",
       "first_seen": "2026-10-25"
     },
@@ -9803,7 +9809,7 @@
       "comments_count": 4,
       "docket_id": "NOAA-NMFS-2026-2146",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-11-25"
+      "final_checked": "2026-12-03"
     },
     "2026-21260": {
       "title": "Television Broadcasting Services Des Moines, Iowa",
@@ -10108,7 +10114,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 54,
+      "comments_count": 57,
       "docket_id": "CMS-2026-3533",
       "first_seen": "2026-10-25"
     },
@@ -10360,7 +10366,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "EPA-HQ-OW-2026-0496",
       "first_seen": "2026-10-25"
     },
@@ -10427,7 +10433,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 46,
+      "comments_count": 49,
       "docket_id": "FNA-2026-0496",
       "first_seen": "2026-10-25"
     },
@@ -10667,7 +10673,7 @@
         "1505-AC94"
       ],
       "significant": null,
-      "comments_count": 71,
+      "comments_count": 81,
       "docket_id": "TREAS-DO-2026-0595",
       "first_seen": "2026-10-25"
     },
@@ -10907,7 +10913,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 71,
+      "comments_count": 74,
       "docket_id": "COLC-2026-0100",
       "first_seen": "2026-10-28"
     },
@@ -10937,7 +10943,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 9922,
+      "comments_count": 9957,
       "docket_id": "EPA-HQ-OAR-2025-0163",
       "first_seen": "2026-10-29"
     },
@@ -11201,7 +11207,8 @@
       "significant": false,
       "comments_count": 11,
       "docket_id": "EPA-HQ-OPPT-2026-5974",
-      "first_seen": "2026-10-31"
+      "first_seen": "2026-10-31",
+      "final_checked": "2026-12-03"
     },
     "2026-22337": {
       "title": "Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices",
@@ -11460,7 +11467,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EPA-R09-OAR-2026-8252",
       "first_seen": "2026-11-05"
     },
@@ -11488,7 +11495,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 62,
+      "comments_count": 65,
       "docket_id": "ED-2026-OS-3169",
       "first_seen": "2026-11-05"
     },
@@ -11594,7 +11601,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FNA-2026-0595",
       "first_seen": "2026-11-06"
     },
@@ -11672,7 +11679,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "CMS-2026-2344",
       "first_seen": "2026-11-07"
     },
@@ -11789,7 +11796,7 @@
         "2120-AM33"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-9942",
       "first_seen": "2026-11-09"
     },
@@ -11828,7 +11835,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 15932,
+      "comments_count": 16152,
       "docket_id": "CMS-2026-3631",
       "first_seen": "2026-11-10"
     },
@@ -11867,7 +11874,7 @@
         "0648-BN99"
       ],
       "significant": null,
-      "comments_count": 21743,
+      "comments_count": 22259,
       "docket_id": "NOAA-NMFS-2026-2410",
       "first_seen": "2026-11-09"
     },
@@ -11971,7 +11978,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 12285,
+      "comments_count": 12439,
       "docket_id": "BLM-2026-0298",
       "first_seen": "2026-11-10"
     },
@@ -12084,7 +12091,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 37,
+      "comments_count": 40,
       "docket_id": "ETA-2026-0100",
       "first_seen": "2026-11-10"
     },
@@ -12162,7 +12169,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 86,
+      "comments_count": 100,
       "docket_id": "FNA-2026-0628",
       "first_seen": "2026-11-10"
     },
@@ -12353,7 +12360,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 878,
+      "comments_count": 885,
       "docket_id": "FS-2026-0199",
       "first_seen": "2026-11-11"
     },
@@ -12457,7 +12464,7 @@
       "effective_on": "2026-11-12",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "DEA-2026-2080",
       "first_seen": "2026-11-11"
     },
@@ -12496,7 +12503,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 176,
+      "comments_count": 177,
       "docket_id": "APHIS-2026-0067",
       "first_seen": "2026-11-13"
     },
@@ -12544,7 +12551,7 @@
         "1082-AA05"
       ],
       "significant": null,
-      "comments_count": 17,
+      "comments_count": 18,
       "docket_id": "BSEE-2026-0133",
       "first_seen": "2026-11-13"
     },
@@ -12613,7 +12620,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 58,
+      "comments_count": 60,
       "docket_id": "NPS-2026-0265",
       "first_seen": "2026-11-14"
     },
@@ -12878,7 +12885,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 913,
+      "comments_count": 929,
       "docket_id": "ETA-2026-0133",
       "first_seen": "2026-11-17"
     },
@@ -12984,7 +12991,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 10,
       "docket_id": "NOAA-NMFS-2026-2014",
       "first_seen": "2026-11-18"
     },
@@ -13026,7 +13033,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 35,
+      "comments_count": 36,
       "docket_id": "CMS-2026-0826",
       "first_seen": "2026-11-19"
     },
@@ -13102,7 +13109,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "BIS-2026-0628",
       "first_seen": "2026-11-20"
     },
@@ -13201,7 +13208,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 21,
+      "comments_count": 22,
       "docket_id": "FINCEN-2026-0298",
       "first_seen": "2026-11-19"
     },
@@ -13298,7 +13305,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2476,
+      "comments_count": 2521,
       "docket_id": "FWS-R8-ES-2026-2938",
       "first_seen": "2026-11-20"
     },
@@ -13335,7 +13342,7 @@
       "effective_on": "2026-10-05",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "NOAA-NMFS-2026-3037",
       "first_seen": "2026-11-20"
     },
@@ -13635,7 +13642,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 135,
+      "comments_count": 146,
       "docket_id": "CMS-2026-3533",
       "first_seen": "2026-11-25"
     },
@@ -14013,7 +14020,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 30,
+      "comments_count": 33,
       "docket_id": "FS-2018-0052",
       "first_seen": "2026-11-26"
     },
@@ -14052,7 +14059,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 9,
+      "comments_count": 10,
       "docket_id": "NHTSA-2026-2476",
       "first_seen": "2026-11-26"
     },
@@ -14082,7 +14089,7 @@
         "0560-AI70"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 8,
       "docket_id": "USDA-2026-0001",
       "first_seen": "2026-11-26"
     },
@@ -14277,7 +14284,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 5,
+      "comments_count": 8,
       "docket_id": "FWS-R3-ES-2026-4390",
       "first_seen": "2026-11-28"
     },
@@ -14316,7 +14323,7 @@
         "0970-AD45"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 4,
       "docket_id": "ACF-2026-0793",
       "first_seen": "2026-11-28"
     },
@@ -14493,7 +14500,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 10,
+      "comments_count": 13,
       "docket_id": "NOAA-NOS-2026-1718",
       "first_seen": "2026-12-01"
     },
@@ -14535,6 +14542,66 @@
       "comments_count": 3,
       "docket_id": "ATF_FRDOC_0001",
       "first_seen": "2026-12-01"
+    },
+    "2026-24397": {
+      "title": "Revising Requirements for Attorney Fee Awards",
+      "type": "Proposed Rule",
+      "abstract": "The Merit Systems Protection Board (MSPB or \"Board\") is proposing amendments to its regulations governing attorney fee awards. The purposes of the proposed rule are to: define by regulation, for the first time, the circumstances in which a fee award is \"warranted in the interest of justice\" under 5 U.S.C. 7701(g)(1); and revise the evidence a movant must submit to support a fee petition in all attorney fee matters within the Board's jurisdiction.",
+      "document_number": "2026-24397",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24397/revising-requirements-for-attorney-fee-awards",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24397.pdf",
+      "publication_date": "2026-12-02",
+      "agencies": [
+        {
+          "raw_name": "MERIT SYSTEMS PROTECTION BOARD",
+          "name": "Merit Systems Protection Board",
+          "id": 285,
+          "url": "https://www.federalregister.gov/agencies/merit-systems-protection-board",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/285",
+          "parent_id": null,
+          "slug": "merit-systems-protection-board"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3124-AA36"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": null,
+      "first_seen": "2026-12-03"
+    },
+    "2026-24434": {
+      "title": "Annual Financial and Actuarial Information Reporting",
+      "type": "Proposed Rule",
+      "abstract": "The Pension Benefit Guaranty Corporation (PBGC) is proposing to amend its regulation on Annual Financial and Actuarial Information Reporting to add a new reporting waiver for companies that present a low risk to the pension insurance system because they have adequate capacity to meet their financial obligations. The proposal mirrors elements of the low-default-risk waiver under PBGC's regulation on Reportable Events and Certain Other Notification Requirements (29 CFR part 4043).",
+      "document_number": "2026-24434",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24434/annual-financial-and-actuarial-information-reporting",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24434.pdf",
+      "publication_date": "2026-12-02",
+      "agencies": [
+        {
+          "raw_name": "PENSION BENEFIT GUARANTY CORPORATION",
+          "name": "Pension Benefit Guaranty Corporation",
+          "id": 405,
+          "url": "https://www.federalregister.gov/agencies/pension-benefit-guaranty-corporation",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/405",
+          "parent_id": null,
+          "slug": "pension-benefit-guaranty-corporation"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": "http://www.regulations.gov/commenton/PBGC_FRDOC_0001-0691",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1212-AB66"
+      ],
+      "significant": null,
+      "comments_count": 1,
+      "docket_id": "PBGC_FRDOC_0001",
+      "first_seen": "2026-12-03"
     },
     "C1-2026-20360": {
       "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
