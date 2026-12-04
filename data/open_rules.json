@@ -1,8 +1,602 @@
 {
-  "updated_at": "2026-12-03T09:04:53.406695+00:00",
-  "as_of": "2026-12-03",
-  "count": 214,
+  "updated_at": "2026-12-04T15:59:13.978230+00:00",
+  "as_of": "2026-12-04",
+  "count": 229,
   "documents": [
+    {
+      "title": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
+      "type": "Proposed Rule",
+      "abstract": "On November 5, 2026, the U.S. Environmental Protection Agency (EPA) published a proposed rule in the Federal Register proposing to approve a revision to the District of Columbia's (DC) State Implementation Plan (SIP) relating to motor vehicle inspection and maintenance (I/M) requirements. In that document, the EPA incorrectly cited the docket number for commenters to use when sending comments. The correct docket number is EPA-R03-OAR-2026-1024. The EPA is also announcing the extension of the comment period for the proposed rulemaking.",
+      "document_number": "2026-24692",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24692/air-plan-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-maintenance-im",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24692.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/EPA_FRDOC_0001-33318",
+      "effective_on": "2026-11-05",
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA_FRDOC_0001"
+    },
+    {
+      "title": "Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve a revision to the Mojave Desert Air Quality Management District (MDAQMD or \"District\") portion of the California State Implementation Plan (SIP). This revision concerns emissions of volatile organic compounds (VOC) from graphic arts printing operations, digital printing operations, and paper, film, foil or fabric coating operations. We are proposing to approve a local rule to regulate these emission sources under the Clean Air Act (CAA or \"Act\").",
+      "document_number": "2026-24691",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24691/air-quality-plan-california-mojave-desert-air-quality-management-district-graphic-arts-and-paper",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24691.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/EPA_FRDOC_0001-33323",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA_FRDOC_0001"
+    },
+    {
+      "title": "Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve the Illinois Environmental Protection Agency's (Illinois EPA's) request to redesignate the Illinois portion of the St. Louis, MO-IL area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS). The EPA is also proposing to approve, as a revision to the Illinois State Implementation Plan (SIP), the State's plan for maintaining the 2015 ozone NAAQS through 2037 in the St. Louis area, including 2037 volatile organic compound (VOC) and oxides of nitrogen (NO<INF>X</INF>) motor vehicle emissions budgets (budgets) for the Illinois portion of the St. Louis area. The EPA is also initiating the adequacy process for these budgets. The EPA is proposing to approve the Enhanced motor vehicle emissions Inspection and Maintenance (I/M) Program certification, Clean Fuel Fleets Program (CFFP) certification, and enhanced monitoring plan (EMP) certification SIP revisions submitted by Illinois EPA, pursuant to Clean Air Act (CAA) section 110 and part D, because they satisfy Serious area SIP requirements of the CAA for the Illinois portion of the St. Louis area under the 2015 ozone NAAQS.",
+      "document_number": "2026-24690",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24690/air-plan-approval-illinois-redesignation-of-the-illinois-portion-of-the-st-louis-mo-il-area-to",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24690.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R05-OAR-2025-4182-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-R05-OAR-2025-4182"
+    },
+    {
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve the Missouri Department of Natural Resources' (MoDNR's) February 5, 2026, request to redesignate the Missouri portion of the St. Louis, MO-IL bi-state nonattainment area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS). The St. Louis area includes Boles Township of Franklin County, St. Charles County, Jefferson County, St. Louis County, and St. Louis City in Missouri, and Madison, Monroe, and St. Clair counties in Illinois. The EPA is also proposing to approve, as a revision to the Missouri State Implementation Plan (SIP), the State's plan for maintaining the 2015 ozone NAAQS through 2037 in the St. Louis area, including the 2023 and 2037 volatile organic compound (VOC) and oxides of nitrogen (NO<INF>X</INF>) motor vehicle emissions budgets (budgets) for the Missouri portion of the St. Louis area. The EPA is also initiating the adequacy process for these budgets.",
+      "document_number": "2026-24689",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24689.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R07-OAR-2026-8054-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-R07-OAR-2026-8054"
+    },
+    {
+      "title": "Federal Sector Labor Arbitration",
+      "type": "Proposed Rule",
+      "abstract": "The Federal Mediation and Conciliation Service (FMCS) proposes to amend its arbitration services regulations to establish and administer a Roster of Federal Arbitrators for Federal sector labor disputes; create a Federal Arbitrator Review Board; revise qualification, listing, fee, suspension, and removal standards; and update procedures for requesting panels, selecting arbitrators, conducting hearings, reporting awards, and handling fee disputes in matters involving Federal agencies and labor organizations representing Federal employees. There are three information collection requests accompanying this rule.",
+      "document_number": "2026-24660",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24660/federal-sector-labor-arbitration",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24660.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL MEDIATION AND CONCILIATION SERVICE",
+          "name": "Federal Mediation and Conciliation Service",
+          "id": 179,
+          "url": "https://www.federalregister.gov/agencies/federal-mediation-and-conciliation-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/179",
+          "parent_id": null,
+          "slug": "federal-mediation-and-conciliation-service"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/FMCS-2026-0232-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3076-AA32"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FMCS-2026-0232"
+    },
+    {
+      "title": "Administrative Detention of Tobacco Products",
+      "type": "Proposed Rule",
+      "abstract": "The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and Cosmetic Act. This action, if finalized, will allow FDA to detain such products if encountered during inspections of facilities or vehicles where tobacco products are manufactured, processed, packed, held, or transported for introduction into interstate commerce or after such introduction. FDA is taking this action to protect the public health by establishing procedures to prevent distribution or use of these products while FDA considers further action, including legal action, where appropriate.",
+      "document_number": "2026-24659",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24659.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-02",
+      "comment_url": "http://www.regulations.gov/commenton/FDA_FRDOC_0001-14636",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0910-AI05"
+      ],
+      "significant": true,
+      "comments_count": 0,
+      "docket_id": "FDA_FRDOC_0001"
+    },
+    {
+      "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+      "type": "Proposed Rule",
+      "abstract": "This rulemaking proposes changes to align Child Nutrition Program requirements with the goals of the Dietary Guidelines for Americans, 2025-2030. Several provisions emphasize providing more whole foods, promoting protein foods, limiting highly processed foods, and simplifying Program requirements in the National School Lunch Program and School Breakfast Program. Some proposals update requirements in the Child and Adult Care Food Program and Summer Food Service Program. The U.S. Department of Agriculture expects to issue a final rule in time for State and local Program operators to plan for implementation of some provisions in mid-2027; others would be phased in. Severability. If any provision of such section promulgated through a final rule, \"Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans,\" is held to be invalid or unenforceable by its terms, or as applied to any person or circumstances, it shall be severable and not affect the remainder thereof.",
+      "document_number": "2026-24643",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24643.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Food and Nutrition Administration",
+          "name": "Food and Nutrition Administration",
+          "id": 625,
+          "url": "https://www.federalregister.gov/agencies/food-and-nutrition-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/625",
+          "parent_id": 12,
+          "slug": "food-and-nutrition-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0859-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0584-AF17"
+      ],
+      "significant": true,
+      "comments_count": 0,
+      "docket_id": "FNA-2026-0859"
+    },
+    {
+      "title": "Interior Priorities and Allocation System",
+      "type": "Rule",
+      "abstract": "The interim final rule that the Department of the Interior (DOI) is promulgating here establishes procedures for approving requests for assistance, placing rated orders, providing special priorities assistance, and issuing allocation orders under section 101 of the Defense Production Act (DPA), among other procedural and administrative provisions. In all cases, these provisions are based on the existing regulations that guide DOE's exercise of the same authority to implement section 101 of the DPA with respect to energy, with minor edits to reflect changes in delegations. Those provisions are summarized below.",
+      "document_number": "2026-24642",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24642/interior-priorities-and-allocation-system",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24642.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Office of the Secretary"
+        }
+      ],
+      "comments_close_on": "2027-02-02",
+      "comment_url": "http://www.regulations.gov/commenton/DOI-2026-0364-0001",
+      "effective_on": "2026-12-04",
+      "regulation_id_numbers": [
+        "1093-AA31"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "DOI-2026-0364"
+    },
+    {
+      "title": "Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes",
+      "type": "Rule",
+      "abstract": "The FAA is adopting a new airworthiness directive (AD) for all Airbus Canada Limited Partnership Model BD-500-1A10 and BD-500-1A11 airplanes. This AD was prompted by reports of an in-service event where the left throttle lever could not be retarded from a high N1 setting in flight due to detachment of the thrust reverser lockout cam inside the throttle quadrant assembly (TQA). This AD requires replacement of certain TQAs with a serviceable part and prohibits the installation of affected parts. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-24641",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24641/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24641.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-19",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15287-0001",
+      "effective_on": "2026-12-21",
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15287"
+    },
+    {
+      "title": "Onions Grown in South Texas; Revised Reporting Requirements and New Information Collection",
+      "type": "Proposed Rule",
+      "abstract": "This proposed rule would implement a recommendation from the South Texas Onion Committee (Committee) to revise the reporting requirements for onions grown in South Texas. The Committee's proposal would require all onion handlers to annually provide contact information to the Committee by July 15 for all producers whose onions they have handled each fiscal period. The Committee believes the reporting requirement would provide more reliable producer contact information and improve industry outreach and communication. In addition, this proposal announces the Agricultural Marketing Service's (AMS) intention to request approval from the Office of Management and Budget (OMB) of a new information collection.",
+      "document_number": "2026-24635",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24635/onions-grown-in-south-texas-revised-reporting-requirements-and-new-information-collection",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24635.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Agricultural Marketing Service",
+          "name": "Agricultural Marketing Service",
+          "id": 9,
+          "url": "https://www.federalregister.gov/agencies/agricultural-marketing-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/9",
+          "parent_id": 12,
+          "slug": "agricultural-marketing-service"
+        }
+      ],
+      "comments_close_on": "2027-02-02",
+      "comment_url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2781",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "AMS_FRDOC_0001"
+    },
+    {
+      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+      "type": "Proposed Rule",
+      "abstract": "FinCEN is issuing a notice of proposed rulemaking (NPRM), pursuant to section 311 of the USA PATRIOT Act, that finds the United Arab Emirates-based branches of United Bank Limited (collectively, United Bank Limited UAE) to be a financial institution operating outside the United States of primary money laundering concern. On the basis of that finding, the NPRM proposes imposing a special measure to prohibit U.S. financial institutions from opening or maintaining a correspondent account for, or on behalf of, United Bank Limited UAE; require U.S. financial institutions to take reasonable steps not to process a transaction for the correspondent account in the United States of a foreign banking institution if such a transaction involves United Bank Limited UAE; and require U.S. financial institutions to apply special due diligence to foreign correspondent accounts that is reasonably designed to guard against the use of foreign correspondent accounts use to process transactions involving United Bank Limited UAE.",
+      "document_number": "2026-24633",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24633.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Financial Crimes Enforcement Network",
+          "name": "Financial Crimes Enforcement Network",
+          "id": 194,
+          "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+          "parent_id": 497,
+          "slug": "financial-crimes-enforcement-network"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/FINCEN-2026-0331-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1506-AB79"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FINCEN-2026-0331"
+    },
+    {
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2022-25-03, which applies to certain Airbus SAS Model A300 B4-603, B4- 622, B4-605R, and B4-622R airplanes; and Model A310-203, -222, -304, - 322, -324, and -325 airplanes. AD 2022-25-03 requires repetitive high frequency eddy current (HFEC) inspections around the rivet heads of the seal retainer run-out holes at certain frames and corrective actions if necessary. Since the FAA issued AD 2022-25-03, it was determined that the compliance time for the initial inspection must be reduced. This proposed AD would continue to require the actions in AD 2022-25-03 and would reduce the initial compliance time. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-24613",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24613/airworthiness-directives-airbus-sas-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24613.pdf",
+      "publication_date": "2026-12-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-19",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15291-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15291"
+    },
+    {
+      "title": "Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape",
+      "type": "Proposed Rule",
+      "abstract": "The Department of Justice (\"Department\") proposes to amend regulations setting forth national standards for adult prisons and jails, lockups, community confinement facilities, and juvenile facilities that were issued by the Department in 2012 pursuant to the Prison Rape Elimination Act of 2003. The proposed rule would amend the national standards to eliminate gender ideology; ensure the safety, privacy, dignity and well-being of all vulnerable inmates, including women, in correctional facilities; ensure uniformity of policy and definitions across state and federal correctional systems; and return limited discretion to correctional systems so that they can best protect and manage vulnerable populations.",
+      "document_number": "2026-24581",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24581.pdf",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF JUSTICE",
+          "name": "Justice Department",
+          "id": 268,
+          "url": "https://www.federalregister.gov/agencies/justice-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/268",
+          "parent_id": null,
+          "slug": "justice-department"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1120-AB82"
+      ],
+      "significant": true,
+      "comments_count": 12,
+      "docket_id": "DOJ-OAG-2026-0232"
+    },
+    {
+      "title": "Amendment of Class D and Class E Airspace; Minneapolis, MN and St. Paul, MN",
+      "type": "Proposed Rule",
+      "abstract": "This action proposes to amend the Class D and Class E airspace at multiple airports in Minneapolis, MN, and St, Paul, MN. The FAA is proposing this action due to an airspace review conducted due to the decommissioning of the Minneapolis very high frequency omnidirectional range (VOR) as part of the VOR Minimum Operational Network (MON) Program. This action would also update the name and geographic coordinates of Anoka County/Blaine Airport (Janes Field), Minneapolis, MN; and St. Paul Downtown Airport/Holman Field, St. Paul, MN; and the geographic coordinates of Crystal Airport, Minneapolis, MN; Flying Cloud Airport, Minneapolis, MN; and Lake Elmo Airport, Minneapolis, MN, to coincide with the FAA's aeronautical database. This action would bring the airspace into compliance with FAA orders and support instrument flight rule (IFR) procedures and operations.",
+      "document_number": "2026-24560",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24560/amendment-of-class-d-and-class-e-airspace-minneapolis-mn-and-st-paul-mn",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24560.pdf",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-19",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15412-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA66"
+      ],
+      "significant": false,
+      "comments_count": 1,
+      "docket_id": "FAA-2026-15412"
+    },
+    {
+      "title": "Uniform Compliance Date for Food Labeling Regulations",
+      "type": "Rule",
+      "abstract": "The Food and Drug Administration (FDA or we) is establishing January 1, 2030, as the uniform compliance date for food labeling regulations that are published on or after January 1, 2027, and on or before December 31, 2028. We periodically announce uniform compliance dates for new food labeling requirements to minimize the economic impact of labeling changes.",
+      "document_number": "2026-24517",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24517.pdf",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": "http://www.regulations.gov/commenton/FDA-2000-N-0011-0035",
+      "effective_on": "2026-12-03",
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FDA-2000-N-0011"
+    },
+    {
+      "title": "Airworthiness Directives; MHI RJ Aviation ULC (Type Certificate Previously Held by Bombardier, Inc.) Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all MHI RJ Aviation ULC Model CL-600-2C10 (Regional Jet Series 700, 701 & 702), CL-600-2C11 (Regional Jet Series 550), CL-600-2D15 (Regional Jet Series 705), CL-600-2D24 (Regional Jet Series 900), and CL-600-2E25 (Regional Jet Series 1000) airplanes. This proposed AD was prompted by reports of chafing damage to the cowl anti-ice ejector pipe and seal that in some cases resulted in rupture of the ejector pipe. This proposed AD would require repetitive borescope inspections of the cowl anti-ice ejector pipe and seal, and, if necessary, replacement of the ejector pipe and seal. This proposed AD would also prohibit the installation of certain inlet cowl assembly parts under certain conditions. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-24496",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24496/airworthiness-directives-mhi-rj-aviation-ulc-type-certificate-previously-held-by-bombardier-inc",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24496.pdf",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-19",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15290-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 1,
+      "docket_id": "FAA-2026-15290"
+    },
+    {
+      "title": "Increasing the Limit for Nonrecurring Adoption Expenses",
+      "type": "Proposed Rule",
+      "abstract": "ACF proposes to increase the limit for nonrecurring adoption expenses that can be reimbursed under title IV-E of the Social Security Act.",
+      "document_number": "2026-24493",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24493/increasing-the-limit-for-nonrecurring-adoption-expenses",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24493.pdf",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        }
+      ],
+      "comments_close_on": "2027-01-04",
+      "comment_url": "http://www.regulations.gov/commenton/ACF-2026-1057-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0970-AD51"
+      ],
+      "significant": null,
+      "comments_count": 4,
+      "docket_id": "ACF-2026-1057"
+    },
+    {
+      "title": "Freedom of Information Act: Submission Update",
+      "type": "Rule",
+      "abstract": "This interim final rule (IFR) updates the Office of Personnel Management's (OPM) Freedom of Information Act (FOIA) submission procedures to remove obsolete mailing instructions and office addresses and instead to accept FOIA requests through the FOIA.gov portal, through OPM's online FOIA portal, or by email. It also makes conforming amendments to align OPM's procedures to statutory requirements.",
+      "document_number": "2026-24452",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24452/freedom-of-information-act-submission-update",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24452.pdf",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "OFFICE OF PERSONNEL MANAGEMENT",
+          "name": "Personnel Management Office",
+          "id": 406,
+          "url": "https://www.federalregister.gov/agencies/personnel-management-office",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/406",
+          "parent_id": null,
+          "slug": "personnel-management-office"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": "http://www.regulations.gov/commenton/OPM-2026-0465-0001",
+      "effective_on": "2027-01-04",
+      "regulation_id_numbers": [
+        "3206-AP15"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "OPM-2026-0465"
+    },
     {
       "title": "Amendment of Class D and Class E Airspace; Naples, FL",
       "type": "Proposed Rule",
@@ -678,7 +1272,7 @@
         "1018-BH95"
       ],
       "significant": false,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FWS-R2-ES-2024-0158"
     },
     {
@@ -783,7 +1377,7 @@
         "0560-AI70"
       ],
       "significant": false,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "USDA-2026-0001"
     },
     {
@@ -897,7 +1491,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 33,
+      "comments_count": 43,
       "docket_id": "FS-2018-0052"
     },
     {
@@ -1011,7 +1605,7 @@
         "0648-BO32"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "NOAA-NMFS-2026-2938"
     },
     {
@@ -1143,7 +1737,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -1201,7 +1795,7 @@
         "2050-AH51"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 4,
       "docket_id": "EPA-HQ-OLEM-2026-2773"
     },
     {
@@ -1562,7 +2156,7 @@
         "1018-BI86"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FWS-R2-ES-2026-2278"
     },
     {
@@ -1638,7 +2232,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 146,
+      "comments_count": 801,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -2269,7 +2863,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2521,
+      "comments_count": 2546,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -2687,7 +3281,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 7,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -2845,7 +3439,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EBSA-2026-0397"
     },
     {
@@ -3062,7 +3656,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 929,
+      "comments_count": 970,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -3216,7 +3810,7 @@
         "3150-AL43"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "NRC-2025-0974"
     },
     {
@@ -3585,7 +4179,7 @@
         "1082-AA05"
       ],
       "significant": null,
-      "comments_count": 18,
+      "comments_count": 19,
       "docket_id": "BSEE-2026-0133"
     },
     {
@@ -3764,7 +4358,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 6,
       "docket_id": "FAA-2026-5281"
     },
     {
@@ -3802,7 +4396,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 177,
+      "comments_count": 183,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -4230,7 +4824,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 100,
+      "comments_count": 127,
       "docket_id": "FNA-2026-0628"
     },
     {
@@ -4268,7 +4862,7 @@
         "0584-AF10"
       ],
       "significant": true,
-      "comments_count": 5942,
+      "comments_count": 7839,
       "docket_id": "FNA-2026-0661"
     },
     {
@@ -4382,7 +4976,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 40,
+      "comments_count": 42,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -4568,7 +5162,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 16152,
+      "comments_count": 16395,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -4631,7 +5225,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "AMS-SC-25-0881"
     },
     {
@@ -4707,7 +5301,7 @@
         "2120-AM33"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FAA-2026-9942"
     },
     {
@@ -4745,7 +5339,7 @@
         "2120-AM43"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FAA-2026-9937"
     },
     {
@@ -4783,7 +5377,7 @@
         "2120-AM37"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FAA-2026-9943"
     },
     {
@@ -4821,7 +5415,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "CMS-2026-2344"
     },
     {
@@ -5179,7 +5773,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 65,
+      "comments_count": 66,
       "docket_id": "ED-2026-OS-3169"
     },
     {
@@ -5828,7 +6422,7 @@
         "0910-AJ34"
       ],
       "significant": null,
-      "comments_count": 28,
+      "comments_count": 29,
       "docket_id": "FDA-2026-N-10832"
     },
     {
@@ -5942,7 +6536,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 9957,
+      "comments_count": 10398,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -6016,7 +6610,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 74,
+      "comments_count": 77,
       "docket_id": "COLC-2026-0100"
     },
     {
@@ -6206,7 +6800,7 @@
         "1505-AC94"
       ],
       "significant": null,
-      "comments_count": 81,
+      "comments_count": 91,
       "docket_id": "TREAS-DO-2026-0595"
     },
     {
@@ -6316,7 +6910,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 49,
+      "comments_count": 56,
       "docket_id": "FNA-2026-0496"
     },
     {
@@ -6573,84 +7167,8 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 57,
+      "comments_count": 64,
       "docket_id": "CMS-2026-3533"
-    },
-    {
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Model AS350B3, AS355F, AS355F1, AS355F2, AS355N, AS355NP, EC130B4, and EC130T2 helicopters. This proposed AD was prompted by a report of the loss of the tightening torque between the upper ball bearing end and a main rotor (MR) servo-control. This proposed AD would require an inspection of the nut tightening torque of the upper ball bearing end of all the MR servo-controls and, depending on the results, corrective actions. The proposed AD would also require reporting the inspection results. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-21387",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21387/airworthiness-directives-airbus-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-19/pdf/2026-21387.pdf",
-      "publication_date": "2026-10-19",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-03",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11814-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 2,
-      "docket_id": "FAA-2026-11814"
-    },
-    {
-      "title": "Airworthiness Directives; Airbus SAS Airplanes",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2025-09-07, which applies to certain Airbus SAS Model A330-243, -243F, -841, and -941 airplanes. AD 2025-09-07 requires revising the existing airplane flight manual (AFM) by providing instructions to address dual loss of radio management panel (RMP) data synchronization, and the existing minimum equipment list (MEL) by removing relief for an inoperative RMP 3. Since the FAA issued AD 2025-09-07, a modification that addresses the unsafe condition has been developed. This proposed AD would continue to require the actions specified in AD 2025-09-07 and would require modifying the airplane. This proposed AD also reduces the applicability. This proposed AD would also prohibit the installation of affected parts under certain conditions. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-21334",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21334/airworthiness-directives-airbus-sas-airplanes",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-19/pdf/2026-21334.pdf",
-      "publication_date": "2026-10-19",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-03",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11813-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 1,
-      "docket_id": "FAA-2026-11813"
     },
     {
       "title": "Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
@@ -6691,44 +7209,6 @@
       "docket_id": "NPS-2026-0232"
     },
     {
-      "title": "Airworthiness Directives; Pratt & Whitney RTX Corporation (Type Certificate Previously Held by Pratt & Whitney Division United Technologies Corporation) Engines",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2026-09-02, which applies to certain Pratt & Whitney RTX Corporation (PW) Model PW4074, PW4074D, PW4077, PW4077D, PW4084D, PW4090, and PW4090-3 engines. AD 2026-09-02 requires repetitive angle ultrasonic scan inspections (AUSIs) of the high-pressure compressor (HPC) 15th- stage disks, front turbine hubs, high-pressure turbine (HPT) 1st-stage air seals, and HPT 2nd-stage hubs for crack indications, and removal from service and replacement if necessary, and for certain serial numbers, removal from service and replacement of the HPT 1st-stage air seal. Since the FAA issued AD 2026-09-02, the FAA was notified that a certain part number was omitted from AD 2026-09-02 and the applicability of the optional terminating action was matched to an unrelated requirement. This proposed AD would require repetitive AUSIs of the HPC 15th-stage disks, front turbine hubs, HPT 1st-stage air seals, and HPT 2nd-stage hubs for crack indications, and removal from service and replacement if necessary, and for certain serial numbers, removal from service and replacement of the HPT 1st-stage air seal. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-21298",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21298/airworthiness-directives-pratt-and-whitney-rtx-corporation-type-certificate-previously-held-by-pratt",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-19/pdf/2026-21298.pdf",
-      "publication_date": "2026-10-19",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-03",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11811-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 3,
-      "docket_id": "FAA-2026-11811"
-    },
-    {
       "title": "Renewable Fuel Standard (RFS) Program: Reallocation of Additional 2025 Small Refinery Exemptions",
       "type": "Proposed Rule",
       "abstract": "The U.S. Environmental Protection Agency (EPA) is co-proposing two approaches to revising the existing 2026 and 2027 small refinery exemption (SRE) reallocation volumes under the Renewable Fuel Standard (RFS) program in response to a higher volume of 2025 SREs than previously projected when the Agency set the renewable fuel volumes and percentage standards on April 1, 2026. One approach would reallocate the additional 2025 SRE volume equally between the 2026 and 2027 SRE reallocation volumes, while the other approach would reallocate all the additional 2025 SRE volume to the 2027 SRE reallocation volume. Additionally, given the proposed revision to the 2026 standards, this proposed action may extend the existing 2026 compliance reporting deadline of March 31, 2027.",
@@ -6754,7 +7234,7 @@
         "2060-AX09"
       ],
       "significant": null,
-      "comments_count": 408,
+      "comments_count": 483,
       "docket_id": "EPA-HQ-OAR-2024-0505"
     },
     {
@@ -6942,7 +7422,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 19,
+      "comments_count": 20,
       "docket_id": "FMC-2026-0463"
     },
     {
@@ -7000,7 +7480,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 40,
+      "comments_count": 41,
       "docket_id": "CFTC-2026-2179"
     },
     {
@@ -7076,7 +7556,7 @@
         "1685-AA38"
       ],
       "significant": null,
-      "comments_count": 4640,
+      "comments_count": 7378,
       "docket_id": "USCBP-2026-0298"
     },
     {
@@ -7114,7 +7594,7 @@
         "0938-AV89"
       ],
       "significant": null,
-      "comments_count": 668,
+      "comments_count": 704,
       "docket_id": "CMS-2026-3235"
     },
     {
@@ -7226,7 +7706,7 @@
       "effective_on": "2026-11-04",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 6,
       "docket_id": "HUD-2026-1651"
     },
     {
@@ -7331,7 +7811,7 @@
         "0910-AJ27"
       ],
       "significant": null,
-      "comments_count": 5155,
+      "comments_count": 5181,
       "docket_id": "FDA-2026-N-5347"
     },
     {
@@ -7369,7 +7849,7 @@
         "0910-AJ27"
       ],
       "significant": null,
-      "comments_count": 421,
+      "comments_count": 423,
       "docket_id": "FDA-2026-N-5347"
     },
     {
@@ -7434,7 +7914,7 @@
         "0910-AJ02"
       ],
       "significant": true,
-      "comments_count": 1401,
+      "comments_count": 3669,
       "docket_id": "FDA-2025-N-3262"
     }
   ]
