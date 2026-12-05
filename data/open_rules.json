@@ -1,8 +1,178 @@
 {
-  "updated_at": "2026-12-04T15:59:13.978230+00:00",
-  "as_of": "2026-12-04",
+  "updated_at": "2026-12-05T16:23:46.613083+00:00",
+  "as_of": "2026-12-05",
   "count": 229,
   "documents": [
+    {
+      "title": "Restricted Area: Fort McNair",
+      "type": "Proposed Rule",
+      "abstract": "The Corps is proposing to amend regulations to establish a permanent restricted area in the Washington Channel and Anacostia River, in the vicinity of Joint Base Myer Henderson Hall (JBM-HH) Fort McNair, Washington, DC. The restricted area is necessary to fulfill security needs at Fort McNair; to include an imminent and credible security threat to at least one resident of Fort McNair, the current International Armed Conflict with Iran, and the NORTHCOM directed enhanced Force Protection Condition (FPCON) measures. Additionally, Fort McNair hosts recurring special events requiring enhanced security protocols, including contingency missions, National Special Security Event (NSSE) support such as State of the Union Address (SOTUA), State Funerals, Presidential Inaugurations, and Marine Helicopter Squadron (HMX) missions. The restricted area would extend approximately 50 feet out from the existing seawall at Fort McNair into the Washington Channel and Anacostia River and prohibit public access unless authorized by the base Commander.",
+      "document_number": "2026-24780",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24780/restricted-area-fort-mcnair",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24780.pdf",
+      "publication_date": "2026-12-07",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF DEFENSE",
+          "name": "Defense Department",
+          "id": 103,
+          "url": "https://www.federalregister.gov/agencies/defense-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
+          "parent_id": null,
+          "slug": "defense-department"
+        },
+        {
+          "raw_name": "Department of the Army, Corps of Engineers",
+          "name": "Engineers Corps",
+          "id": 142,
+          "url": "https://www.federalregister.gov/agencies/engineers-corps",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/142",
+          "parent_id": 103,
+          "slug": "engineers-corps"
+        }
+      ],
+      "comments_close_on": "2027-01-06",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+      "type": "Proposed Rule",
+      "abstract": "On October 29, 2026, the U.S. Environmental Protection Agency (EPA) proposed a rule titled \"Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review.\" The EPA announced a public hearing for November 16, 2026, and set December 16, 2026, as the deadline for submitting public comments. Due to significant public interest in the proposed rule, the EPA offered an additional day of public hearing on November 17, 2026. Accordingly, to provide interested parties with 30 days to provide comment following the conclusion of the public hearing, the EPA is extending the public comment period for this proposed rule, which was scheduled to close on December 16, 2026. The comment period will now end on December 18, 2026.",
+      "document_number": "2026-24778",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24778.pdf",
+      "publication_date": "2026-12-07",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2026-12-18",
+      "comment_url": null,
+      "effective_on": "2026-10-29",
+      "regulation_id_numbers": [
+        "2060-AW73"
+      ],
+      "significant": true,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Horse Protection",
+      "type": "Proposed Rule",
+      "abstract": "We are extending the comment period for a proposed rule to revise the regulations promulgated under the Horse Protection Act (the November 2026 proposed rule). On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the Horse Protection Act regulations (the May 2024 Horse Protection final rule). The November 2026 proposed rule proposed to remove the provisions of the May 2024 Horse Protection final rule that have been vacated by court order and proposed to withdraw the remaining non- vacated provisions of the May 2024 Horse Protection final rule to ensure that the regulations afford due process and better align with the Act. It also proposed to amend the regulations by revising, among other things, the certification requirements for training and licensing of designated qualified persons (DQPs); enhancing DQP inspection procedures and the process for appealing APHIS inspections before any possible disqualification by management; and clarifying that if a horse is determined to be sore, it is disqualified from participating in the class in which the inspection took place and not the entire event. This action will allow interested persons additional time to prepare and submit comments.",
+      "document_number": "2026-24771",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
+      "publication_date": "2026-12-07",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
+        }
+      ],
+      "comments_close_on": "2026-12-31",
+      "comment_url": null,
+      "effective_on": "2026-11-13",
+      "regulation_id_numbers": [
+        "0579-AE93"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus SAS Model A330-200, A330-200 Freighter, A330-300, A330- 800, and A330-900 series airplanes; and Model A340-200 and A340-300 series airplanes. This proposed AD was prompted by reported occurrences of nose landing gear (NLG) retraction actuator disconnection that resulted in an undamped extension of the NLG. This proposed AD would require an inspection of affected NLG and applicable corrective actions. This proposed AD would also prohibit the installation of affected parts. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-24753",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24753/airworthiness-directives-airbus-sas-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24753.pdf",
+      "publication_date": "2026-12-07",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-21",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Environmental Protection Agency (EPA or Agency) is proposing amendments to the Toxic Substances Control Act (TSCA) Health and Safety Data Reporting rule. This rule requires manufacturers (including importers) of 16 specified chemical substances to submit lists and copies of certain unpublished health and safety studies to EPA. The proposed amendments would incorporate exemptions and other modifications to the scope of the reporting regulation while ensuring that EPA receives the information most useful to activities such as conducting prioritization, risk evaluation, and risk management pursuant to TSCA and reducing burden on manufacturers (including importers) of these 16 chemical substances.",
+      "document_number": "2026-24726",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24726.pdf",
+      "publication_date": "2026-12-07",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-06",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2070-AL35"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
     {
       "title": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
       "type": "Proposed Rule",
@@ -27,7 +197,7 @@
       "effective_on": "2026-11-05",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA_FRDOC_0001"
     },
     {
@@ -50,12 +220,12 @@
         }
       ],
       "comments_close_on": "2027-01-04",
-      "comment_url": "http://www.regulations.gov/commenton/EPA_FRDOC_0001-33323",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2025-2928-0001",
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
-      "docket_id": "EPA_FRDOC_0001"
+      "comments_count": 1,
+      "docket_id": "EPA-R09-OAR-2025-2928"
     },
     {
       "title": "Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
@@ -108,7 +278,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-R07-OAR-2026-8054"
     },
     {
@@ -137,7 +307,7 @@
         "3076-AA32"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FMCS-2026-0232"
     },
     {
@@ -169,14 +339,14 @@
         }
       ],
       "comments_close_on": "2027-02-02",
-      "comment_url": "http://www.regulations.gov/commenton/FDA_FRDOC_0001-14636",
+      "comment_url": "http://www.regulations.gov/commenton/FDA-2026-N-3565-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 0,
-      "docket_id": "FDA_FRDOC_0001"
+      "comments_count": 2,
+      "docket_id": "FDA-2026-N-3565"
     },
     {
       "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
@@ -213,7 +383,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 0,
+      "comments_count": 603,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -283,7 +453,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15287"
     },
     {
@@ -319,7 +489,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "AMS_FRDOC_0001"
     },
     {
@@ -357,7 +527,7 @@
         "1506-AB79"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 3,
       "docket_id": "FINCEN-2026-0331"
     },
     {
@@ -395,7 +565,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15291"
     },
     {
@@ -424,7 +594,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 12,
+      "comments_count": 32,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -565,7 +735,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 11,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -697,7 +867,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NOAA-NMFS-2026-2971"
     },
     {
@@ -912,7 +1082,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 13,
+      "comments_count": 23,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -950,7 +1120,7 @@
         "1018-BJ18"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FWS-R1-ES-2026-3862"
     },
     {
@@ -988,7 +1158,7 @@
         "1018-BH43"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FWS-R4-ES-2026-1420"
     },
     {
@@ -1158,7 +1328,7 @@
         "0970-AD45"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "ACF-2026-0793"
     },
     {
@@ -1196,7 +1366,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -1310,7 +1480,7 @@
         "1018-BH07"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FWS-R2-ES-2023-0254"
     },
     {
@@ -1491,7 +1661,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 43,
+      "comments_count": 156,
       "docket_id": "FS-2018-0052"
     },
     {
@@ -1605,7 +1775,7 @@
         "0648-BO32"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "NOAA-NMFS-2026-2938"
     },
     {
@@ -1737,7 +1907,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 11,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -2156,7 +2326,7 @@
         "1018-BI86"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 7,
       "docket_id": "FWS-R2-ES-2026-2278"
     },
     {
@@ -2232,7 +2402,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 801,
+      "comments_count": 3143,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -2825,7 +2995,7 @@
       "effective_on": "2026-10-05",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 3,
       "docket_id": "NOAA-NMFS-2026-3037"
     },
     {
@@ -2863,7 +3033,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2546,
+      "comments_count": 2569,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -3281,7 +3451,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 9,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -3322,7 +3492,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 36,
+      "comments_count": 40,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -3439,7 +3609,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "EBSA-2026-0397"
     },
     {
@@ -3477,7 +3647,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 10,
+      "comments_count": 17,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -3656,7 +3826,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 970,
+      "comments_count": 992,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -3752,7 +3922,7 @@
         "0910-AI91"
       ],
       "significant": true,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FDA-2025-N-2699"
     },
     {
@@ -3810,7 +3980,7 @@
         "3150-AL43"
       ],
       "significant": null,
-      "comments_count": 12,
+      "comments_count": 13,
       "docket_id": "NRC-2025-0974"
     },
     {
@@ -3886,7 +4056,7 @@
         "2127-AM70"
       ],
       "significant": true,
-      "comments_count": 5,
+      "comments_count": 7,
       "docket_id": "NHTSA-2026-1519"
     },
     {
@@ -3989,7 +4159,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 60,
+      "comments_count": 66,
       "docket_id": "NPS-2026-0265"
     },
     {
@@ -4179,7 +4349,7 @@
         "1082-AA05"
       ],
       "significant": null,
-      "comments_count": 19,
+      "comments_count": 21,
       "docket_id": "BSEE-2026-0133"
     },
     {
@@ -4396,7 +4566,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 183,
+      "comments_count": 187,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -4432,7 +4602,7 @@
       "effective_on": "2026-11-12",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 5,
       "docket_id": "DEA-2026-2080"
     },
     {
@@ -4611,7 +4781,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 885,
+      "comments_count": 919,
       "docket_id": "FS-2026-0199"
     },
     {
@@ -4676,7 +4846,7 @@
         "0648-BN92"
       ],
       "significant": false,
-      "comments_count": 19,
+      "comments_count": 24,
       "docket_id": "NOAA-NMFS-2026-1750"
     },
     {
@@ -4824,7 +4994,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 127,
+      "comments_count": 143,
       "docket_id": "FNA-2026-0628"
     },
     {
@@ -4862,7 +5032,7 @@
         "0584-AF10"
       ],
       "significant": true,
-      "comments_count": 7839,
+      "comments_count": 8577,
       "docket_id": "FNA-2026-0661"
     },
     {
@@ -4976,7 +5146,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 42,
+      "comments_count": 43,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -5124,7 +5294,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 12439,
+      "comments_count": 13086,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -5162,7 +5332,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 16395,
+      "comments_count": 16597,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -5263,7 +5433,7 @@
         "0648-BN99"
       ],
       "significant": null,
-      "comments_count": 22259,
+      "comments_count": 23501,
       "docket_id": "NOAA-NMFS-2026-2410"
     },
     {
@@ -5529,7 +5699,7 @@
         "1018-BB21"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FWS-R8-ES-2026-0530"
     },
     {
@@ -5773,7 +5943,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 66,
+      "comments_count": 70,
       "docket_id": "ED-2026-OS-3169"
     },
     {
@@ -6232,7 +6402,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -6451,7 +6621,7 @@
         "0930-AA40"
       ],
       "significant": null,
-      "comments_count": 13,
+      "comments_count": 14,
       "docket_id": "SAMHSA-2026-0002"
     },
     {
@@ -6507,7 +6677,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EPA-HQ-OW-2026-4588"
     },
     {
@@ -6536,7 +6706,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 10398,
+      "comments_count": 10474,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -6610,7 +6780,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 77,
+      "comments_count": 82,
       "docket_id": "COLC-2026-0100"
     },
     {
@@ -6800,7 +6970,7 @@
         "1505-AC94"
       ],
       "significant": null,
-      "comments_count": 91,
+      "comments_count": 123,
       "docket_id": "TREAS-DO-2026-0595"
     },
     {
@@ -6910,7 +7080,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 56,
+      "comments_count": 60,
       "docket_id": "FNA-2026-0496"
     },
     {
@@ -6937,7 +7107,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "EPA-HQ-OW-2026-0496"
     },
     {
@@ -7026,35 +7196,6 @@
       "significant": null,
       "comments_count": 3,
       "docket_id": "NCUA-2026-1887"
-    },
-    {
-      "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
-      "type": "Proposed Rule",
-      "abstract": null,
-      "document_number": "C1-2026-20360",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/20/C1-2026-20360/interval-fund-modernization-expansion-of-multiple-share-class-to-registered-closed-end-management",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/C1-2026-20360.pdf",
-      "publication_date": "2026-10-20",
-      "agencies": [
-        {
-          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
-          "name": "Securities and Exchange Commission",
-          "id": 466,
-          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
-          "parent_id": null,
-          "slug": "securities-and-exchange-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-04",
-      "comment_url": null,
-      "effective_on": "2026-10-05",
-      "regulation_id_numbers": [
-        "3235-AN83"
-      ],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": null
     },
     {
       "title": "Authorizations for Certain Activities at Liquefied Natural Gas Plants",
@@ -7167,7 +7308,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 64,
+      "comments_count": 65,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -7205,37 +7346,8 @@
         "1024-AF12"
       ],
       "significant": null,
-      "comments_count": 12,
+      "comments_count": 13,
       "docket_id": "NPS-2026-0232"
-    },
-    {
-      "title": "Renewable Fuel Standard (RFS) Program: Reallocation of Additional 2025 Small Refinery Exemptions",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Environmental Protection Agency (EPA) is co-proposing two approaches to revising the existing 2026 and 2027 small refinery exemption (SRE) reallocation volumes under the Renewable Fuel Standard (RFS) program in response to a higher volume of 2025 SREs than previously projected when the Agency set the renewable fuel volumes and percentage standards on April 1, 2026. One approach would reallocate the additional 2025 SRE volume equally between the 2026 and 2027 SRE reallocation volumes, while the other approach would reallocate all the additional 2025 SRE volume to the 2027 SRE reallocation volume. Additionally, given the proposed revision to the 2026 standards, this proposed action may extend the existing 2026 compliance reporting deadline of March 31, 2027.",
-      "document_number": "2026-21155",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/16/2026-21155/renewable-fuel-standard-rfs-program-reallocation-of-additional-2025-small-refinery-exemptions",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/pdf/2026-21155.pdf",
-      "publication_date": "2026-10-16",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-04",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2024-0505-0951",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2060-AX09"
-      ],
-      "significant": null,
-      "comments_count": 483,
-      "docket_id": "EPA-HQ-OAR-2024-0505"
     },
     {
       "title": "Powered Air Purifying Respirators (PAPRs) in Underground Mines",
@@ -7422,7 +7534,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 20,
+      "comments_count": 21,
       "docket_id": "FMC-2026-0463"
     },
     {
@@ -7480,7 +7592,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 41,
+      "comments_count": 44,
       "docket_id": "CFTC-2026-2179"
     },
     {
@@ -7556,7 +7668,7 @@
         "1685-AA38"
       ],
       "significant": null,
-      "comments_count": 7378,
+      "comments_count": 9139,
       "docket_id": "USCBP-2026-0298"
     },
     {
@@ -7594,35 +7706,8 @@
         "0938-AV89"
       ],
       "significant": null,
-      "comments_count": 704,
+      "comments_count": 778,
       "docket_id": "CMS-2026-3235"
-    },
-    {
-      "title": "Basin Regulations; Water Code",
-      "type": "Proposed Rule",
-      "abstract": "The Commission proposes to amend its Water Code and Comprehensive Plan to require water supply systems serving the public (purveyors) to report water use by their largest customers.",
-      "document_number": "2026-20480",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20480/basin-regulations-water-code",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-06/pdf/2026-20480.pdf",
-      "publication_date": "2026-10-06",
-      "agencies": [
-        {
-          "raw_name": "DELAWARE RIVER BASIN COMMISSION",
-          "name": "Delaware River Basin Commission",
-          "id": 112,
-          "url": "https://www.federalregister.gov/agencies/delaware-river-basin-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/112",
-          "parent_id": null,
-          "slug": "delaware-river-basin-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-04",
-      "comment_url": null,
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": null
     },
     {
       "title": "Investment Adviser Performance-Based Compensation Modernization",
@@ -7679,62 +7764,6 @@
         "3235-AN46"
       ],
       "significant": true,
-      "comments_count": 0,
-      "docket_id": null
-    },
-    {
-      "title": "Section 3 Benchmarks for Creating Economic Opportunities for Low- and Very Low-Income Persons and Eligible Businesses",
-      "type": "Rule",
-      "abstract": "HUD's regulations require that HUD set Section 3 benchmarks by publishing a notification, subject to public comment, in the Federal Register and update the benchmarks no less frequently than once every three years by the same method of notification. This document serves as an update of the 2023 benchmark Notice and requests public comment about the Section 3 benchmark goals.",
-      "document_number": "2026-20374",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20374/section-3-benchmarks-for-creating-economic-opportunities-for-low--and-very-low-income-persons-and",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/pdf/2026-20374.pdf",
-      "publication_date": "2026-10-05",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT",
-          "name": "Housing and Urban Development Department",
-          "id": 228,
-          "url": "https://www.federalregister.gov/agencies/housing-and-urban-development-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/228",
-          "parent_id": null,
-          "slug": "housing-and-urban-development-department"
-        }
-      ],
-      "comments_close_on": "2026-12-04",
-      "comment_url": "http://www.regulations.gov/commenton/HUD-2026-1651-0001",
-      "effective_on": "2026-11-04",
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 6,
-      "docket_id": "HUD-2026-1651"
-    },
-    {
-      "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
-      "type": "Proposed Rule",
-      "abstract": "The Securities and Exchange Commission (the \"Commission\") is proposing to amend the rule under the Investment Company Act of 1940 that allows registered closed-end management investment companies and business development companies (collectively, \"regulated closed-end funds\") to make repurchase offers to shareholders at net asset value (\"NAV\") at periodic intervals pursuant to a fundamental policy (\"interval funds\"). The proposed amendments would increase flexibility in the rule's repurchase offer framework and modify the rule's liquidity management requirements. The proposal is designed to modernize the framework applicable to these funds by allowing them to better match the liquidity profile of the assets in which they invest, while continuing to provide the operational infrastructure and investor protection of the Investment Company Act of 1940. We also propose amending certain rules that would permit regulated closed-end funds to issue multiple share classes, consistent with routine exemptive relief provided to these funds, and to require certain related disclosure in funds' prospectuses. We further propose to require disclosures in all regulated closed-end fund shareholder reports, a legend in their prospectuses, and an increase in the dollar amount used for the prospectus expense example, to provide investors with information about fund expenses similar to that provided by registered open-end funds. As a result of these amendments for interval funds and multiple share class regulated closed-end funds, we propose to rescind existing related exemptive orders.",
-      "document_number": "2026-20360",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20360/interval-fund-modernization-expansion-of-multiple-share-class-to-registered-closed-end-management",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/pdf/2026-20360.pdf",
-      "publication_date": "2026-10-05",
-      "agencies": [
-        {
-          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
-          "name": "Securities and Exchange Commission",
-          "id": 466,
-          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
-          "parent_id": null,
-          "slug": "securities-and-exchange-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-04",
-      "comment_url": null,
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "3235-AN83"
-      ],
-      "significant": null,
       "comments_count": 0,
       "docket_id": null
     },
@@ -7811,7 +7840,7 @@
         "0910-AJ27"
       ],
       "significant": null,
-      "comments_count": 5181,
+      "comments_count": 5218,
       "docket_id": "FDA-2026-N-5347"
     },
     {
@@ -7849,7 +7878,7 @@
         "0910-AJ27"
       ],
       "significant": null,
-      "comments_count": 423,
+      "comments_count": 425,
       "docket_id": "FDA-2026-N-5347"
     },
     {
@@ -7914,7 +7943,7 @@
         "0910-AJ02"
       ],
       "significant": true,
-      "comments_count": 3669,
+      "comments_count": 4230,
       "docket_id": "FDA-2025-N-3262"
     }
   ]
