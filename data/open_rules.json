@@ -1,8 +1,189 @@
 {
-  "updated_at": "2026-12-07T20:47:39.060766+00:00",
-  "as_of": "2026-12-07",
-  "count": 229,
+  "updated_at": "2026-12-08T19:32:57.734319+00:00",
+  "as_of": "2026-12-08",
+  "count": 215,
   "documents": [
+    {
+      "title": "Regulation Customer Protection & Identification",
+      "type": "Proposed Rule",
+      "abstract": "The Commodity Futures Trading Commission (\"CFTC\" or \"Commission\") is proposing three related sets of rules (the \"Proposal\"). First, the Commission is proposing new requirements for derivatives clearing organizations (\"DCOs\") that accept as clearing members market participants that are not futures commission merchants (\"FCMs\") and clear trades directly for those market participants on a non-intermediated basis. Second, the Commission is proposing additional customer protection measures, including marketing regulations for designated contract markets (\"DCMs\") and DCOs as well as standards for incentive programs offered by DCMs, DCOs, and swap execution facilities (\"SEFs\"). Third, the Commission is proposing several changes to part 39 of its regulations to ensure DCOs properly protect their clearing members' property.",
+      "document_number": "2026-24896",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24896/regulation-customer-protection-and-identification",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24896.pdf",
+      "publication_date": "2026-12-08",
+      "agencies": [
+        {
+          "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+          "name": "Commodity Futures Trading Commission",
+          "id": 77,
+          "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+          "parent_id": null,
+          "slug": "commodity-futures-trading-commission"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/CFTC-2026-2476-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3038-AF84"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "CFTC-2026-2476"
+    },
+    {
+      "title": "Population Exposure Analysis Burden Reducing Clarification",
+      "type": "Proposed Rule",
+      "abstract": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to clarify that the population exposure analysis required for a vehicle license application only needs to account for people who are members of the public.",
+      "document_number": "2026-24884",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24884.pdf",
+      "publication_date": "2026-12-08",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-07",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-9939-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AM45"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-9939"
+    },
+    {
+      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+      "type": "Proposed Rule",
+      "abstract": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes adding an exception to FAA ground safety requirements for license applicants conducting licensed activities from certain commercial launch or reentry sites.",
+      "document_number": "2026-24883",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24883.pdf",
+      "publication_date": "2026-12-08",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-07",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-9938-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AM44"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-9938"
+    },
+    {
+      "title": "Fisheries of the Exclusive Economic Zone off Alaska; Amendment 128 to the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 116 to the FMP for the Groundfish Fisheries of the Gulf of Alaska; Small sablefish release",
+      "type": "Proposed Rule",
+      "abstract": "NMFS proposes regulations to implement amendment 128 to the Fishery Management Plan (FMP) for the Groundfish of the Bering Sea and Aleutian Islands Management Area (BSAI) and amendment 116 to the FMP for the Groundfish fisheries of the Gulf of Alaska (GOA). This proposed rule would allow vessels fishing for sablefish with fixed gear under the Individual Fishing Quota (IFQ) Program or Western Alaska Community Development Quota (CDQ) Program to release small sablefish, establish a sablefish discard allowance (SDA), and establish careful release requirements. This action is necessary to increase operational flexibility and potentially increase revenue for fishery participants who are required by regulation to retain small sablefish of low commercial value. This action is intended to promote the goals and objectives of the Magnuson-Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act), the BSAI and GOA FMPs, and other applicable laws.",
+      "document_number": "2026-24858",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24858/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-128-to-the-fmp-for-groundfish-of-the",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24858.pdf",
+      "publication_date": "2026-12-08",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-07",
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2542-0008",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0648-BO62"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "NOAA-NMFS-2026-2542"
+    },
+    {
+      "title": "Rescission of the Western Order Regulation",
+      "type": "Rule",
+      "abstract": "This action removes the implementing regulation for the Federal milk marketing order, \"Milk in the Western Marketing Area.\" This milk marketing order was terminated on April 1, 2004, and its implementing regulation is obsolete. Removing the regulation will provide transparency and may reduce confusion for dairy producers, handlers, and other stakeholders.",
+      "document_number": "2026-24833",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24833/rescission-of-the-western-order-regulation",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24833.pdf",
+      "publication_date": "2026-12-08",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Agricultural Marketing Service",
+          "name": "Agricultural Marketing Service",
+          "id": 9,
+          "url": "https://www.federalregister.gov/agencies/agricultural-marketing-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/9",
+          "parent_id": 12,
+          "slug": "agricultural-marketing-service"
+        }
+      ],
+      "comments_close_on": "2027-01-07",
+      "comment_url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2785",
+      "effective_on": "2027-02-08",
+      "regulation_id_numbers": [
+        "0581-AE46"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "AMS_FRDOC_0001"
+    },
     {
       "title": "Restricted Area: Fort McNair",
       "type": "Proposed Rule",
@@ -32,12 +213,12 @@
         }
       ],
       "comments_close_on": "2027-01-06",
-      "comment_url": "http://www.regulations.gov/commenton/COE_FRDOC_0001-1017",
+      "comment_url": "http://www.regulations.gov/commenton/COE-2026-0100-0001",
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
-      "docket_id": "COE_FRDOC_0001"
+      "comments_count": 2,
+      "docket_id": "COE-2026-0100"
     },
     {
       "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
@@ -141,7 +322,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15293"
     },
     {
@@ -170,7 +351,7 @@
         "2070-AL35"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OPPT-2023-0360"
     },
     {
@@ -345,7 +526,7 @@
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FDA-2026-N-3565"
     },
     {
@@ -383,7 +564,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 965,
+      "comments_count": 1256,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -415,7 +596,7 @@
         "1093-AA31"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "DOI-2026-0364"
     },
     {
@@ -565,7 +746,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15291"
     },
     {
@@ -594,7 +775,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 92,
+      "comments_count": 286,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -735,7 +916,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -825,14 +1006,14 @@
         }
       ],
       "comments_close_on": "2027-02-01",
-      "comment_url": "http://www.regulations.gov/commenton/PBGC_FRDOC_0001-0691",
+      "comment_url": "http://www.regulations.gov/commenton/PBGC-2026-0232-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "1212-AB66"
       ],
       "significant": null,
       "comments_count": 1,
-      "docket_id": "PBGC_FRDOC_0001"
+      "docket_id": "PBGC-2026-0232"
     },
     {
       "title": "Fisheries of the Northeastern United States; Atlantic Surfclam and Ocean Quahog Fisheries; Proposed 2027-2028 Fishing Quotas",
@@ -1082,7 +1263,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 25,
+      "comments_count": 34,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -1120,7 +1301,7 @@
         "1018-BJ18"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FWS-R1-ES-2026-3862"
     },
     {
@@ -1328,7 +1509,7 @@
         "0970-AD45"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "ACF-2026-0793"
     },
     {
@@ -1366,7 +1547,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 15,
+      "comments_count": 18,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -1404,7 +1585,7 @@
         "1018-BH31"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FWS-R1-ES-2024-0121"
     },
     {
@@ -1585,7 +1766,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "NHTSA-2026-2476"
     },
     {
@@ -1661,7 +1842,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 199,
+      "comments_count": 231,
       "docket_id": "FS-2018-0052"
     },
     {
@@ -1907,7 +2088,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -1936,7 +2117,7 @@
         "2070-AB27"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "EPA-HQ-OPPT-2026-9934"
     },
     {
@@ -1965,7 +2146,7 @@
         "2050-AH51"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "EPA-HQ-OLEM-2026-2773"
     },
     {
@@ -2402,7 +2583,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 7025,
+      "comments_count": 9357,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -2963,42 +3144,6 @@
       "docket_id": "FWS-R2-ES-2026-1651"
     },
     {
-      "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; 2026 Tribal Fishery Allocations for Pacific Whiting; Reapportionment Between Tribal and Non-Tribal Sectors",
-      "type": "Rule",
-      "abstract": "This document announces the reapportionment of 29,130 metric tons of Pacific whiting from the Tribal allocation to the non-Tribal commercial fishery sectors via automatic actions on September 14, and 23, and October 5, 2026. This reapportionment is to allow full utilization of the Pacific whiting resource.",
-      "document_number": "2026-23709",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23709/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-20/pdf/2026-23709.pdf",
-      "publication_date": "2026-11-20",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-3037-0001",
-      "effective_on": "2026-10-05",
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 3,
-      "docket_id": "NOAA-NMFS-2026-3037"
-    },
-    {
       "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Mazama Newt",
       "type": "Proposed Rule",
       "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Mazama newt (Taricha granulosa mazamae), an amphibian species from the Crater Lake caldera in Crater Lake National Park in Klamath County, Oregon, as an endangered species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the Mazama newt. After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would add this species to the List of Endangered and Threatened Wildlife and extend the Act's protections to the species. We find that designating critical habitat for this species is not determinable at this time.",
@@ -3033,7 +3178,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2617,
+      "comments_count": 2651,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -3127,7 +3272,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 25,
+      "comments_count": 28,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -3308,7 +3453,7 @@
         "2900-AS94"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "VA-2026-VBA-0463"
     },
     {
@@ -3451,7 +3596,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 15,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -3492,7 +3637,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 42,
+      "comments_count": 50,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -3647,7 +3792,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 20,
+      "comments_count": 24,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -3826,7 +3971,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1033,
+      "comments_count": 1062,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -3922,7 +4067,7 @@
         "0910-AI91"
       ],
       "significant": true,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "FDA-2025-N-2699"
     },
     {
@@ -4018,7 +4163,7 @@
         "0648-BO04"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 8,
       "docket_id": "NOAA-NMFS-2026-0397"
     },
     {
@@ -4056,7 +4201,7 @@
         "2127-AM70"
       ],
       "significant": true,
-      "comments_count": 7,
+      "comments_count": 11,
       "docket_id": "NHTSA-2026-1519"
     },
     {
@@ -4159,7 +4304,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 74,
+      "comments_count": 75,
       "docket_id": "NPS-2026-0265"
     },
     {
@@ -4188,7 +4333,7 @@
         "2900-AS68"
       ],
       "significant": null,
-      "comments_count": 9,
+      "comments_count": 10,
       "docket_id": "VA-2026-VBA-0397"
     },
     {
@@ -4566,7 +4711,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 195,
+      "comments_count": 209,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -4781,7 +4926,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 943,
+      "comments_count": 952,
       "docket_id": "FS-2026-0199"
     },
     {
@@ -4846,7 +4991,7 @@
         "0648-BN92"
       ],
       "significant": false,
-      "comments_count": 27,
+      "comments_count": 30,
       "docket_id": "NOAA-NMFS-2026-1750"
     },
     {
@@ -4994,7 +5139,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 167,
+      "comments_count": 193,
       "docket_id": "FNA-2026-0628"
     },
     {
@@ -5032,7 +5177,7 @@
         "0584-AF10"
       ],
       "significant": true,
-      "comments_count": 9174,
+      "comments_count": 9752,
       "docket_id": "FNA-2026-0661"
     },
     {
@@ -5146,7 +5291,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 44,
+      "comments_count": 47,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -5294,7 +5439,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 13598,
+      "comments_count": 13732,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -5332,7 +5477,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 16969,
+      "comments_count": 17241,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -5433,7 +5578,7 @@
         "0648-BN99"
       ],
       "significant": null,
-      "comments_count": 24431,
+      "comments_count": 25020,
       "docket_id": "NOAA-NMFS-2026-2410"
     },
     {
@@ -5585,46 +5730,8 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "CMS-2026-2344"
-    },
-    {
-      "title": "Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York",
-      "type": "Proposed Rule",
-      "abstract": "The Coast Guard proposes to temporarily modify the operating regulation that governs the Macombs Dam Bridge across the Harlem River, mile 3.2, between the Boroughs of Manhattan and the Bronx, New York City, New York. The bridge owner, New York City Department of Transportation (NYCDOT), submitted a request on August 31, 2026, to allow the bridge to remain in the closed position from February 1, 2027, through November 30, 2027, and facilitate rehabilitation of the bridge structure. We invite your comments on this proposed rulemaking.",
-      "document_number": "2026-22734",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22734/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22734.pdf",
-      "publication_date": "2026-11-06",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/USCG-2026-1338-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1625-AA09"
-      ],
-      "significant": false,
-      "comments_count": 1,
-      "docket_id": "USCG-2026-1338"
     },
     {
       "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 128 to the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 116 to the FMP for the Groundfish Fisheries of the Gulf of Alaska; Small Sablefish Release",
@@ -5665,44 +5772,6 @@
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
-      "title": "Endangered and Threatened Wildlife and Plants; Technical Corrections for 43 Wildlife and Plant Species on the Lists of Endangered and Threatened Wildlife and Plants",
-      "type": "Rule",
-      "abstract": "We, the U.S. Fish and Wildlife Service (Service), announce technical corrections for 43 wildlife and plant species under the Endangered Species Act of 1973, as amended (Act). For 7 wildlife species and 30 plant species that predominately occur in California and Nevada, we are revising the List of Endangered and Threatened Wildlife and the List of Endangered and Threatened Plants (\"the Lists\") to reflect the current scientifically accepted taxonomy and nomenclature of these species. We are also making commensurate revisions to the applicable critical habitat sections. Further, for six wildlife species occurring within the United States and territories, we are correcting errors in the Lists made in previous publications. The taxonomic, nomenclatural, and orthographic revisions and the corrections of publication errors are editorial in nature and involve no substantive changes to the Lists or any applicable regulations.",
-      "document_number": "2026-22682",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22682/endangered-and-threatened-wildlife-and-plants-technical-corrections-for-43-wildlife-and-plant",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22682.pdf",
-      "publication_date": "2026-11-06",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF THE INTERIOR",
-          "name": "Interior Department",
-          "id": 253,
-          "url": "https://www.federalregister.gov/agencies/interior-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
-          "parent_id": null,
-          "slug": "interior-department"
-        },
-        {
-          "raw_name": "Fish and Wildlife Service",
-          "name": "Fish and Wildlife Service",
-          "id": 197,
-          "url": "https://www.federalregister.gov/agencies/fish-and-wildlife-service",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/197",
-          "parent_id": 253,
-          "slug": "fish-and-wildlife-service"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/FWS-R8-ES-2026-0530-0001",
-      "effective_on": "2027-02-04",
-      "regulation_id_numbers": [
-        "1018-BB21"
-      ],
-      "significant": false,
-      "comments_count": 6,
-      "docket_id": "FWS-R8-ES-2026-0530"
-    },
-    {
       "title": "Special Supplemental Nutrition Program for Women, Infants, and Children (WIC): Online Ordering and Transactions and Food Delivery Revisions To Meet the Needs of a Modern, Data-Driven Program",
       "type": "Rule",
       "abstract": "This final rule considers public comments submitted in response to the proposed rule to remove barriers to online ordering and internet-based transactions in the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) published on February 23, 2023. USDA FNA is issuing this regulatory action to support State innovation and develop and implement modernized systems, while underscoring program integrity. It allows for the use of new technologies to improve the WIC shopping experience while increasing access to healthy foods for WIC participants. This final rule also complements the Program's complete transition to electronic benefit transfer (EBT) by streamlining and modernizing certain WIC food delivery regulations to support current technology and future innovation, and introduces measures to support a modern, data-driven program that uses new technologies for food delivery.",
@@ -5737,7 +5806,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 9,
+      "comments_count": 10,
       "docket_id": "FNA-2026-0595"
     },
     {
@@ -5920,87 +5989,6 @@
       "docket_id": "MARAD-2026-0728"
     },
     {
-      "title": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
-      "type": "Proposed Rule",
-      "abstract": "The Secretary proposes to amend the Notice of Final Priorities and Definitions--Secretary's Supplemental Priorities and Definitions on Evidence-Based Literacy, Education Choice, and Returning Education to the States published in the Federal Register on September 9, 2025, the Notice of Final Priority and Definitions--Secretary's Supplemental Priority and Definitions on Meaningful Learning Opportunities published in the Federal Register on February 12, 2026, the Notice of Final Priority and Definitions--Secretary's Supplemental Priority and Definitions on Career Pathways and Workforce Readiness published in the Federal Register on April 13, 2026, and the Notice of Final Priority and Definitions--Secretary's Supplemental Priority and Definitions on Advancing Artificial Intelligence in Education published in the Federal Register on April 13, 2026. The proposed amendments are needed to ensure that the U.S. Department of Education (ED, or the Department) has priorities that represent the full spectrum of learners, reflect the expertise of the Federal agencies that are active partners in our mission, and incorporate lessons learned from implementation in FY 2026 grant competitions.",
-      "document_number": "2026-22615",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22615.pdf",
-      "publication_date": "2026-11-05",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF EDUCATION",
-          "name": "Education Department",
-          "id": 126,
-          "url": "https://www.federalregister.gov/agencies/education-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/126",
-          "parent_id": null,
-          "slug": "education-department"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/ED-2026-OS-3169-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 75,
-      "docket_id": "ED-2026-OS-3169"
-    },
-    {
-      "title": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS",
-      "type": "Proposed Rule",
-      "abstract": "The Environmental Protection Agency (EPA) is proposing to approve a State Implementation Plan (SIP) revision submitted by the District of Columbia (DC, or the District). This revision incorporates regulatory updates made to the District's Enhanced motor vehicle emissions inspection and maintenance (I/M) program since the EPA's last SIP approval. The SIP revision also serves to certify that the District's existing Enhanced I/M program meets Clean Air Act (CAA) requirements for a Basic I/M program for the District's portion of the Washington, DC-MD-VA nonattainment area (the Washington nonattainment area) for the 2015 Ozone National Ambient Air Quality Standard (NAAQS).",
-      "document_number": "2026-22592",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22592/air-plan-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-maintenance-im",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22592.pdf",
-      "publication_date": "2026-11-05",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-1024-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 2,
-      "docket_id": "EPA-R03-OAR-2026-1024"
-    },
-    {
-      "title": "Air Quality Implementation Plans; California; San Joaquin Valley; 2015 8-Hour Ozone Nonattainment Area Requirements; and California Consumer Products Regulations",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Environmental Protection Agency (EPA) proposes to approve State implementation plan (SIP) revisions submitted by the State of California to meet Clean Air Act (CAA or \"Act\") requirements for the 2015 8-hour ozone national ambient air quality standards (NAAQS or \"standards\") in the San Joaquin Valley ozone nonattainment area (\"San Joaquin Valley\" or \"SJV\"). In this document, the EPA refers to these submissions collectively as the \"SJV 70 ppb Ozone SIP.\" The EPA proposes to approve the SJV 70 parts per billion (ppb) Ozone SIP as meeting the applicable ozone nonattainment area requirements for emissions inventories, reasonably available control measures, attainment demonstration, rate of progress and reasonable further progress, motor vehicle emissions budgets, and enhanced monitoring. The EPA is also initiating the adequacy process for the budgets included in this SIP submission through this proposed rule. The EPA also proposes to approve two SIP revisions amending the SIP to incorporate changes reflecting updates to California Air Resources Board (CARB) Consumer Products Regulations and Method 310, which apply statewide and upon which the SJV 70 ppb Ozone SIP relies. These regulations concern emissions of volatile organic compounds (VOC) from antiperspirants, deodorants, consumer products, and aerosol coating products, and Method 310 is used to determine the VOC and reactive organic compounds content of these products. The EPA proposes to approve these regulations for purposes of the State's SIP under the CAA.",
-      "document_number": "2026-22588",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22588/air-quality-implementation-plans-california-san-joaquin-valley-2015-8-hour-ozone-nonattainment-area",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22588.pdf",
-      "publication_date": "2026-11-05",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2026-8252-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 6,
-      "docket_id": "EPA-R09-OAR-2026-8252"
-    },
-    {
       "title": "Airworthiness Directives; Airbus SAS Airplanes",
       "type": "Proposed Rule",
       "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus SAS Model A318-111 and -112 airplanes; Model A319- 111, -112, -113, -114, -115, -131, -132, and -133 airplanes; Model A320-211, -212, -214, -216, -231, -232, and -233 airplanes; and Model A321-111, -112, -131, -211, -212, -213, -231, and -232 airplanes. This proposed AD was prompted by reports of damage to the YZ-axis attachment points on airplanes equipped with certain overhead stowage compartments (OHSC) bins. Investigations showed that bushings, retainer rings, and pins had migrated from their original positions. This proposed AD would require a one-time inspection for discrepancies of affected OHSC bins and, depending on findings, accomplishment of applicable corrective actions. This proposed AD would also prohibit the installation of affected parts. The FAA is proposing this AD to address the unsafe condition on these products.",
@@ -6037,87 +6025,6 @@
       "significant": false,
       "comments_count": 3,
       "docket_id": "FAA-2026-13800"
-    },
-    {
-      "title": "Approval and Promulgation of State Plans for Designated Facilities and Pollutants; Arizona; Control of Emissions From Existing Municipal Solid Waste Landfills",
-      "type": "Proposed Rule",
-      "abstract": "The Environmental Protection Agency (EPA) is proposing to approve a State plan submitted by the Maricopa County Air Quality Department (MCAQD). This plan pertains to the regulation of landfill gas and its components from existing municipal solid waste (MSW) landfills. Maricopa's county plan was submitted in response to the EPA's promulgation of Emissions Guidelines and Compliance Times for MSW landfills. This action is being taken under the Clean Air Act (CAA).",
-      "document_number": "2026-22585",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22585/approval-and-promulgation-of-state-plans-for-designated-facilities-and-pollutants-arizona-control-of",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22585.pdf",
-      "publication_date": "2026-11-05",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2026-5710-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 3,
-      "docket_id": "EPA-R09-OAR-2026-5710"
-    },
-    {
-      "title": "Approval and Promulgation of Delegation of Authority for Designated Facilities and Pollutants; Allegheny County; Delegation of Authority of the Federal Plan for Existing Municipal Solid Waste Landfills",
-      "type": "Proposed Rule",
-      "abstract": "The Environmental Protection Agency (EPA) is proposing to approve a request from the Allegheny County Health Department (ACHD) for delegation of authority to implement and enforce the Federal Plan requirements for existing Municipal Solid Waste (MSW) landfills within Allegheny County in the Commonwealth of Pennsylvania. On May 21, 2021, the EPA promulgated the Federal Plan for MSW landfills to fulfill the requirements of section 111(d) of the Clean Air Act (CAA). The Federal Plan addresses the implementation and enforcement of the emission guidelines applicable to existing MSW landfills located in areas not covered by an approved and currently effective State plan. The Federal Plan imposes emission limits and other control requirements for existing MSW landfills which will reduce designated pollutants.",
-      "document_number": "2026-22583",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22583/approval-and-promulgation-of-delegation-of-authority-for-designated-facilities-and-pollutants",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22583.pdf",
-      "publication_date": "2026-11-05",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-5021-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 3,
-      "docket_id": "EPA-R03-OAR-2026-5021"
-    },
-    {
-      "title": "Petition for Rulemaking of New Hope Now",
-      "type": "Proposed Rule",
-      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from New Hope Now and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
-      "document_number": "2026-22581",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22581/petition-for-rulemaking-of-new-hope-now",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22581.pdf",
-      "publication_date": "2026-11-05",
-      "agencies": [
-        {
-          "raw_name": "FEDERAL TRADE COMMISSION",
-          "name": "Federal Trade Commission",
-          "id": 192,
-          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
-          "parent_id": null,
-          "slug": "federal-trade-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-1783-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 3,
-      "docket_id": "FTC-2026-1783"
     },
     {
       "title": "Airworthiness Directives; Costruzioni Aeronautiche Tecnam S.P.A. Airplanes",
@@ -6326,7 +6233,7 @@
         "2120-AL86"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2022-1315"
     },
     {
@@ -6364,7 +6271,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FAA-2026-13795"
     },
     {
@@ -6621,7 +6528,7 @@
         "0930-AA40"
       ],
       "significant": null,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "SAMHSA-2026-0002"
     },
     {
@@ -6650,7 +6557,7 @@
         "0930-AA41"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "SAMHSA-2026-0001"
     },
     {
@@ -6677,7 +6584,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "EPA-HQ-OW-2026-4588"
     },
     {
@@ -6706,7 +6613,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 10549,
+      "comments_count": 10622,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -6746,42 +6653,6 @@
       "significant": false,
       "comments_count": 1,
       "docket_id": "FAA-2026-13869"
-    },
-    {
-      "title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
-      "type": "Proposed Rule",
-      "abstract": "The United States Copyright Office is conducting the tenth triennial rulemaking proceeding under the Digital Millennium Copyright Act (\"DMCA\"), concerning temporary exemptions to the DMCA's prohibition against circumvention of technological measures that control access to copyrighted works. Having carefully considered the petitions for new and renewal exemptions and comments received in response to the June 9, 2026 Notification of Inquiry, the Office announces the Register's intention to recommend all but one of the existing exemptions for renewal, and initiates three rounds of public comment on newly proposed exemptions. Comments submitted may not exceed twenty-five pages per class, excluding documentary evidence.",
-      "document_number": "2026-21939",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21939/exemptions-to-permit-circumvention-of-access-controls-on-copyrighted-works",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21939.pdf",
-      "publication_date": "2026-10-28",
-      "agencies": [
-        {
-          "raw_name": "LIBRARY OF CONGRESS",
-          "name": "Library of Congress",
-          "id": 277,
-          "url": "https://www.federalregister.gov/agencies/library-of-congress",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/277",
-          "parent_id": null,
-          "slug": "library-of-congress"
-        },
-        {
-          "raw_name": "Copyright Office",
-          "name": "Copyright Office, Library of Congress",
-          "id": 87,
-          "url": "https://www.federalregister.gov/agencies/copyright-office-library-of-congress",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/87",
-          "parent_id": 277,
-          "slug": "copyright-office-library-of-congress"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/COLC-2026-0100-0084",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 91,
-      "docket_id": "COLC-2026-0100"
     },
     {
       "title": "Airworthiness Directives; Airbus Helicopters",
@@ -6856,7 +6727,7 @@
         "2137-AF75"
       ],
       "significant": false,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "PHMSA-2025-0048"
     },
     {
@@ -6934,44 +6805,6 @@
       "significant": false,
       "comments_count": 0,
       "docket_id": "FAA-2026-11815"
-    },
-    {
-      "title": "Outbound Investment Security Program Regulations",
-      "type": "Proposed Rule",
-      "abstract": "This proposed rule sets forth regulations that would implement Subtitle C of the Comprehensive Outbound Investment National Security Act, which is codified at Title VIII of the Defense Production Act. The proposed rule would require United States persons to provide notification to the U.S. Department of the Treasury regarding certain transactions involving foreign persons that are engaged in notifiable technologies; and prohibit United States persons from engaging in certain other transactions involving foreign persons that are engaged in prohibited technologies. Where consistent with Title VIII, the proposed rule incorporates certain definitions and concepts from the current regulations governing the Outbound Investment Security Program. The proposed rule also would add applicability dates to the regulations, such that those regulations would continue to apply to activities that occurred within the relevant timeframe.",
-      "document_number": "2026-21786",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-26/pdf/2026-21786.pdf",
-      "publication_date": "2026-10-26",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF THE TREASURY",
-          "name": "Treasury Department",
-          "id": 497,
-          "url": "https://www.federalregister.gov/agencies/treasury-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
-          "parent_id": null,
-          "slug": "treasury-department"
-        },
-        {
-          "raw_name": "Office of Investment Security",
-          "name": "Investment Security Office",
-          "id": 603,
-          "url": "https://www.federalregister.gov/agencies/investment-security-office",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/603",
-          "parent_id": 497,
-          "slug": "investment-security-office"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/TREAS-DO-2026-0595-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1505-AC94"
-      ],
-      "significant": null,
-      "comments_count": 140,
-      "docket_id": "TREAS-DO-2026-0595"
     },
     {
       "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
@@ -7080,35 +6913,8 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 63,
+      "comments_count": 65,
       "docket_id": "FNA-2026-0496"
-    },
-    {
-      "title": "Utah Underground Injection Control Program; Class VI Primacy",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Environmental Protection Agency (EPA or Agency) has received a complete Underground Injection Control (UIC) program revision application from the State of Utah, requesting primary enforcement responsibility (primacy) for Class VI injection wells under Safe Drinking Water Act (SDWA) section 1422. The EPA's approval of the State's UIC program revision application would allow the Utah Department of Natural Resources, Division of Oil, Gas and Mining (DOGM) to issue and enforce compliance with UIC Class VI permits for injection wells used for geologic carbon sequestration. In this action, the EPA proposes to approve Utah's application to implement the UIC program for Class VI injection wells located within the State, except those on Indian lands for which the EPA retains primacy. The EPA has determined that Utah's UIC Class VI program meets Federal requirements for primacy under SDWA section 1422 and the applicable implementing regulations in 40 CFR parts 144, 145, and 146.",
-      "document_number": "2026-21618",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/22/2026-21618/utah-underground-injection-control-program-class-vi-primacy",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/pdf/2026-21618.pdf",
-      "publication_date": "2026-10-22",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OW-2026-0496-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 9,
-      "docket_id": "EPA-HQ-OW-2026-0496"
     },
     {
       "title": "Notification to Members/Shareholders",
@@ -7308,7 +7114,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 66,
+      "comments_count": 69,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -7592,7 +7398,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 47,
+      "comments_count": 49,
       "docket_id": "CFTC-2026-2179"
     },
     {
@@ -7630,142 +7436,8 @@
         "1651-AB60"
       ],
       "significant": true,
-      "comments_count": 13,
+      "comments_count": 14,
       "docket_id": "USCBP-2026-0992"
-    },
-    {
-      "title": "Low-Value Shipments",
-      "type": "Proposed Rule",
-      "abstract": "This document proposes to amend the U.S. Customs and Border Protection regulations to modify filing requirements for informal entries of goods valued at $2,500 or less and to establish a new electronic informal entry type for merchandise entering through the mail environment. This document also proposes other related changes such as requiring an additional data element for carriers pertaining to mail shipments and imposing bonding requirements for certain informal entries.",
-      "document_number": "2026-20650",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/08/2026-20650/low-value-shipments",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/pdf/2026-20650.pdf",
-      "publication_date": "2026-10-08",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "U.S. Customs and Border Protection",
-          "name": "U.S. Customs and Border Protection",
-          "id": 501,
-          "url": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/501",
-          "parent_id": 227,
-          "slug": "u-s-customs-and-border-protection"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/USCBP-2026-0298-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1685-AA38"
-      ],
-      "significant": null,
-      "comments_count": 9446,
-      "docket_id": "USCBP-2026-0298"
-    },
-    {
-      "title": "Clinical Laboratory Improvement Amendments of 1988 (CLIA); Virtual Access, Gynecologic Cytology Proficiency Testing (PT), Personnel Qualifications, and Other Changes",
-      "type": "Proposed Rule",
-      "abstract": "This proposed rule would amend the Clinical Laboratory Improvement Amendments of 1988 (CLIA) regulations to allow for virtual access under the CLIA certificate of the primary testing laboratory that generated the data, with the exception of the subspecialty of cytology, and the use of digital images for gynecologic cytology proficiency testing. This proposed rule also includes proposed changes to personnel qualification requirements and other proposed changes pertaining to SARS-CoV-2 reporting requirements, certificate requirements, test reporting requirements, enforcement requirements, public consultation requirements, and editorial and technical updates. These proposed updates aim to strengthen the Federal oversight of clinical laboratories and ensure accurate and reliable patient test results while adapting to modern technological capabilities and industry needs, including workforce shortages.",
-      "document_number": "2026-20613",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/08/2026-20613/clinical-laboratory-improvement-amendments-of-1988-clia-virtual-access-gynecologic-cytology",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/pdf/2026-20613.pdf",
-      "publication_date": "2026-10-08",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Centers for Medicare & Medicaid Services",
-          "name": "Centers for Medicare & Medicaid Services",
-          "id": 45,
-          "url": "https://www.federalregister.gov/agencies/centers-for-medicare-medicaid-services",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/45",
-          "parent_id": 221,
-          "slug": "centers-for-medicare-medicaid-services"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/CMS-2026-3235-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0938-AV89"
-      ],
-      "significant": null,
-      "comments_count": 850,
-      "docket_id": "CMS-2026-3235"
-    },
-    {
-      "title": "Investment Adviser Performance-Based Compensation Modernization",
-      "type": "Proposed Rule",
-      "abstract": "The Securities and Exchange Commission (the \"Commission\") is proposing to amend the rule under the Investment Advisers Act of 1940 that provides an exemption from the statutory prohibition on registered investment advisers receiving compensation on the basis of a share of capital gains in or capital appreciation of an advisory client's account. Specifically, the proposed amendments would expand the ability of investment advisers to receive this compensation from clients that are registered management investment companies and business development companies (collectively, \"regulated funds\"), subject to certain conditions. The proposal would relatedly amend certain regulated fund registration and reporting forms to require separate disclosure of all performance-based compensation paid by regulated funds to their investment adviser. The proposed rule amendments would also allow investment advisers to receive this compensation from additional clients by revising the rule's \"qualified client\" definition to include investors that meet the \"accredited investor\" definition in Regulation D under the Securities Act of 1933. The proposal would relatedly make conforming amendments to certain other rules under the Investment Advisers Act of 1940 whose provisions reference the \"qualified client\" definition.",
-      "document_number": "2026-20474",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20474/investment-adviser-performance-based-compensation-modernization",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-06/pdf/2026-20474.pdf",
-      "publication_date": "2026-10-06",
-      "agencies": [
-        {
-          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
-          "name": "Securities and Exchange Commission",
-          "id": 466,
-          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
-          "parent_id": null,
-          "slug": "securities-and-exchange-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": null,
-      "effective_on": "2026-10-06",
-      "regulation_id_numbers": [
-        "3235-AN59"
-      ],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": null
-    },
-    {
-      "title": "Adviser and Regulated Fund Custody Rules; Crypto Custody Rules",
-      "type": "Proposed Rule",
-      "abstract": "The Securities and Exchange Commission (the \"Commission\" or the \"SEC\") is proposing new custody rules under the Investment Company Act of 1940 (the \"Investment Company Act\") and amendments to related reporting and recordkeeping requirements to address how regulated investment companies may custody crypto securities and similar investments, and amendments to the custody rule and related reporting and recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") to address how registered investment advisers may custody client crypto funds and securities. We are also proposing to amend the current custody rules to modernize their requirements, to better address current industry practices and feedback, and to implement certain conforming amendments. We are also proposing amendments to the recordkeeping rules under the Investment Company Act and Advisers Act related to these proposed modernization amendments to the custody rules. Additionally, we are proposing to redesignate the custody rule under the Advisers Act and to make corresponding amendments to Form ADV and Form ADV-E for registered investment advisers to reflect the Advisers Act custody rule redesignation. We are also proposing amendments to Form ADV for registered investment advisers and Form N-CEN for regulated investment companies and to improve the quality of public disclosures made on these forms. We are also proposing to add new questions to Form ADV and Form N-CEN related to tokenized private funds and regulated investment company shares, respectively.",
-      "document_number": "2026-20466",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20466/adviser-and-regulated-fund-custody-rules-crypto-custody-rules",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-06/pdf/2026-20466.pdf",
-      "publication_date": "2026-10-06",
-      "agencies": [
-        {
-          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
-          "name": "Securities and Exchange Commission",
-          "id": 466,
-          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
-          "parent_id": null,
-          "slug": "securities-and-exchange-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": null,
-      "effective_on": "2026-10-06",
-      "regulation_id_numbers": [
-        "3235-AN46"
-      ],
-      "significant": true,
-      "comments_count": 0,
-      "docket_id": null
     },
     {
       "title": "Clarification of Certain Mariner Training Requirements",
@@ -7806,109 +7478,6 @@
       "docket_id": "USCG-2025-0392"
     },
     {
-      "title": "Nonclinical Testing Terminology",
-      "type": "Rule",
-      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is issuing a direct final rule that substitutes references to \"animal\" tests or studies with \"nonclinical\" tests or studies, adds a definition of the terms \"nonclinical test\" and \"nonclinical study,\" and makes other comparable or conforming amendments in certain safety and reporting sections of its regulations. The direct final rule also substitutes \"nonclinical\" for \"preclinical\" and \"in vitro\" for consistency in terminology. The Agency is issuing these amendments directly as a final rule because we believe they are noncontroversial changes in terminology that are not expected to affect industry practice and FDA anticipates no significant adverse comments. These amendments align with recent amendments to the Federal Food, Drug, and Cosmetic Act (FD&C Act) and the Public Health Service Act (PHS Act) and are intended to remove an emphasis, in certain places, on the use of animal testing as the only scientific methodology to assess the safety of a drug in the nonclinical setting. These changes may also foster the development and use of scientifically valid new testing methodologies, potentially improving predictive accuracy of product safety testing while replacing, reducing, or refining animal use. The rule adds no new requirements.",
-      "document_number": "2026-19350",
-      "html_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/pdf/2026-19350.pdf",
-      "publication_date": "2026-09-22",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Food and Drug Administration",
-          "name": "Food and Drug Administration",
-          "id": 199,
-          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
-          "parent_id": 221,
-          "slug": "food-and-drug-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/FDA-2026-N-5347-0002",
-      "effective_on": "2027-02-04",
-      "regulation_id_numbers": [
-        "0910-AJ27"
-      ],
-      "significant": null,
-      "comments_count": 5314,
-      "docket_id": "FDA-2026-N-5347"
-    },
-    {
-      "title": "Nonclinical Testing Terminology",
-      "type": "Proposed Rule",
-      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is proposing to substitute references to \"animal\" tests or studies with \"nonclinical\" tests or studies, add a definition of the terms \"nonclinical test\" and \"nonclinical study,\" and make other comparable or conforming amendments in certain safety and reporting sections of its regulations. The proposed rule would also substitute \"nonclinical\" for \"preclinical\" and \"in vitro\" for consistency in terminology. These proposed amendments align with recent amendments to the Federal Food, Drug, and Cosmetic Act (FD&C Act) and the Public Health Service Act (PHS Act) and are intended to remove an emphasis, in certain places, on the use of animal testing as the only scientific methodology to assess the safety of a drug in the nonclinical setting. These changes may also foster the development and use of scientifically valid new testing methodologies, potentially improving predictive accuracy of product safety testing while replacing, reducing, or refining animal use. The proposed rule would add no new requirements.",
-      "document_number": "2026-19349",
-      "html_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/pdf/2026-19349.pdf",
-      "publication_date": "2026-09-22",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Food and Drug Administration",
-          "name": "Food and Drug Administration",
-          "id": 199,
-          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
-          "parent_id": 221,
-          "slug": "food-and-drug-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": "http://www.regulations.gov/commenton/FDA-2026-N-5347-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0910-AJ27"
-      ],
-      "significant": null,
-      "comments_count": 428,
-      "docket_id": "FDA-2026-N-5347"
-    },
-    {
-      "title": "Unleashing Unlicensed Spectrum for Direct-to-Device",
-      "type": "Proposed Rule",
-      "abstract": "The Federal Communications Commission (Commission or FCC) issues a Notice of Proposed Rulemaking proposes to expand opportunities for direct-to-device (D2D) communications by permitting certain unlicensed devices to communicate with satellites on a non-interference basis. Building on recent market growth and new industry investment in D2D technologies, the NPRM explores adding satellite allocations in specific unlicensed bands, clarifying that equipment may operate within spacecraft, and establishing a flexible regulatory framework that preserves incumbent operations while enabling continued innovation. The Commission seeks comment on technical, licensing, and policy considerations to support expanded D2D connectivity and ensure coexistence with existing services.",
-      "document_number": "2026-18282",
-      "html_url": "https://www.federalregister.gov/documents/2026/09/08/2026-18282/unleashing-unlicensed-spectrum-for-direct-to-device",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-08/pdf/2026-18282.pdf",
-      "publication_date": "2026-09-08",
-      "agencies": [
-        {
-          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
-          "name": "Federal Communications Commission",
-          "id": 161,
-          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
-          "parent_id": null,
-          "slug": "federal-communications-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-07",
-      "comment_url": null,
-      "effective_on": "2026-11-09",
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": null
-    },
-    {
       "title": "Substances Generally Recognized as Safe",
       "type": "Proposed Rule",
       "abstract": "The Food and Drug Administration (FDA or we) is proposing to require the submission of generally recognized as safe (GRAS) notices for the use of a human or animal food substance purported to be GRAS under the conditions of its intended use under the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
@@ -7943,7 +7512,7 @@
         "0910-AJ02"
       ],
       "significant": true,
-      "comments_count": 6799,
+      "comments_count": 8055,
       "docket_id": "FDA-2025-N-3262"
     }
   ]
