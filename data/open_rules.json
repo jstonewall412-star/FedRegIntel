@@ -1,8 +1,263 @@
 {
-  "updated_at": "2026-12-08T19:32:57.734319+00:00",
-  "as_of": "2026-12-08",
-  "count": 215,
+  "updated_at": "2026-12-09T22:28:57.060605+00:00",
+  "as_of": "2026-12-09",
+  "count": 221,
   "documents": [
+    {
+      "title": "Petition for Rulemaking of Matheus Garcia Pereira",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Matheus Garcia Pereira and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-24976",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24976/petition-for-rulemaking-of-matheus-garcia-pereira",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24976.pdf",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-08",
+      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-2014-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FTC-2026-2014"
+    },
+    {
+      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2017-14-15 and AD 2019-03-22, which apply to certain Bombardier, Inc., Model BD-700-1A10 and BD-700-1A11 airplanes. AD 2017-14-15 requires a revision to the maintenance or inspection program to incorporate certification maintenance requirement tasks that introduce functional tests of the control cable tension. AD 2019-03-22 requires a revision of the existing maintenance or inspection program, as applicable, a general visual inspection for damage of a certain cotter pin present on certain configurations of the nose landing gear (NLG) strut assembly and for the modification number shown on the identification plate for the NLG strut, and modification of the NLG retraction actuator hardware on any damaged NLG strut assembly. AD 2019-03-22 also prohibits incorporating certain service information on NLG strut assemblies. Since the FAA issued AD 2017-14-15 and AD 2019-03-22, the FAA has determined that new or more restrictive airworthiness limitations are necessary. This proposed AD would continue to require all actions in AD 2017-14-15 and AD 2019-03-22 and would require revising the existing maintenance or inspection program, as applicable, to incorporate new or more restrictive airworthiness limitations. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-24968",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24968/airworthiness-directives-bombardier-inc-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24968.pdf",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-25",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15294-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15294"
+    },
+    {
+      "title": "Airworthiness Directives; Engine Alliance Engines",
+      "type": "Rule",
+      "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain Engine Alliance (EA) Model GP7270, GP7272, and GP7277 engines. This AD was prompted by damage found on the stages 2-5 high-pressure compressor (HPC) spool aft flange bolthole. This AD requires performing inspections of the stages 2-5 HPC spool aft flange boltholes, inspections of the bolted joint torque of the stages 2-5 HPC spool, stage 6 HPC disk, and stages 7-9 compressor rotor spool nuts, or visual inspection of the HPC module for damage and, depending on the results of the inspections, replacement with serviceable parts. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-24950",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24950/airworthiness-directives-engine-alliance-engines",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24950.pdf",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-25",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15288-0001",
+      "effective_on": "2026-12-24",
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15288"
+    },
+    {
+      "title": "Airworthiness Directives; Pratt & Whitney Engines",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Pratt & Whitney (PW) Model F117-PW-100, PW2037, PW2037M, and PW2040 engines. This proposed AD was prompted by multiple shop findings of missing, displaced, and loose high-pressure turbine (HPT) 2nd stage blade retaining plate assembly rivets due to nonconforming riveting procedures. This proposed AD would require visual inspection of the HPT 2nd stage blade retaining plate assembly for loose or missing rivets and plugs and, depending on the results of the inspection, additional inspections or removal and replacement of certain parts. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-24948",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24948/airworthiness-directives-pratt-and-whitney-engines",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24948.pdf",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-25",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15296-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15296"
+    },
+    {
+      "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
+      "type": "Proposed Rule",
+      "abstract": "The Agricultural Marketing Service (AMS), Federal Grain Inspection Service (FGIS or Service) invites comments on a proposal to amend its pulse and other commodity inspection user fee regulations to adopt standardized AMS user-fee calculations beginning in FY 2028. This proposed rulemaking would also make specified conforming changes and a technical change to the regulations. Currently, AMS publishes regulatory text in the Code of Federal Regulations (CFR) for each of the service fees it collects. The methodology used to calculate and implement the fees charged by AMS user-funded programs would be specified in the regulations, and the fees posted on the AMS website. Commodities with inspection fees under these regulations include pulses like dry beans, peas, and lentils; hops; and processed commodities like flour, syrup, soybean meal, and dried distillers grains with solubles (DDGS).",
+      "document_number": "2026-24946",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24946/process-for-establishing-commodity-inspection-service-rates-other-than-rice-and-grain-and-removal-of",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24946.pdf",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Agricultural Marketing Service",
+          "name": "Agricultural Marketing Service",
+          "id": 9,
+          "url": "https://www.federalregister.gov/agencies/agricultural-marketing-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/9",
+          "parent_id": 12,
+          "slug": "agricultural-marketing-service"
+        }
+      ],
+      "comments_close_on": "2027-01-08",
+      "comment_url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0581-AE60"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "AMS_FRDOC_0001"
+    },
+    {
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA is revising a notice of proposed rulemaking (NPRM) that would have applied to certain The Boeing Company Model 737-700, 737-800, 737-900, and 737-900ER series airplanes and Model 737-8, and 737-9 airplanes. This action revises the NPRM by adding The Boeing Company Model 737-7, 737-10 and 737-8200 airplanes to the applicability, and mandating specific procedures for replacement of the lavatory bifold door latches. The FAA is proposing this airworthiness directive (AD) to address the unsafe condition on these products. Since these actions would impose an additional burden over that in the NPRM, the FAA is requesting comments on this SNPRM.",
+      "document_number": "2026-24917",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24917/airworthiness-directives-the-boeing-company-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24917.pdf",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-25",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2025-0349-0014",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2025-0349"
+    },
+    {
+      "title": "Substances Generally Recognized as Safe; Extension of Comment Period",
+      "type": "Proposed Rule",
+      "abstract": "The Food and Drug Administration (FDA or we) is extending the comment period for the proposed rule titled \"Substances Generally Recognized as Safe\" that appeared in the Federal Register of August 11, 2026. We are taking this action after considering requests for an extension to allow interested parties additional time to submit comments.",
+      "document_number": "2026-24900",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24900.pdf",
+      "publication_date": "2026-12-09",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-08",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0910-AJ02"
+      ],
+      "significant": true,
+      "comments_count": 0,
+      "docket_id": "FDA-2025-N-3262"
+    },
     {
       "title": "Regulation Customer Protection & Identification",
       "type": "Proposed Rule",
@@ -29,7 +284,7 @@
         "3038-AF84"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "CFTC-2026-2476"
     },
     {
@@ -67,7 +322,7 @@
         "2120-AM45"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FAA-2026-9939"
     },
     {
@@ -105,7 +360,7 @@
         "2120-AM44"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-9938"
     },
     {
@@ -143,7 +398,7 @@
         "0648-BO62"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 7,
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
@@ -374,12 +629,12 @@
         }
       ],
       "comments_close_on": "2027-01-04",
-      "comment_url": "http://www.regulations.gov/commenton/EPA_FRDOC_0001-33318",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-1024-0004",
       "effective_on": "2026-11-05",
       "regulation_id_numbers": [],
       "significant": null,
       "comments_count": 1,
-      "docket_id": "EPA_FRDOC_0001"
+      "docket_id": "EPA-R03-OAR-2026-1024"
     },
     {
       "title": "Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
@@ -526,7 +781,7 @@
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FDA-2026-N-3565"
     },
     {
@@ -564,7 +819,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 1256,
+      "comments_count": 2147,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -596,7 +851,7 @@
         "1093-AA31"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 5,
       "docket_id": "DOI-2026-0364"
     },
     {
@@ -708,7 +963,7 @@
         "1506-AB79"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FINCEN-2026-0331"
     },
     {
@@ -775,7 +1030,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 286,
+      "comments_count": 471,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -916,7 +1171,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 12,
+      "comments_count": 23,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -1219,14 +1474,14 @@
         }
       ],
       "comments_close_on": "2027-03-01",
-      "comment_url": "http://www.regulations.gov/commenton/ATF_FRDOC_0001-0099",
+      "comment_url": "http://www.regulations.gov/commenton/ATF-2026-0430-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "1140-AB06"
       ],
       "significant": null,
       "comments_count": 3,
-      "docket_id": "ATF_FRDOC_0001"
+      "docket_id": "ATF-2026-0430"
     },
     {
       "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
@@ -1263,7 +1518,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 34,
+      "comments_count": 45,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -1509,7 +1764,7 @@
         "0970-AD45"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "ACF-2026-0793"
     },
     {
@@ -1547,7 +1802,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 18,
+      "comments_count": 26,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -1842,7 +2097,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 231,
+      "comments_count": 258,
       "docket_id": "FS-2018-0052"
     },
     {
@@ -2021,7 +2276,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13834"
     },
     {
@@ -2227,7 +2482,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 3,
       "docket_id": "EPA-R08-OAR-2026-4555"
     },
     {
@@ -2545,7 +2800,7 @@
         "1018-BH42"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FWS-R4-ES-2024-0045"
     },
     {
@@ -2583,7 +2838,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 9357,
+      "comments_count": 11408,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -2650,7 +2905,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 10,
+      "comments_count": 14,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -3178,7 +3433,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2651,
+      "comments_count": 2672,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -3205,7 +3460,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 8,
       "docket_id": "FTC-2026-1849"
     },
     {
@@ -3272,7 +3527,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 28,
+      "comments_count": 29,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -3453,7 +3708,7 @@
         "2900-AS94"
       ],
       "significant": null,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "VA-2026-VBA-0463"
     },
     {
@@ -3792,7 +4047,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 24,
+      "comments_count": 28,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -3971,7 +4226,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1062,
+      "comments_count": 1082,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -4201,7 +4456,7 @@
         "2127-AM70"
       ],
       "significant": true,
-      "comments_count": 11,
+      "comments_count": 17,
       "docket_id": "NHTSA-2026-1519"
     },
     {
@@ -4494,7 +4749,7 @@
         "1082-AA05"
       ],
       "significant": null,
-      "comments_count": 23,
+      "comments_count": 24,
       "docket_id": "BSEE-2026-0133"
     },
     {
@@ -4711,7 +4966,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 209,
+      "comments_count": 218,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -4747,7 +5002,7 @@
       "effective_on": "2026-11-12",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "DEA-2026-2080"
     },
     {
@@ -4926,7 +5181,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 952,
+      "comments_count": 992,
       "docket_id": "FS-2026-0199"
     },
     {
@@ -4991,7 +5246,7 @@
         "0648-BN92"
       ],
       "significant": false,
-      "comments_count": 30,
+      "comments_count": 32,
       "docket_id": "NOAA-NMFS-2026-1750"
     },
     {
@@ -5139,7 +5394,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 193,
+      "comments_count": 232,
       "docket_id": "FNA-2026-0628"
     },
     {
@@ -5291,7 +5546,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 47,
+      "comments_count": 48,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -5439,7 +5694,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 13732,
+      "comments_count": 13900,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -5477,7 +5732,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 17241,
+      "comments_count": 17458,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -5540,7 +5795,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 7,
       "docket_id": "AMS-SC-25-0881"
     },
     {
@@ -5578,7 +5833,7 @@
         "0648-BN99"
       ],
       "significant": null,
-      "comments_count": 25020,
+      "comments_count": 25433,
       "docket_id": "NOAA-NMFS-2026-2410"
     },
     {
@@ -5616,7 +5871,7 @@
         "2120-AM33"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 9,
       "docket_id": "FAA-2026-9942"
     },
     {
@@ -5654,7 +5909,7 @@
         "2120-AM43"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FAA-2026-9937"
     },
     {
@@ -5692,7 +5947,7 @@
         "2120-AM37"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FAA-2026-9943"
     },
     {
@@ -5730,7 +5985,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "CMS-2026-2344"
     },
     {
@@ -5768,7 +6023,7 @@
         "0648-BO62"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
@@ -5806,7 +6061,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "FNA-2026-0595"
     },
     {
@@ -6528,7 +6783,7 @@
         "0930-AA40"
       ],
       "significant": null,
-      "comments_count": 15,
+      "comments_count": 16,
       "docket_id": "SAMHSA-2026-0002"
     },
     {
@@ -6613,7 +6868,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 10622,
+      "comments_count": 15892,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -6913,7 +7168,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 65,
+      "comments_count": 69,
       "docket_id": "FNA-2026-0496"
     },
     {
@@ -7114,7 +7369,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 69,
+      "comments_count": 77,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -7152,46 +7407,8 @@
         "1024-AF12"
       ],
       "significant": null,
-      "comments_count": 13,
+      "comments_count": 15,
       "docket_id": "NPS-2026-0232"
-    },
-    {
-      "title": "Powered Air Purifying Respirators (PAPRs) in Underground Mines",
-      "type": "Proposed Rule",
-      "abstract": "In response to a public request, the Mine Safety and Health Administration (MSHA) is reopening the rulemaking record and is scheduling a virtual public hearing on the Agency's proposed rule published on July 1, 2025, titled, \"Powered Air Purifying Respirators (PAPRs) in Underground Mines.\"",
-      "document_number": "2026-21154",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/16/2026-21154/powered-air-purifying-respirators-paprs-in-underground-mines",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/pdf/2026-21154.pdf",
-      "publication_date": "2026-10-16",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Mine Safety and Health Administration",
-          "name": "Mine Safety and Health Administration",
-          "id": 288,
-          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
-          "parent_id": 271,
-          "slug": "mine-safety-and-health-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-08",
-      "comment_url": "http://www.regulations.gov/commenton/MSHA-2025-0089-0016",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1219-AC17"
-      ],
-      "significant": false,
-      "comments_count": 5,
-      "docket_id": "MSHA-2025-0089"
     },
     {
       "title": "Implementation of Electronic Submission of Mariner Course Completion Data",
@@ -7340,7 +7557,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 21,
+      "comments_count": 22,
       "docket_id": "FMC-2026-0463"
     },
     {
@@ -7398,7 +7615,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 49,
+      "comments_count": 50,
       "docket_id": "CFTC-2026-2179"
     },
     {
@@ -7512,7 +7729,7 @@
         "0910-AJ02"
       ],
       "significant": true,
-      "comments_count": 8055,
+      "comments_count": 8397,
       "docket_id": "FDA-2025-N-3262"
     }
   ]
