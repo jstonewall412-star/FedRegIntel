@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T00:13:47.378379+00:00",
-  "as_of": "2026-12-10",
-  "count": 225,
+  "updated_at": "2026-12-11T06:12:55.006308+00:00",
+  "as_of": "2026-12-11",
+  "count": 220,
   "documents": [
     {
       "title": "Airworthiness Directives; Airbus SAS Airplanes",
@@ -250,9 +250,9 @@
           "slug": "federal-communications-commission"
         }
       ],
-      "comments_close_on": "2027-01-11",
+      "comments_close_on": "2027-01-25",
       "comment_url": null,
-      "effective_on": null,
+      "effective_on": "2027-01-11",
       "regulation_id_numbers": [],
       "significant": null,
       "comments_count": 0,
@@ -277,9 +277,9 @@
           "slug": "federal-communications-commission"
         }
       ],
-      "comments_close_on": "2027-01-11",
+      "comments_close_on": "2027-02-08",
       "comment_url": null,
-      "effective_on": null,
+      "effective_on": "2027-01-11",
       "regulation_id_numbers": [],
       "significant": null,
       "comments_count": 0,
@@ -320,7 +320,7 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 31,
       "docket_id": "FMCSA-2023-0257"
     },
     {
@@ -745,7 +745,7 @@
         "0648-BO62"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
@@ -1090,7 +1090,7 @@
         "3076-AA32"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FMCS-2026-0232"
     },
     {
@@ -1128,7 +1128,7 @@
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 7,
+      "comments_count": 10,
       "docket_id": "FDA-2026-N-3565"
     },
     {
@@ -1166,7 +1166,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 3812,
+      "comments_count": 5012,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -1377,7 +1377,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 558,
+      "comments_count": 597,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -1415,7 +1415,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 4,
       "docket_id": "FAA-2026-15412"
     },
     {
@@ -1518,7 +1518,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 24,
+      "comments_count": 27,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -1686,7 +1686,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "NOAA-NMFS-2026-2674"
     },
     {
@@ -1865,7 +1865,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 59,
+      "comments_count": 70,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -2149,7 +2149,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 33,
+      "comments_count": 36,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -2187,7 +2187,7 @@
         "1018-BH31"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FWS-R1-ES-2024-0121"
     },
     {
@@ -2330,7 +2330,7 @@
         "0560-AI70"
       ],
       "significant": false,
-      "comments_count": 10,
+      "comments_count": 13,
       "docket_id": "USDA-2026-0001"
     },
     {
@@ -2444,7 +2444,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 274,
+      "comments_count": 299,
       "docket_id": "FS-2018-0052"
     },
     {
@@ -2690,7 +2690,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 12,
+      "comments_count": 14,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -2748,7 +2748,7 @@
         "2050-AH51"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "EPA-HQ-OLEM-2026-2773"
     },
     {
@@ -3109,7 +3109,7 @@
         "1018-BI86"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FWS-R2-ES-2026-2278"
     },
     {
@@ -3742,7 +3742,7 @@
         "1018-BH87"
       ],
       "significant": false,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FWS-R2-ES-2026-1651"
     },
     {
@@ -3874,7 +3874,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 30,
+      "comments_count": 32,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -4055,7 +4055,7 @@
         "2900-AS94"
       ],
       "significant": null,
-      "comments_count": 12,
+      "comments_count": 13,
       "docket_id": "VA-2026-VBA-0463"
     },
     {
@@ -4198,7 +4198,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 16,
+      "comments_count": 18,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -4239,7 +4239,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 54,
+      "comments_count": 58,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -4394,7 +4394,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 34,
+      "comments_count": 43,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -4573,7 +4573,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1100,
+      "comments_count": 1107,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -4727,7 +4727,7 @@
         "3150-AL43"
       ],
       "significant": null,
-      "comments_count": 16,
+      "comments_count": 17,
       "docket_id": "NRC-2025-0974"
     },
     {
@@ -4767,44 +4767,6 @@
       "significant": null,
       "comments_count": 8,
       "docket_id": "NOAA-NMFS-2026-0397"
-    },
-    {
-      "title": "Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles",
-      "type": "Proposed Rule",
-      "abstract": "In response to requests from the Alliance for Automotive Innovation (the Alliance), Society of Automotive Engineers (SAE) International, and Gatik AI Inc. (Gatik), NHTSA is announcing a 15-day extension of the public comment period for the notice of proposed rulemaking (NPRM) published on October 26, 2026 proposing to amend Federal Motor Vehicle Safety Standard (FMVSS) No. 108, \"Lamps, reflective devices, and associated equipment.\" The proposed modifications would distinguish how regulations apply to vehicles with and without manually operated driving controls. The comment period for the notice was originally scheduled to end on November 25, 2026. It will now end on December 10, 2026.",
-      "document_number": "2026-23239",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23239/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23239.pdf",
-      "publication_date": "2026-11-16",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "National Highway Traffic Safety Administration",
-          "name": "National Highway Traffic Safety Administration",
-          "id": 345,
-          "url": "https://www.federalregister.gov/agencies/national-highway-traffic-safety-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/345",
-          "parent_id": 492,
-          "slug": "national-highway-traffic-safety-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-10",
-      "comment_url": "http://www.regulations.gov/commenton/NHTSA-2026-1519-0057",
-      "effective_on": "2026-10-26",
-      "regulation_id_numbers": [
-        "2127-AM70"
-      ],
-      "significant": true,
-      "comments_count": 21,
-      "docket_id": "NHTSA-2026-1519"
     },
     {
       "title": "Air Plan Approval; AK; Fairbanks PM2.5 Boundary Redesignation and Clean Data Determination",
@@ -4906,7 +4868,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 447,
+      "comments_count": 767,
       "docket_id": "NPS-2026-0265"
     },
     {
@@ -5096,7 +5058,7 @@
         "1082-AA05"
       ],
       "significant": null,
-      "comments_count": 26,
+      "comments_count": 28,
       "docket_id": "BSEE-2026-0133"
     },
     {
@@ -5313,7 +5275,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 221,
+      "comments_count": 249,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -5349,7 +5311,7 @@
       "effective_on": "2026-11-12",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 9,
+      "comments_count": 12,
       "docket_id": "DEA-2026-2080"
     },
     {
@@ -5593,7 +5555,7 @@
         "0648-BN92"
       ],
       "significant": false,
-      "comments_count": 33,
+      "comments_count": 37,
       "docket_id": "NOAA-NMFS-2026-1750"
     },
     {
@@ -5707,82 +5669,6 @@
       "docket_id": "FAA-2026-9408"
     },
     {
-      "title": "Modification to Work Requirements for Able-Bodied Adults",
-      "type": "Proposed Rule",
-      "abstract": "The proposed rule would codify USDA's regulatory implementation of provisions of the One Big Beautiful Bill Act of 2025 (OBBB) changing the three-month time limit for certain participants subject to work requirements in the Supplemental Nutrition Assistance Program (SNAP). These changes include modifying the list of exceptions from the time limit for certain populations; updating requirements for areas to qualify for waivers of the time limit; and adding the temporary good faith exemptions in Alaska and Hawaii. Additionally, this rule proposes to strengthen requirements for requesting waivers of the time limit and revise the SNAP definition of a homeless individual.",
-      "document_number": "2026-22944",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22944/modification-to-work-requirements-for-able-bodied-adults",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22944.pdf",
-      "publication_date": "2026-11-10",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Food and Nutrition Administration",
-          "name": "Food and Nutrition Administration",
-          "id": 625,
-          "url": "https://www.federalregister.gov/agencies/food-and-nutrition-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/625",
-          "parent_id": 12,
-          "slug": "food-and-nutrition-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-10",
-      "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0628-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0584-AF09"
-      ],
-      "significant": null,
-      "comments_count": 298,
-      "docket_id": "FNA-2026-0628"
-    },
-    {
-      "title": "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility",
-      "type": "Proposed Rule",
-      "abstract": "Under section 5(a) of the Food and Nutrition Act of 2008, households in which each member receives benefits under a State program funded by Temporary Assistance for Needy Families (TANF) are categorically eligible for the Supplemental Nutrition Assistance Program (SNAP). Current SNAP regulations consider TANF benefits to include both cash assistance and non-cash or in-kind benefits or services from TANF-funded programs. This proposal would limit categorical eligibility to only households that receive TANF assistance, as defined at 45 CFR 260.31. These revisions would ensure that SNAP benefits are targeted to needy households that have qualified for TANF assistance while still aligning categorical eligibility's statutory purpose of simplifying program administration. A 100-word summary of this rule has been posted to www.regulations.gov and can be found here.",
-      "document_number": "2026-22936",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22936.pdf",
-      "publication_date": "2026-11-10",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Food and Nutrition Administration",
-          "name": "Food and Nutrition Administration",
-          "id": 625,
-          "url": "https://www.federalregister.gov/agencies/food-and-nutrition-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/625",
-          "parent_id": 12,
-          "slug": "food-and-nutrition-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-10",
-      "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0661-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0584-AF10"
-      ],
-      "significant": true,
-      "comments_count": 11485,
-      "docket_id": "FNA-2026-0661"
-    },
-    {
       "title": "Airworthiness Directives; Leonardo S.p.a. Helicopters",
       "type": "Proposed Rule",
       "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2024-05-07, which applies to all Leonardo S.p.a. Model AW189 helicopters. AD 2024-05-07 requires revising the airworthiness limitations section (ALS) of the existing helicopter maintenance manual or instructions for continued airworthiness (ICA) and the existing approved maintenance or inspection program, as applicable. Since the FAA issued AD 2024-05-07, it was determined that new or more restrictive airworthiness limitations are necessary. This proposed AD would require revising the ALS of the existing maintenance manual or ICA and the existing approved maintenance or inspection program, as applicable. The FAA is proposing this AD to address the unsafe condition on these products.",
@@ -5893,7 +5779,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 52,
+      "comments_count": 56,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -5935,78 +5821,6 @@
       "docket_id": "FAA-2026-13808"
     },
     {
-      "title": "Color Additive Petition From the International Association of Color Manufacturers; Request To Amend the Color Additive Regulations To Remove the Solvents Methylene Chloride, Trichloroethylene, and Ethylene Dichloride",
-      "type": "Rule",
-      "abstract": "The Food and Drug Administration (FDA or we) is partially granting a color additive petition submitted by the International Association of Color Manufacturers (IACM or petitioner), by amending our color additive regulations, on the basis of abandonment, to remove the authorized uses of methylene chloride, trichloroethylene, and ethylene dichloride from the list of authorized extraction solvents for annatto extract, paprika oleoresin, and turmeric oleoresin. The petitioner provided data demonstrating that these uses have been permanently abandoned. FDA is denying as moot the portion of the petition proposing that the color additive regulations be amended, on the basis of abandonment, to no longer authorize the use of methylene chloride as a diluent in color additive mixtures in inks for marking fruit and vegetables. This request is moot because the authorization for this use has been removed, on the basis of the Delaney Clause, in response to a separate petition.",
-      "document_number": "2026-22866",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22866/color-additive-petition-from-the-international-association-of-color-manufacturers-request-to-amend",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22866.pdf",
-      "publication_date": "2026-11-10",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Food and Drug Administration",
-          "name": "Food and Drug Administration",
-          "id": 199,
-          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
-          "parent_id": 221,
-          "slug": "food-and-drug-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-10",
-      "comment_url": "http://www.regulations.gov/commenton/FDA-2026-C-3071-0006",
-      "effective_on": "2027-01-11",
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 3,
-      "docket_id": "FDA-2026-C-3071"
-    },
-    {
-      "title": "Color Additive Petition From Environmental Defense Fund et al.; Request To Amend the Color Additive Regulations To Remove the Solvents Ethylene Dichloride, Methylene Chloride, and Trichloroethylene",
-      "type": "Rule",
-      "abstract": "The Food and Drug Administration (FDA or we) is partially granting a color additive petition submitted by Environmental Defense Fund et al. (petitioners), by amending our color additive regulations, on the basis of the Delaney Clause, to remove the authorized use of methylene chloride as a diluent in color additive mixtures in inks for marking fruit and vegetables. The petitioners provided data demonstrating that this additive induces cancer in laboratory animals. We are denying the remaining petition requests to remove ethylene dichloride, methylene chloride, and trichloroethylene from the list of authorized extraction solvents for annatto extract, paprika oleoresin, and turmeric oleoresin, because any residue of the solvent would be an impurity in the color additive and such impurities are not subject to the Delaney Clause.",
-      "document_number": "2026-22865",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22865/color-additive-petition-from-environmental-defense-fund-et-al-request-to-amend-the-color-additive",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22865.pdf",
-      "publication_date": "2026-11-10",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Food and Drug Administration",
-          "name": "Food and Drug Administration",
-          "id": 199,
-          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
-          "parent_id": 221,
-          "slug": "food-and-drug-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-10",
-      "comment_url": "http://www.regulations.gov/commenton/FDA-2023-C-5679-0039",
-      "effective_on": "2027-01-11",
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 5,
-      "docket_id": "FDA-2023-C-5679"
-    },
-    {
       "title": "Revision of Regulations for Planning, Programming, Budgeting",
       "type": "Proposed Rule",
       "abstract": "The BLM proposes to amend existing regulations that establish the procedures to prepare, revise, or amend land use plans pursuant to the Federal Land Policy and Management Act, as amended (FLPMA). We solicit comment on all aspects of this proposed rule.",
@@ -6041,7 +5855,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 18347,
+      "comments_count": 26894,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -6079,7 +5893,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 17641,
+      "comments_count": 18283,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -6220,7 +6034,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "FNA-2026-0595"
     },
     {
@@ -6647,7 +6461,7 @@
         "2120-AL86"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2022-1315"
     },
     {
@@ -7027,7 +6841,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 27545,
+      "comments_count": 29301,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -7179,7 +6993,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-11816"
     },
     {
@@ -7217,7 +7031,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FAA-2026-11815"
     },
     {
@@ -7327,7 +7141,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 71,
+      "comments_count": 72,
       "docket_id": "FNA-2026-0496"
     },
     {
@@ -7356,7 +7170,7 @@
         "3133-AG24"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 6,
       "docket_id": "NCUA-2026-1888"
     },
     {
@@ -7528,7 +7342,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 90,
+      "comments_count": 101,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -7716,7 +7530,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 27,
+      "comments_count": 32,
       "docket_id": "FMC-2026-0463"
     },
     {
@@ -7774,7 +7588,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 51,
+      "comments_count": 54,
       "docket_id": "CFTC-2026-2179"
     },
     {
