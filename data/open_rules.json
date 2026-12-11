@@ -1,8 +1,355 @@
 {
-  "updated_at": "2026-12-09T22:28:57.060605+00:00",
-  "as_of": "2026-12-09",
-  "count": 221,
+  "updated_at": "2026-12-11T00:13:47.378379+00:00",
+  "as_of": "2026-12-10",
+  "count": 225,
   "documents": [
+    {
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus SAS Model A319-151N, -153N, -171N, and -173N airplanes; Model A320-251N, -252N, -253N, -271N, -272N, and -273N airplanes; and Model A321-251N, -252N, -253N, -271N, -272N, -251NX, - 252NX, -253NX, -271NX, and -272NX airplanes. This proposed AD was prompted by cracks found on the upper stiffener of a certain lateral window frame. This proposed AD would require repetitive high frequency eddy current (HFEC) inspections of the horizontal upper stiffeners of the lateral window frame and applicable corrective actions. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-25142",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25142/airworthiness-directives-airbus-sas-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25142.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-25",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15298-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15298"
+    },
+    {
+      "title": "Proposed Modification of the Sonoma Coast and Dry Creek Valley Viticultural Area Boundaries",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to expand the established \"Sonoma Coast\" American viticultural area (AVA) by removing approximately 187 acres from the adjacent Dry Creek Valley AVA and placing the removed acreage entirely within the Sonoma Coast AVA. The Sonoma Coast AVA and the Dry Creek Valley AVA are both located in Sonoma County, California, and are also within the established North Coast AVA. The entire Dry Creek Valley AVA and part of the Sonoma Coast AVA, including the proposed expansion area, are also within the Northern Sonoma AVA. This proposal responds to a petition, which included letters of support from affected vineyard owners within the proposed expansion area. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. TTB invites comments on this proposed amendment to its regulations.",
+      "document_number": "2026-25097",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25097/proposed-modification-of-the-sonoma-coast-and-dry-creek-valley-viticultural-area-boundaries",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25097.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0008-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AD05"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "TTB-2026-0008"
+    },
+    {
+      "title": "Proposed Establishment of the Highland Valley Viticultural Area",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to establish the 3,821-acre \"Highland Valley\" American viticultural area (AVA) in San Diego County, California. The proposed AVA is located entirely within the existing South Coast AVA. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. TTB invites comments on this proposal.",
+      "document_number": "2026-25096",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25096/proposed-establishment-of-the-highland-valley-viticultural-area",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25096.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0013-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AD17"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "TTB-2026-0013"
+    },
+    {
+      "title": "Proposed Expansion of the Arroyo Seco Viticultural Area",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to expand the established \"Arroyo Seco\" American viticultural area (AVA) by 1,387 acres and to make two correcting amendments to the boundary description. The Arroyo Seco AVA and the proposed expansion area are both located in Monterey County, California, and are located within the established Central Coast and Monterey viticultural areas. The proposed expansion, however, does not affect either of these two established AVAs. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. TTB invites comments on this proposed amendment to its regulations.",
+      "document_number": "2026-25095",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25095/proposed-expansion-of-the-arroyo-seco-viticultural-area",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25095.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0012-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AD15"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "TTB-2026-0012"
+    },
+    {
+      "title": "Proposed Expansion of the Rockpile Viticultural Area",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to expand the 15,400-acre \"Rockpile\" American viticultural area (AVA) by approximately 4,072 acres. The Rockpile AVA and the proposed expansion area are both located in Sonoma County, California, and are located within the established North Coast viticultural area. A portion of the Rockpile AVA partially overlaps the established Northern Sonoma and Dry Creek Valley AVAs, but the proposed expansion does not affect either of these two established AVAs. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. TTB invites comments on this proposed amendment to its regulations.",
+      "document_number": "2026-25094",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25094/proposed-expansion-of-the-rockpile-viticultural-area",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25094.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0011-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AD12"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "TTB-2026-0011"
+    },
+    {
+      "title": "Proposed Establishment of the Carmel Coast Viticultural Area",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to establish the approximately 4,127-acre \"Carmel Coast\" American viticultural area (AVA) in Monterey County, California. The proposed AVA is located entirely within the boundaries of the existing Monterey and Central Coast AVAs. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. TTB invites comments on this proposal.",
+      "document_number": "2026-25093",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25093/proposed-establishment-of-the-carmel-coast-viticultural-area",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25093.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0010-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AD10"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "TTB-2026-0010"
+    },
+    {
+      "title": "Television Broadcasting Services Knoxville, Tennessee",
+      "type": "Proposed Rule",
+      "abstract": "This document proposes to amend the Table of TV Allotments (Table) of the Federal Communications Commission's (Commission) rules in response to a petition for rulemaking filed by Tennessee TV, LLC (Licensee), the licensee of WKNX-TV, Knoxville, Tennessee (Knoxville). The Licensee holds a construction permit to construct a facility on UHF channel 21 at Knoxville, but states that it was unable to construct its channel 21 facilities by the expiration date of its construction permit. The Licensee now requests that the Bureau substitute VHF channel 7 for UHF channel 21 in the Table, with the technical parameters as set forth in WKNX-TV's current license to provide uninterrupted service to viewers. Accordingly, we believe VHF channel 7 can be substituted for UHF channel 21 at Knoxville, as proposed, in compliance with the principal community coverage requirements of the Commission's rules. In addition, we find that this channel change meets the technical requirements set forth in the Commission's rules.",
+      "document_number": "2026-25072",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25072/television-broadcasting-services-knoxville-tennessee",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25072.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": null
+    },
+    {
+      "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+      "type": "Proposed Rule",
+      "abstract": "In the document, the Federal Communications Commission (Commission or we) proposes and seeks comment on ways to free up 1,450 megahertz of spectrum in the Ku- and Ka- bands, along with 138.25 gigahertz in the D-band, for more intensive satellite communications. We also seek comment on adopting new allocations and technical rules for the inter-satellite service across several bands. In Commission also seeks comment on three new bands spanning thousands of megahertz that might be able to be used to control spacecraft: 2360-2395 MHz; 13.25-13.4 GHz; 100-300 GHz. We also seek comment on additional frequency bands that could be made available for communications in support of emergent space operations.",
+      "document_number": "2026-25064",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25064.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": null
+    },
+    {
+      "title": "Transparency in Property Broker Transactions",
+      "type": "Proposed Rule",
+      "abstract": "FMCSA supplements its November 20, 2024, notice of proposed rulemaking (NPRM), which proposed to amend the Agency's property broker rules in response to petitions for rulemaking from the Owner-Operator Independent Drivers Association (OOIDA) and the Small Business in Transportation Coalition (SBTC). In this SNPRM, FMCSA presents revised proposals focusing on improving transparency in the chain-of-custody of each brokered load and more efficient regulation of parties under FMCSA jurisdiction who perform broker services in the trucking industry.",
+      "document_number": "2026-25048",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25048.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Motor Carrier Safety Administration",
+          "name": "Federal Motor Carrier Safety Administration",
+          "id": 181,
+          "url": "https://www.federalregister.gov/agencies/federal-motor-carrier-safety-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/181",
+          "parent_id": 492,
+          "slug": "federal-motor-carrier-safety-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/FMCSA-2023-0257-7032",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2126-AC63"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FMCSA-2023-0257"
+    },
+    {
+      "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
+      "type": "Proposed Rule",
+      "abstract": "The Environmental Protection Agency (EPA or the Agency) is proposing to approve the Nebraska partial Coal Combustion Residuals (CCR) permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Nebraska Department of Water, Energy, and Environment (NDWEE), EPA has preliminarily determined that Nebraska's CCR permit program meets the standard for partial approval under RCRA. If approved, Nebraska's CCR permit program will operate in lieu of the Federal CCR program, with the exception of the specific provisions noted below. EPA is seeking comment on this proposal during a 60-day public comment period and will hold an online public hearing on EPA's preliminary approval of Nebraska's partial CCR permit program.",
+      "document_number": "2026-25033",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25033.pdf",
+      "publication_date": "2026-12-10",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OLEM-2026-7624-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-HQ-OLEM-2026-7624"
+    },
     {
       "title": "Petition for Rulemaking of Matheus Garcia Pereira",
       "type": "Proposed Rule",
@@ -27,7 +374,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FTC-2026-2014"
     },
     {
@@ -65,7 +412,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15294"
     },
     {
@@ -141,7 +488,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15296"
     },
     {
@@ -179,7 +526,7 @@
         "0581-AE60"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "AMS_FRDOC_0001"
     },
     {
@@ -217,7 +564,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2025-0349"
     },
     {
@@ -284,7 +631,7 @@
         "3038-AF84"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 3,
       "docket_id": "CFTC-2026-2476"
     },
     {
@@ -322,7 +669,7 @@
         "2120-AM45"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 4,
       "docket_id": "FAA-2026-9939"
     },
     {
@@ -360,7 +707,7 @@
         "2120-AM44"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 4,
       "docket_id": "FAA-2026-9938"
     },
     {
@@ -398,7 +745,7 @@
         "0648-BO62"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 11,
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
@@ -606,7 +953,7 @@
         "2070-AL35"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 3,
       "docket_id": "EPA-HQ-OPPT-2023-0360"
     },
     {
@@ -819,7 +1166,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 2147,
+      "comments_count": 3812,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -1030,7 +1377,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 471,
+      "comments_count": 558,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -1068,7 +1415,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15412"
     },
     {
@@ -1171,7 +1518,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 23,
+      "comments_count": 24,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -1518,7 +1865,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 45,
+      "comments_count": 59,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -1802,7 +2149,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 26,
+      "comments_count": 33,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -1840,7 +2187,7 @@
         "1018-BH31"
       ],
       "significant": false,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FWS-R1-ES-2024-0121"
     },
     {
@@ -2097,7 +2444,7 @@
         "0596-AD32"
       ],
       "significant": true,
-      "comments_count": 258,
+      "comments_count": 274,
       "docket_id": "FS-2018-0052"
     },
     {
@@ -2838,7 +3185,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 11408,
+      "comments_count": 12124,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -2905,7 +3252,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -2972,7 +3319,7 @@
         "2900-AS64"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "VA-2026-VHA-0496"
     },
     {
@@ -3395,7 +3742,7 @@
         "1018-BH87"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FWS-R2-ES-2026-1651"
     },
     {
@@ -3433,7 +3780,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2672,
+      "comments_count": 2697,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -3527,7 +3874,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 29,
+      "comments_count": 30,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -3708,7 +4055,7 @@
         "2900-AS94"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "VA-2026-VBA-0463"
     },
     {
@@ -3851,7 +4198,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 15,
+      "comments_count": 16,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -3892,7 +4239,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 50,
+      "comments_count": 54,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -4047,7 +4394,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 28,
+      "comments_count": 34,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -4226,7 +4573,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1082,
+      "comments_count": 1100,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -4380,7 +4727,7 @@
         "3150-AL43"
       ],
       "significant": null,
-      "comments_count": 15,
+      "comments_count": 16,
       "docket_id": "NRC-2025-0974"
     },
     {
@@ -4456,7 +4803,7 @@
         "2127-AM70"
       ],
       "significant": true,
-      "comments_count": 17,
+      "comments_count": 21,
       "docket_id": "NHTSA-2026-1519"
     },
     {
@@ -4559,7 +4906,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 75,
+      "comments_count": 447,
       "docket_id": "NPS-2026-0265"
     },
     {
@@ -4749,7 +5096,7 @@
         "1082-AA05"
       ],
       "significant": null,
-      "comments_count": 24,
+      "comments_count": 26,
       "docket_id": "BSEE-2026-0133"
     },
     {
@@ -4966,7 +5313,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 218,
+      "comments_count": 221,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -5143,7 +5490,7 @@
         "1219-AC22"
       ],
       "significant": null,
-      "comments_count": 32,
+      "comments_count": 34,
       "docket_id": "MSHA-2026-0200"
     },
     {
@@ -5181,7 +5528,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 992,
+      "comments_count": 2224,
       "docket_id": "FS-2026-0199"
     },
     {
@@ -5246,7 +5593,7 @@
         "0648-BN92"
       ],
       "significant": false,
-      "comments_count": 32,
+      "comments_count": 33,
       "docket_id": "NOAA-NMFS-2026-1750"
     },
     {
@@ -5394,7 +5741,7 @@
         "0584-AF09"
       ],
       "significant": null,
-      "comments_count": 232,
+      "comments_count": 298,
       "docket_id": "FNA-2026-0628"
     },
     {
@@ -5432,7 +5779,7 @@
         "0584-AF10"
       ],
       "significant": true,
-      "comments_count": 9752,
+      "comments_count": 11485,
       "docket_id": "FNA-2026-0661"
     },
     {
@@ -5546,7 +5893,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 48,
+      "comments_count": 52,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -5694,7 +6041,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 13900,
+      "comments_count": 18347,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -5732,7 +6079,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 17458,
+      "comments_count": 17641,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -5761,194 +6108,6 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": null
-    },
-    {
-      "title": "Pecans Grown in the States of Alabama, Arkansas, Arizona, California, Florida, Georgia, Kansas, Louisiana, Missouri, Mississippi, North Carolina, New Mexico, Oklahoma, South Carolina, and Texas; Changes to Membership and Handling Requirements",
-      "type": "Proposed Rule",
-      "abstract": "This proposed rule would implement recommendations from the American Pecan Council (Council) to eliminate regional and size designations for sheller members, modify the nomination process for sheller members, adjust the requirements of the inter-handler transfer report form, and establish a late fee and interest charges for unpaid assessments. The rule will also propose two technical corrections.",
-      "document_number": "2026-22826",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22826/pecans-grown-in-the-states-of-alabama-arkansas-arizona-california-florida-georgia-kansas-louisiana",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22826.pdf",
-      "publication_date": "2026-11-09",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Agricultural Marketing Service",
-          "name": "Agricultural Marketing Service",
-          "id": 9,
-          "url": "https://www.federalregister.gov/agencies/agricultural-marketing-service",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/9",
-          "parent_id": 12,
-          "slug": "agricultural-marketing-service"
-        }
-      ],
-      "comments_close_on": "2026-12-09",
-      "comment_url": "http://www.regulations.gov/commenton/AMS-SC-25-0881-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 7,
-      "docket_id": "AMS-SC-25-0881"
-    },
-    {
-      "title": "Pacific Island Fisheries; Commercial Fishing in the Pacific Remote Islands Marine National Monument Expansion",
-      "type": "Proposed Rule",
-      "abstract": "NMFS proposes to amend regulations that prohibit commercial fishing in the Pacific Remote Islands Marine National Monument Expansion (PRIMNM Expansion), which comprises waters of the U.S. exclusive economic zone (EEZ) between 50 to 200 nautical miles (nmi; 93 to 370 kilometers (km)) around Johnston Atoll and Wake and Jarvis Islands. This action is necessary to conform fishing regulations with Presidential Proclamation 10918 of April 17, 2025--Unleashing American Commercial Fishing in the Pacific, as amended by Presidential Proclamation 11035 of June 11, 2026--Restoring American Commercial Fishing in the Pacific, and in light of a court order. Fisheries in the PRIMNM Expansion would be regulated pursuant to existing fishing regulations under the Magnuson-Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act), the Western and Central Pacific Fisheries Convention Implementation Act (WCPFCIA), the South Pacific Tuna Act (SPTA), and other applicable laws, that apply to all U.S. commercial fishing vessels but were superseded and made inapplicable when the commercial fishing prohibition for the PRIMNM Expansion was established. The proposed rule supports the long-term sustainability of U.S. fisheries and provides for the proper care and management of the PRIMNM and PRIMNM Expansion and the objects of historic or scientific interest therein, as directed by Proclamation 10918, as amended by Proclamation 11035.",
-      "document_number": "2026-22815",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22815/pacific-island-fisheries-commercial-fishing-in-the-pacific-remote-islands-marine-national-monument",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22815.pdf",
-      "publication_date": "2026-11-09",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-09",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2410-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0648-BN99"
-      ],
-      "significant": null,
-      "comments_count": 25433,
-      "docket_id": "NOAA-NMFS-2026-2410"
-    },
-    {
-      "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
-      "type": "Proposed Rule",
-      "abstract": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to allow a launch and reentry vehicle operator to protect against high consequence events during an uncontrolled atmospheric return by showing that there would be sufficient breakup of the vehicle to ensure protection against a single event expected to produce multiple casualties.",
-      "document_number": "2026-22784",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22784.pdf",
-      "publication_date": "2026-11-09",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-09",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-9942-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AM33"
-      ],
-      "significant": null,
-      "comments_count": 9,
-      "docket_id": "FAA-2026-9942"
-    },
-    {
-      "title": "Flight Safety Limits Objectives Burden Reducing Clarification",
-      "type": "Proposed Rule",
-      "abstract": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to clarify the requirements for establishing flight safety limits that define when a vehicle operator must initiate flight abort.",
-      "document_number": "2026-22783",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22783/flight-safety-limits-objectives-burden-reducing-clarification",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22783.pdf",
-      "publication_date": "2026-11-09",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-09",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-9937-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AM43"
-      ],
-      "significant": null,
-      "comments_count": 7,
-      "docket_id": "FAA-2026-9937"
-    },
-    {
-      "title": "Flight Abort Burden Reducing Clarification on End of Flight Safety Limits",
-      "type": "Proposed Rule",
-      "abstract": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to clarify the conditions under which a vehicle operator is not required to abort a flight.",
-      "document_number": "2026-22782",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22782/flight-abort-burden-reducing-clarification-on-end-of-flight-safety-limits",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22782.pdf",
-      "publication_date": "2026-11-09",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-09",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-9943-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AM37"
-      ],
-      "significant": null,
-      "comments_count": 6,
-      "docket_id": "FAA-2026-9943"
     },
     {
       "title": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardization and Comparability of Hospital Price Transparency (HPT) Data; Prior Authorization; Accrediting Organization (AO) Deeming for Emergency Medical Treatment and Labor Act (EMTALA); and Notices of Closure of Teaching Hospitals and Opportunities To Apply for Available Slots",
@@ -6023,7 +6182,7 @@
         "0648-BO62"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
@@ -6240,7 +6399,7 @@
         "2133-AC01"
       ],
       "significant": true,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "MARAD-2026-0728"
     },
     {
@@ -6564,7 +6723,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -6754,7 +6913,7 @@
         "0910-AJ34"
       ],
       "significant": null,
-      "comments_count": 30,
+      "comments_count": 31,
       "docket_id": "FDA-2026-N-10832"
     },
     {
@@ -6839,7 +6998,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "EPA-HQ-OW-2026-4588"
     },
     {
@@ -6868,7 +7027,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 15892,
+      "comments_count": 27545,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -7168,7 +7327,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 69,
+      "comments_count": 71,
       "docket_id": "FNA-2026-0496"
     },
     {
@@ -7369,7 +7528,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 77,
+      "comments_count": 90,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -7407,7 +7566,7 @@
         "1024-AF12"
       ],
       "significant": null,
-      "comments_count": 15,
+      "comments_count": 16,
       "docket_id": "NPS-2026-0232"
     },
     {
@@ -7557,7 +7716,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 22,
+      "comments_count": 27,
       "docket_id": "FMC-2026-0463"
     },
     {
@@ -7615,7 +7774,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 50,
+      "comments_count": 51,
       "docket_id": "CFTC-2026-2179"
     },
     {
@@ -7653,7 +7812,7 @@
         "1651-AB60"
       ],
       "significant": true,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "USCBP-2026-0992"
     },
     {
@@ -7693,44 +7852,6 @@
       "significant": true,
       "comments_count": 11,
       "docket_id": "USCG-2025-0392"
-    },
-    {
-      "title": "Substances Generally Recognized as Safe",
-      "type": "Proposed Rule",
-      "abstract": "The Food and Drug Administration (FDA or we) is proposing to require the submission of generally recognized as safe (GRAS) notices for the use of a human or animal food substance purported to be GRAS under the conditions of its intended use under the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
-      "document_number": "2026-16296",
-      "html_url": "https://www.federalregister.gov/documents/2026/08/11/2026-16296/substances-generally-recognized-as-safe",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16296.pdf",
-      "publication_date": "2026-08-11",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Food and Drug Administration",
-          "name": "Food and Drug Administration",
-          "id": 199,
-          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
-          "parent_id": 221,
-          "slug": "food-and-drug-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-09",
-      "comment_url": "http://www.regulations.gov/commenton/FDA-2025-N-3262-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0910-AJ02"
-      ],
-      "significant": true,
-      "comments_count": 8397,
-      "docket_id": "FDA-2025-N-3262"
     }
   ]
 }
