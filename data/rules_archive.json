@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T06:12:55.006308+00:00",
-  "count": 457,
+  "updated_at": "2026-12-12T00:32:38.158307+00:00",
+  "count": 464,
   "documents": {
     "2026-11545": {
       "title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
@@ -15716,6 +15716,255 @@
       "comments_count": 0,
       "docket_id": "TTB-2026-0008",
       "first_seen": "2026-12-10"
+    },
+    "2026-25153": {
+      "title": "Olives Grown in California; Decreased Assessment Rate",
+      "type": "Proposed Rule",
+      "abstract": "This proposed rule would implement a recommendation from the California Olive Committee (Committee) to decrease the assessment rate established for the 2026 fiscal year and subsequent fiscal years from $24 to $19 per ton of assessable olives grown in California. The proposed assessment rate would remain in effect indefinitely until modified, suspended, or terminated.",
+      "document_number": "2026-25153",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25153/olives-grown-in-california-decreased-assessment-rate",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25153.pdf",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Agricultural Marketing Service",
+          "name": "Agricultural Marketing Service",
+          "id": 9,
+          "url": "https://www.federalregister.gov/agencies/agricultural-marketing-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/9",
+          "parent_id": 12,
+          "slug": "agricultural-marketing-service"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2787",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "AMS_FRDOC_0001",
+      "first_seen": "2026-12-11"
+    },
+    "2026-25181": {
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "type": "Rule",
+      "abstract": "NASA is revising its regulations implementing the Freedom of Information Act (FOIA) to update procedural provisions, clarify existing requirements, and remove outdated, unnecessary, or duplicative regulatory text. The revisions address general policy, proactive disclosures, requirements for making and describing records requests, timing and processing of requests, responses to requests, business information procedures, administrative appeals, and the responsibilities of the General Counsel and Inspector General. These revisions streamline and improve clarity for requesters and Agency personnel, and better align NASA's FOIA regulations with current statutory requirements, government-wide guidance, and deregulatory priorities, while preserving the substantive rights and obligations established by FOIA.",
+      "document_number": "2026-25181",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25181.pdf",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+          "name": "National Aeronautics and Space Administration",
+          "id": 301,
+          "url": "https://www.federalregister.gov/agencies/national-aeronautics-and-space-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/301",
+          "parent_id": null,
+          "slug": "national-aeronautics-and-space-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": "http://www.regulations.gov/commenton/NASA_FRDOC_0001-1161",
+      "effective_on": "2027-02-09",
+      "regulation_id_numbers": [
+        "2700-AE91"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "NASA_FRDOC_0001",
+      "first_seen": "2026-12-11"
+    },
+    "2026-25193": {
+      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+      "type": "Rule",
+      "abstract": "These special conditions are issued for Boeing Model 757-200, -200CB, -200PF, -300, airplanes. These airplanes, as modified by Teledyne Controls, LLC., will have a novel or unusual design feature when compared to the state of technology envisioned in the airworthiness standards for transport-category airplanes. This design feature is the installation of a digital systems architecture that will allow increased connectivity to and access from external network sources, (e.g., operator networks, wireless devices, internet connectivity, service provider satellite communications, electronic flight bags, etc.) to the airplane's previously isolated electronic assets (networks, systems, and databases). The applicable airworthiness regulations do not contain adequate or appropriate safety standards for this design feature. These special conditions contain the additional safety standards that the Administrator considers necessary to establish a level of safety equivalent to that established by the existing airworthiness standards.",
+      "document_number": "2026-25193",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25193.pdf",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-25",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-12905-0001",
+      "effective_on": "2026-12-11",
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-12905",
+      "first_seen": "2026-12-11"
+    },
+    "2026-25211": {
+      "title": "Ensuring Program Integrity for Head Start Programs",
+      "type": "Proposed Rule",
+      "abstract": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S. nationals, and qualified aliens receive public benefits through the Head Start program.",
+      "document_number": "2026-25211",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25211.pdf",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Administration for Children and Families",
+          "name": "Children and Families Administration",
+          "id": 49,
+          "url": "https://www.federalregister.gov/agencies/children-and-families-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/49",
+          "parent_id": 221,
+          "slug": "children-and-families-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": "http://www.regulations.gov/commenton/ACF_FRDOC_0001-0179",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0970-AD47"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "ACF_FRDOC_0001",
+      "first_seen": "2026-12-11"
+    },
+    "2026-25215": {
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+      "type": "Proposed Rule",
+      "abstract": "The United States Army Corps of Engineers (USACE) applied for an authorization to take small numbers of marine mammals incidental to their Port Everglades Harbor Navigation Improvement Project over the course of 5 years from the date of effectiveness. Pursuant to the Marine Mammal Protection Act (MMPA), NMFS is proposing regulations setting forth permissible methods of taking, other means of effecting the least practicable adverse impact on such marine mammal stocks (i.e., mitigation measures), and requirements pertaining to monitoring and reporting such takes, and requests comments on the proposed regulations. NMFS will consider public comments prior to making any final decision on the promulgation of the requested MMPA regulations.",
+      "document_number": "2026-25215",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25215.pdf",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0648-BL51"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "NOAA_FRDOC_0001",
+      "first_seen": "2026-12-11"
+    },
+    "2026-25228": {
+      "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+      "type": "Proposed Rule",
+      "abstract": "FRA proposes to amend its regulations protecting certain SSP and RRP information from use in litigation by removing language stating that the protected information must have been compiled or collected \"solely\" for a railroad safety risk reduction program purpose.",
+      "document_number": "2026-25228",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25228.pdf",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Railroad Administration",
+          "name": "Federal Railroad Administration",
+          "id": 185,
+          "url": "https://www.federalregister.gov/agencies/federal-railroad-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/185",
+          "parent_id": 492,
+          "slug": "federal-railroad-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2130-AD62"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FRA-2026-3235",
+      "first_seen": "2026-12-11"
+    },
+    "2026-25281": {
+      "title": "Eliminating Accessibility Barriers",
+      "type": "Proposed Rule",
+      "abstract": "In this document, the Federal Communications Commission (FCC or Commission) proposes to modernize its communications accessibility rules. The Commission seeks comment on proposals for ensuring that the rules are technology-neutral and forward-looking, reflect the current marketplace, and provide flexibility for developers to innovate and incorporate accessibility. The Commission also seeks comment on any marketplace barriers that impede accessibility, opportunities for improving communications accessibility and usability, and specific barriers to accessibility that have been identified in other Commission proceedings.",
+      "document_number": "2026-25281",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25281.pdf",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-11",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": null,
+      "first_seen": "2026-12-11"
     },
     "C1-2026-20360": {
       "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
