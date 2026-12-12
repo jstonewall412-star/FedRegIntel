@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T00:32:38.158307+00:00",
-  "as_of": "2026-12-11",
-  "count": 227,
+  "updated_at": "2026-12-12T06:11:03.871818+00:00",
+  "as_of": "2026-12-12",
+  "count": 223,
   "documents": [
     {
       "title": "Eliminating Accessibility Barriers",
@@ -65,7 +65,7 @@
         "2130-AD62"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FRA-2026-3235"
     },
     {
@@ -103,7 +103,7 @@
         "0648-BL51"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "NOAA_FRDOC_0001"
     },
     {
@@ -141,7 +141,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 46,
       "docket_id": "ACF_FRDOC_0001"
     },
     {
@@ -242,7 +242,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "AMS_FRDOC_0001"
     },
     {
@@ -280,7 +280,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15298"
     },
     {
@@ -318,7 +318,7 @@
         "1513-AD05"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "TTB-2026-0008"
     },
     {
@@ -356,7 +356,7 @@
         "1513-AD17"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "TTB-2026-0013"
     },
     {
@@ -394,7 +394,7 @@
         "1513-AD15"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "TTB-2026-0012"
     },
     {
@@ -432,7 +432,7 @@
         "1513-AD12"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "TTB-2026-0011"
     },
     {
@@ -470,7 +470,7 @@
         "1513-AD10"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "TTB-2026-0010"
     },
     {
@@ -562,7 +562,7 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": 31,
+      "comments_count": 49,
       "docket_id": "FMCSA-2023-0257"
     },
     {
@@ -873,7 +873,7 @@
         "3038-AF84"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "CFTC-2026-2476"
     },
     {
@@ -1370,7 +1370,7 @@
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 10,
+      "comments_count": 12,
       "docket_id": "FDA-2026-N-3565"
     },
     {
@@ -1408,7 +1408,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 5012,
+      "comments_count": 6004,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -1619,7 +1619,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 597,
+      "comments_count": 616,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -1892,7 +1892,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "NOAA-NMFS-2026-2971"
     },
     {
@@ -1928,7 +1928,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "NOAA-NMFS-2026-2674"
     },
     {
@@ -1964,7 +1964,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NOAA-NMFS-2026-2278"
     },
     {
@@ -2107,7 +2107,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 70,
+      "comments_count": 922,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -2145,7 +2145,7 @@
         "1018-BJ18"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FWS-R1-ES-2026-3862"
     },
     {
@@ -2391,7 +2391,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 36,
+      "comments_count": 38,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -2547,35 +2547,6 @@
       "docket_id": "USCBP-2026-1058"
     },
     {
-      "title": "Agricultural Foreign Investment Disclosure Act of 1978",
-      "type": "Proposed Rule",
-      "abstract": "On June 25, 2026, the United States Department of Agriculture (the Agency) published a proposed rule to update its regulations regarding the Agricultural Foreign Investment Disclosure Act of 1978 (AFIDA) (91 FR 38315) and requested public comment by August 10, 2026. The Agency is reopening the comment period in response to a request from stakeholders to extend the comment period to allow additional time for interested parties to review the proposed revisions and submit comments.",
-      "document_number": "2026-24143",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24143/agricultural-foreign-investment-disclosure-act-of-1978",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24143.pdf",
-      "publication_date": "2026-11-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        }
-      ],
-      "comments_close_on": "2026-12-11",
-      "comment_url": "http://www.regulations.gov/commenton/USDA-2026-0001-0068",
-      "effective_on": "2026-06-25",
-      "regulation_id_numbers": [
-        "0560-AI70"
-      ],
-      "significant": false,
-      "comments_count": 13,
-      "docket_id": "USDA-2026-0001"
-    },
-    {
       "title": "Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles",
       "type": "Proposed Rule",
       "abstract": "NHTSA proposes to modify Federal Motor Vehicle Safety Standard No. 127; Automatic emergency braking systems for light vehicles. NHTSA proposes to delay the compliance date by two years so that manufacturers have more time to comply with the standard. NHTSA also proposes test procedures for testing the malfunction telltale and to clarify the test speed tolerance. The agency seeks comment on other potential modifications to the standard.",
@@ -2650,44 +2621,6 @@
       "significant": false,
       "comments_count": 0,
       "docket_id": "FAA-2026-15285"
-    },
-    {
-      "title": "Locatable Minerals",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Department of Agriculture, Forest Service (Agency) is reopening the comment period for the proposed rule, \"Locatable Minerals,\" which published in the Federal Register on February 20, 2026 (91 FR 8316). The proposed rule would revise regulations governing occupancy and use of National Forest System lands in connection with prospecting, exploration, development, mining, processing, and reclamation conducted under the mining laws. The Agency is reopening the comment period to allow the public additional time to review the proposed revisions and submit comments. The proposed regulatory text and supporting analyses, including the draft environmental impact statement and cost-benefit analysis are unchanged by this notice.",
-      "document_number": "2026-24129",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24129/locatable-minerals",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24129.pdf",
-      "publication_date": "2026-11-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Forest Service",
-          "name": "Forest Service",
-          "id": 209,
-          "url": "https://www.federalregister.gov/agencies/forest-service",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/209",
-          "parent_id": 12,
-          "slug": "forest-service"
-        }
-      ],
-      "comments_close_on": "2026-12-11",
-      "comment_url": "http://www.regulations.gov/commenton/FS-2018-0052-0651",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0596-AD32"
-      ],
-      "significant": true,
-      "comments_count": 299,
-      "docket_id": "FS-2018-0052"
     },
     {
       "title": "Airworthiness Directives; Airbus SAS Airplanes",
@@ -2865,7 +2798,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-13834"
     },
     {
@@ -2903,7 +2836,7 @@
         "1018-BI19"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FWS-R4-ES-2026-0892"
     },
     {
@@ -2932,7 +2865,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -3427,7 +3360,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 12124,
+      "comments_count": 13134,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -3713,7 +3646,7 @@
         "1014-AA56"
       ],
       "significant": true,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "MMA-2026-0166"
     },
     {
@@ -4022,7 +3955,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2697,
+      "comments_count": 2763,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -4116,7 +4049,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 32,
+      "comments_count": 34,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -4440,7 +4373,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 18,
+      "comments_count": 19,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -4481,7 +4414,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 58,
+      "comments_count": 61,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -4636,7 +4569,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 43,
+      "comments_count": 45,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -4815,7 +4748,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1107,
+      "comments_count": 1123,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -4873,7 +4806,7 @@
         "3245-AI77"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "SBA-2026-0232"
     },
     {
@@ -4969,7 +4902,7 @@
         "3150-AL43"
       ],
       "significant": null,
-      "comments_count": 17,
+      "comments_count": 18,
       "docket_id": "NRC-2025-0974"
     },
     {
@@ -5007,7 +4940,7 @@
         "0648-BO04"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "NOAA-NMFS-2026-0397"
     },
     {
@@ -5034,7 +4967,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EPA-R10-OAR-2026-8551"
     },
     {
@@ -5110,7 +5043,7 @@
         "1024-AF13"
       ],
       "significant": null,
-      "comments_count": 767,
+      "comments_count": 826,
       "docket_id": "NPS-2026-0265"
     },
     {
@@ -5139,7 +5072,7 @@
         "2900-AS68"
       ],
       "significant": null,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "VA-2026-VBA-0397"
     },
     {
@@ -5300,7 +5233,7 @@
         "1082-AA05"
       ],
       "significant": null,
-      "comments_count": 28,
+      "comments_count": 29,
       "docket_id": "BSEE-2026-0133"
     },
     {
@@ -5517,7 +5450,7 @@
         "0579-AE93"
       ],
       "significant": null,
-      "comments_count": 249,
+      "comments_count": 254,
       "docket_id": "APHIS-2026-0067"
     },
     {
@@ -5694,7 +5627,7 @@
         "1219-AC22"
       ],
       "significant": null,
-      "comments_count": 34,
+      "comments_count": 35,
       "docket_id": "MSHA-2026-0200"
     },
     {
@@ -5732,7 +5665,7 @@
         "0596-AD75"
       ],
       "significant": null,
-      "comments_count": 2224,
+      "comments_count": 2924,
       "docket_id": "FS-2026-0199"
     },
     {
@@ -5797,7 +5730,7 @@
         "0648-BN92"
       ],
       "significant": false,
-      "comments_count": 37,
+      "comments_count": 74,
       "docket_id": "NOAA-NMFS-2026-1750"
     },
     {
@@ -6021,7 +5954,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 56,
+      "comments_count": 59,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -6097,7 +6030,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 26894,
+      "comments_count": 33652,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -6998,7 +6931,7 @@
         "0930-AA40"
       ],
       "significant": null,
-      "comments_count": 16,
+      "comments_count": 17,
       "docket_id": "SAMHSA-2026-0002"
     },
     {
@@ -7027,7 +6960,7 @@
         "0930-AA41"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "SAMHSA-2026-0001"
     },
     {
@@ -7054,7 +6987,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "EPA-HQ-OW-2026-4588"
     },
     {
@@ -7083,7 +7016,7 @@
         "2060-AW73"
       ],
       "significant": true,
-      "comments_count": 29301,
+      "comments_count": 29761,
       "docket_id": "EPA-HQ-OAR-2025-0163"
     },
     {
@@ -7197,84 +7130,8 @@
         "2137-AF75"
       ],
       "significant": false,
-      "comments_count": 15,
+      "comments_count": 16,
       "docket_id": "PHMSA-2025-0048"
-    },
-    {
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "type": "Rule",
-      "abstract": "The FAA is adopting a new airworthiness directive (AD) for all Airbus Helicopters Model AS350B2, AS350B3, AS355N, AS355NP, and EC130B4 helicopters. This AD was prompted by a report of a release of the load on the cargo hook without manual release initiation by the pilot. This AD requires inspecting the load dropping control system, inspecting the manual release lever for free play, and, depending on the results, performing corrective actions. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-21856",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21856/airworthiness-directives-airbus-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-27/pdf/2026-21856.pdf",
-      "publication_date": "2026-10-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-11",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11816-0001",
-      "effective_on": "2026-11-12",
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 2,
-      "docket_id": "FAA-2026-11816"
-    },
-    {
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "type": "Rule",
-      "abstract": "The FAA is adopting a new airworthiness directive (AD) for all Airbus Helicopters Model SA 365 N helicopters. This AD was prompted by reports of tightening torque loss on the input flange nut due to circular wear on the faces of the flange, the slip ring, and the input flange. This condition, if not addressed, could lead to degradation or jamming of the input roller bearings and loss of yaw control of the helicopter. This AD requires repetitive functional inspections (checks) and, depending on the results of the inspections, corrective actions. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-21854",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21854/airworthiness-directives-airbus-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-27/pdf/2026-21854.pdf",
-      "publication_date": "2026-10-27",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-11",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11815-0001",
-      "effective_on": "2026-11-12",
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 2,
-      "docket_id": "FAA-2026-11815"
     },
     {
       "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
@@ -7584,7 +7441,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 101,
+      "comments_count": 103,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -7745,7 +7602,7 @@
         "3133-AG04"
       ],
       "significant": null,
-      "comments_count": 9,
+      "comments_count": 10,
       "docket_id": "NCUA-2026-1882"
     },
     {
@@ -7772,7 +7629,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 32,
+      "comments_count": 34,
       "docket_id": "FMC-2026-0463"
     },
     {
@@ -7830,7 +7687,7 @@
         "3038-AF80"
       ],
       "significant": null,
-      "comments_count": 54,
+      "comments_count": 59,
       "docket_id": "CFTC-2026-2179"
     },
     {
@@ -7868,7 +7725,7 @@
         "1651-AB60"
       ],
       "significant": true,
-      "comments_count": 15,
+      "comments_count": 16,
       "docket_id": "USCBP-2026-0992"
     },
     {
