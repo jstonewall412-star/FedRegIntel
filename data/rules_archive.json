@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T06:11:03.871818+00:00",
-  "count": 464,
+  "updated_at": "2026-12-12T23:07:46.085182+00:00",
+  "count": 470,
   "documents": {
     "2026-11545": {
       "title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
@@ -15967,6 +15967,191 @@
       "comments_count": 0,
       "docket_id": null,
       "first_seen": "2026-12-11"
+    },
+    "2026-25324": {
+      "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
+      "type": "Proposed Rule",
+      "abstract": "On November 3, 2026, PHMSA published a notice of proposed rulemaking (NPRM), titled \"Pipeline Safety: Amendments to Liquefied Natural Gas Facilities,\" in the Federal Register which proposes updates to regulations for liquefied natural gas (LNG) facilities by incorporating by reference the most recent industry safety standards and making other changes to account for more than two decades of improvements and technological advancements. The rulemaking also responds to Congressional mandates directing PHMSA to integrate risk- based regulatory approaches for certain LNG facilities. PHMSA originally scheduled the public comment period for the proposed rule to close on January 4, 2027. PHMSA received two requests from three stakeholders to extend the comment period an additional 30 days. Based on those requests, PHMSA is extending the comment period an additional 15 days, from January 4, 2027 to January 19, 2027.",
+      "document_number": "2026-25324",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25324/pipeline-safety-amendments-to-liquefied-natural-gas-facilities-extension-of-comment-period",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25324.pdf",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Pipeline and Hazardous Materials Safety Administration",
+          "name": "Pipeline and Hazardous Materials Safety Administration",
+          "id": 408,
+          "url": "https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/408",
+          "parent_id": 492,
+          "slug": "pipeline-and-hazardous-materials-safety-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-19",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2137-AF45"
+      ],
+      "significant": true,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-12-12"
+    },
+    "2026-25343": {
+      "title": "Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Bassinets and Cradles",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Consumer Product Safety Commission's (Commission or CPSC) mandatory rule, Safety Standard for Bassinets and Cradles, incorporates by reference ASTM F2194-25, Standard Consumer Safety Specification for Bassinets and Cradles. ASTM notified the Commission that it has revised this incorporated voluntary standard. CPSC seeks comment on whether the revision improves the safety of bassinets and cradles.",
+      "document_number": "2026-25343",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25343/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-bassinets-and",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25343.pdf",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        {
+          "raw_name": "CONSUMER PRODUCT SAFETY COMMISSION",
+          "name": "Consumer Product Safety Commission",
+          "id": 84,
+          "url": "https://www.federalregister.gov/agencies/consumer-product-safety-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/84",
+          "parent_id": null,
+          "slug": "consumer-product-safety-commission"
+        }
+      ],
+      "comments_close_on": "2026-12-28",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-12-12"
+    },
+    "2026-25368": {
+      "title": "List of Approved Spent Fuel Storage Casks: CASTOR® geo69 Dry Storage System",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is proposing to amend its spent fuel storage regulations by adding the Gesellschaft f[uuml]r Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage listing to the \"List of approved spent fuel storage casks\" under Amendment No. 0 to Certificate of Compliance No. 1052.",
+      "document_number": "2026-25368",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25368/list-of-approved-spent-fuel-storage-casks-castor-geo69-dry-storage-system",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25368.pdf",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        {
+          "raw_name": "NUCLEAR REGULATORY COMMISSION",
+          "name": "Nuclear Regulatory Commission",
+          "id": 383,
+          "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+          "parent_id": null,
+          "slug": "nuclear-regulatory-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-13",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3150-AL74"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-12-12"
+    },
+    "2026-25369": {
+      "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
+      "type": "Rule",
+      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is amending its spent fuel storage regulations by adding the Gesellschaft f[uuml]r Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage System to the \"List of approved spent fuel storage casks\" as Certificate of Compliance No. 1052.",
+      "document_number": "2026-25369",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25369.pdf",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        {
+          "raw_name": "NUCLEAR REGULATORY COMMISSION",
+          "name": "Nuclear Regulatory Commission",
+          "id": 383,
+          "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+          "parent_id": null,
+          "slug": "nuclear-regulatory-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-13",
+      "comment_url": null,
+      "effective_on": "2027-03-01",
+      "regulation_id_numbers": [
+        "3150-AL74"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-12-12"
+    },
+    "2026-25393": {
+      "title": "Pickup on Demand Service-Documentation",
+      "type": "Proposed Rule",
+      "abstract": "The Postal Service is proposing to amend Mailing Standards of the United States Postal Service, Domestic Mail Manual (DMM[supreg]) subsection 507.7.2.4 to require a customer requesting Pickup on Demand[supreg] service to include documentation under certain circumstances. Concurrently, the Postal Service will align \"package pickup\" services (no-fee package pickups occurring during regularly scheduled delivery or collection stops) with these standards. However, because DMM revisions are limited to Pickup on Demand service, changes to \"package pickup\" service will be published under separate cover.",
+      "document_number": "2026-25393",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25393.pdf",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        {
+          "raw_name": "POSTAL SERVICE",
+          "name": "Postal Service",
+          "id": 410,
+          "url": "https://www.federalregister.gov/agencies/postal-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/410",
+          "parent_id": null,
+          "slug": "postal-service"
+        }
+      ],
+      "comments_close_on": "2027-01-13",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-12-12"
+    },
+    "2026-25395": {
+      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "type": "Proposed Rule",
+      "abstract": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books and records: investment advisers that are registered or required to be registered with the Commission, broker-dealers, security-based swap dealers (\"SBSDs\"), major security-based swap participants (\"MSBSPs\"), municipal advisors, and nationally recognized statistical rating organizations (\"NRSROs\") (together, \"covered entities\"). Specifically, we propose amendments to the recordkeeping rules for covered entities to add a safe harbor for \"off-channel\" communications. In addition, we propose amendments to modernize the recordkeeping rule for investment advisers to address significant technological developments and changes to industry practice that have made complying with the requirement to retain certain written communications difficult and burdensome, enhance advisers' ability to leverage information retained electronically to satisfy their recordkeeping obligations, and facilitate more efficient and effective recordkeeping practices.",
+      "document_number": "2026-25395",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25395.pdf",
+      "publication_date": "2026-12-14",
+      "agencies": [
+        {
+          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+          "name": "Securities and Exchange Commission",
+          "id": 466,
+          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+          "parent_id": null,
+          "slug": "securities-and-exchange-commission"
+        }
+      ],
+      "comments_close_on": "2027-02-12",
+      "comment_url": null,
+      "effective_on": "2026-12-14",
+      "regulation_id_numbers": [
+        "3235-AN66"
+      ],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null,
+      "first_seen": "2026-12-12"
     },
     "C1-2026-20360": {
       "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
