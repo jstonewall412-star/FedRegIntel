@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:57:31.788588+00:00",
+  "updated_at": "2026-12-16T06:08:29.386244+00:00",
   "latest_date": "2026-12-15",
   "issue_count": 21,
   "documents": [
@@ -3198,6 +3198,54 @@
       "regulation_id_numbers": []
     },
     {
+      "title": "Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting",
+      "type": "Proposed Rule",
+      "abstract": "In this document, the Federal Communications Commission (FCC or Commission) initiates a rulemaking to establish a vetting process for applicants for, and other recipients of, certain new funding awards of high-cost Universal Service Fund (USF) support.",
+      "document_number": "2026-23830",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23830/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23830.pdf",
+      "publication_date": "2026-11-23",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "comments_close_on": "2026-12-23",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Regulations Implementing the Privacy Act",
+      "type": "Proposed Rule",
+      "abstract": "The Occupational Safety and Health Review Commission (OSHRC) is proposing revisions to its regulations implementing the Privacy Act of 1974. The proposed amendments to the Privacy Act regulations provide additional information on how to submit a Privacy Act request and revise the requirements for verifying a requester's identity.",
+      "document_number": "2026-23762",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23762/regulations-implementing-the-privacy-act",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23762.pdf",
+      "publication_date": "2026-11-23",
+      "agencies": [
+        {
+          "raw_name": "OCCUPATIONAL SAFETY AND HEALTH REVIEW COMMISSION",
+          "name": "Occupational Safety and Health Review Commission",
+          "id": 387,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-review-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/387",
+          "parent_id": null,
+          "slug": "occupational-safety-and-health-review-commission"
+        }
+      ],
+      "comments_close_on": "2026-12-23",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": []
+    },
+    {
       "title": "Petition for Rulemaking of Alden Graham",
       "type": "Proposed Rule",
       "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Alden Graham and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
@@ -4295,41 +4343,6 @@
       "effective_on": null,
       "regulation_id_numbers": [
         "0579-AE83"
-      ]
-    },
-    {
-      "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
-      "type": "Proposed Rule",
-      "abstract": "This proposed rule would implement section 6219 (Adjustments to Medicare Part D Cost-Sharing Reductions for Low-Income Individuals), section 6220 (Requiring Enhanced and Accurate Lists of (REAL) Health Providers Act), and section 6224 (Modernizing and Ensuring Pharmacy Benefit Manager Accountability) of the Consolidated Appropriations Act, 2026.",
-      "document_number": "2026-21420",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/2026-21420.pdf",
-      "publication_date": "2026-10-20",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Centers for Medicare & Medicaid Services",
-          "name": "Centers for Medicare & Medicaid Services",
-          "id": 45,
-          "url": "https://www.federalregister.gov/agencies/centers-for-medicare-medicaid-services",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/45",
-          "parent_id": 221,
-          "slug": "centers-for-medicare-medicaid-services"
-        }
-      ],
-      "comments_close_on": "2026-12-15",
-      "comment_url": "http://www.regulations.gov/commenton/CMS-2026-3533-0002",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0938-AV88"
       ]
     },
     {
