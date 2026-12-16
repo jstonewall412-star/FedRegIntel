@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T06:08:29.919380+00:00",
-  "count": 476,
+  "updated_at": "2026-12-16T17:58:36.634090+00:00",
+  "count": 481,
   "documents": {
     "2026-11545": {
       "title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
@@ -11120,7 +11120,7 @@
       "comments_count": 10,
       "docket_id": "ACF_FRDOC_0001",
       "first_seen": "2026-10-29",
-      "final_checked": "2026-12-09"
+      "final_checked": "2026-12-16"
     },
     "2026-22208": {
       "title": "Schedules of Controlled Substances: Placement of Centanafadine in Schedule III",
@@ -15914,14 +15914,14 @@
         }
       ],
       "comments_close_on": "2027-01-11",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2025-1296-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "0648-BL51"
       ],
       "significant": false,
       "comments_count": 4,
-      "docket_id": "NOAA_FRDOC_0001",
+      "docket_id": "NOAA-NMFS-2025-1296",
       "first_seen": "2026-12-11"
     },
     "2026-25228": {
@@ -16378,6 +16378,159 @@
       "comments_count": 0,
       "docket_id": null,
       "first_seen": "2026-12-15"
+    },
+    "2026-25554": {
+      "title": "Petition for Rulemaking of Stephen N.B. Jones, Jr.",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Stephen N.B. Jones, Jr., and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-25554",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25554/petition-for-rulemaking-of-stephen-nb-jones-jr",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25554.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-15",
+      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-1915-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FTC-2026-1915",
+      "first_seen": "2026-12-16"
+    },
+    "2026-25555": {
+      "title": "Petition for Rulemaking of the Association of Home Appliance Manufacturers",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from the Association of Home Appliance Manufacturers and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-25555",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25555/petition-for-rulemaking-of-the-association-of-home-appliance-manufacturers",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25555.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-15",
+      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-2080-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FTC-2026-2080",
+      "first_seen": "2026-12-16"
+    },
+    "2026-25556": {
+      "title": "Petition for Rulemaking of Joseph William Ramirez",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Joseph William Ramirez and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-25556",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25556/petition-for-rulemaking-of-joseph-william-ramirez",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25556.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-15",
+      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-2113-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FTC-2026-2113",
+      "first_seen": "2026-12-16"
+    },
+    "2026-25563": {
+      "title": "Proposed Establishment of the Pocket Peak Viticultural Area",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to establish the 30,755-acre \"Pocket Peak\" American viticultural area (AVA) in Sonoma County, California. The proposed AVA is located entirely within the existing Alexander Valley, Northern Sonoma, and North Coast AVAs. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. TTB invites comments on these proposals.",
+      "document_number": "2026-25563",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25563/proposed-establishment-of-the-pocket-peak-viticultural-area",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25563.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-16",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0009-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AD06"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "TTB-2026-0009",
+      "first_seen": "2026-12-16"
+    },
+    "2026-25606": {
+      "title": "Reporting of Securities Loans",
+      "type": "Proposed Rule",
+      "abstract": "The Securities and Exchange Commission (the \"Commission\") is proposing amendments to a rule, under the Securities Exchange Act of 1934 (\"Exchange Act\"), that governs certain information reporting and dissemination requirements concerning loans of securities and that was adopted pursuant to a statutory mandate. Upon further evaluation, the Commission believes that the statutory purpose for the rule can be achieved in a manner that is less burdensome and that better balances concerns about the risks of revealing trading strategies and the benefits of transparency and is therefore proposing to revise certain aspects of the rule. The proposed amendments would narrow the scope of: persons required to report covered securities loans and their reporting obligation; reportable securities that fall within the definition of covered securities loan with a phased-in approach for including these securities; types of securities loans covered by the rule; and covered securities loan data elements required to be reported. The proposed amendments would eliminate provisions related to reporting agents. The proposed amendments would also provide additional time for reporting and disseminating information about covered securities loans and limit the dissemination of securities loan data to aggregated loan statistics for each reportable security.",
+      "document_number": "2026-25606",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25606.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+          "name": "Securities and Exchange Commission",
+          "id": 466,
+          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+          "parent_id": null,
+          "slug": "securities-and-exchange-commission"
+        }
+      ],
+      "comments_close_on": "2027-02-16",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3235-AN73"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": null,
+      "first_seen": "2026-12-16"
     },
     "C1-2026-20360": {
       "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",

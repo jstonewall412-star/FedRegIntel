@@ -1,8 +1,297 @@
 {
-  "updated_at": "2026-12-16T06:08:29.919380+00:00",
+  "updated_at": "2026-12-16T17:58:36.634090+00:00",
   "as_of": "2026-12-16",
-  "count": 223,
+  "count": 232,
   "documents": [
+    {
+      "title": "Airworthiness Directives; Airbus Helicopters",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Model AS332C, AS332C1, AS332L, and AS332L1 helicopters. This proposed AD was prompted by an error in one of the maintenance tasks required by the airworthiness limitation section (ALS) of the maintenance documentation. This proposed AD would require repetitive torque adjustments and inspections of the bolts attaching the flexible mounting plate to the upper deck with corrective action as necessary. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-25640",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25640/airworthiness-directives-airbus-helicopters",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25640.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15303-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15303"
+    },
+    {
+      "title": "Airworthiness Directives; Airbus Helicopters",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus Helicopters Model AS350B2, AS350B3, EC130B4, and EC130T2 helicopters. This proposed AD was prompted by reports of damaged tail rotor drive shaft (TRDS) sleeves, which caused excessive wear on the TRDS due to the high temperature in the elastomeric sleeves area. This proposed AD would require repetitive inspections of the affected TRDS sleeves and, depending on the inspection results, corrective actions. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-25639",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25639/airworthiness-directives-airbus-helicopters",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25639.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15304-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15304"
+    },
+    {
+      "title": "Air Plan Approval; Kentucky; 2008 8-Hour Ozone NAAQS Second Maintenance Plan for the Kentucky Portion of the Cincinnati-Hamilton Area",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve a State Implementation Plan (SIP) revision submitted by the Commonwealth of Kentucky, through the Kentucky Energy and Environment Cabinet (Cabinet), on July 3, 2025. The revision contains a second maintenance plan for the Kentucky portion of the tri-State Cincinnati- Hamilton, Ohio-Kentucky-Indiana 2008 8-hour ozone maintenance area (hereinafter referred to as the tri-State Cincinnati-Hamilton Area). The Kentucky portion of the tri-State Cincinnati-Hamilton Area is composed of Boone, Campbell, and Kenton Counties in Kentucky (hereinafter referred to as Northern Kentucky Area or Area). The maintenance plan demonstrates that the tri-State Cincinnati-Hamilton Area will continue to maintain the 2008 ozone National Ambient Air Quality Standard (NAAQS or standard) through the end of the maintenance period in 2037. The EPA is proposing to approve the Commonwealth's plan for maintaining attainment of the 2008 8-hour ozone standard in the tri-State Cincinnati-Hamilton Area, including the motor vehicle emission budgets (budgets) for nitrogen oxides (NO<INF>X</INF>) and volatile organic compounds (VOC) for the year 2037 for the Northern Kentucky Area, and incorporate it into the SIP because the Commonwealth has demonstrated that it is consistent with the Clean Air Act (CAA or Act). The EPA is also notifying the public of the status of the EPA's adequacy determination for the 2037 NO<INF>X</INF> and VOC budgets for the Northern Kentucky Area.",
+      "document_number": "2026-25625",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25625/air-plan-approval-kentucky-2008-8-hour-ozone-naaqs-second-maintenance-plan-for-the-kentucky-portion",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25625.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-15",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R04-OAR-2026-0893-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-R04-OAR-2026-0893"
+    },
+    {
+      "title": "Reporting of Securities Loans",
+      "type": "Proposed Rule",
+      "abstract": "The Securities and Exchange Commission (the \"Commission\") is proposing amendments to a rule, under the Securities Exchange Act of 1934 (\"Exchange Act\"), that governs certain information reporting and dissemination requirements concerning loans of securities and that was adopted pursuant to a statutory mandate. Upon further evaluation, the Commission believes that the statutory purpose for the rule can be achieved in a manner that is less burdensome and that better balances concerns about the risks of revealing trading strategies and the benefits of transparency and is therefore proposing to revise certain aspects of the rule. The proposed amendments would narrow the scope of: persons required to report covered securities loans and their reporting obligation; reportable securities that fall within the definition of covered securities loan with a phased-in approach for including these securities; types of securities loans covered by the rule; and covered securities loan data elements required to be reported. The proposed amendments would eliminate provisions related to reporting agents. The proposed amendments would also provide additional time for reporting and disseminating information about covered securities loans and limit the dissemination of securities loan data to aggregated loan statistics for each reportable security.",
+      "document_number": "2026-25606",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25606.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+          "name": "Securities and Exchange Commission",
+          "id": 466,
+          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+          "parent_id": null,
+          "slug": "securities-and-exchange-commission"
+        }
+      ],
+      "comments_close_on": "2027-02-16",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3235-AN73"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": null
+    },
+    {
+      "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
+      "type": "Proposed Rule",
+      "abstract": "The Coast Guard is proposing to establish a temporary safety zone for certain navigable waters offshore from Miami Beach. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards created by the Red Bull Wings Cup World Final. This proposed rulemaking would prohibit persons and vessels from being in the safety zone unless specifically authorized by the Captain of the Port, Sector Miami. We invite your comments on this proposed rulemaking.",
+      "document_number": "2026-25564",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25564/safety-zone-red-bull-wings-cup-world-final-miami-beach-miami-fl",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25564.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
+          "name": "Homeland Security Department",
+          "id": 227,
+          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
+          "parent_id": null,
+          "slug": "homeland-security-department"
+        },
+        {
+          "raw_name": "Coast Guard",
+          "name": "Coast Guard",
+          "id": 53,
+          "url": "https://www.federalregister.gov/agencies/coast-guard",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
+          "parent_id": 227,
+          "slug": "coast-guard"
+        }
+      ],
+      "comments_close_on": "2026-12-31",
+      "comment_url": "http://www.regulations.gov/commenton/USCG-2026-1469-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1625-AA00"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "USCG-2026-1469"
+    },
+    {
+      "title": "Proposed Establishment of the Pocket Peak Viticultural Area",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to establish the 30,755-acre \"Pocket Peak\" American viticultural area (AVA) in Sonoma County, California. The proposed AVA is located entirely within the existing Alexander Valley, Northern Sonoma, and North Coast AVAs. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. TTB invites comments on these proposals.",
+      "document_number": "2026-25563",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25563/proposed-establishment-of-the-pocket-peak-viticultural-area",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25563.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-16",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0009-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AD06"
+      ],
+      "significant": false,
+      "comments_count": 0,
+      "docket_id": "TTB-2026-0009"
+    },
+    {
+      "title": "Petition for Rulemaking of Joseph William Ramirez",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Joseph William Ramirez and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-25556",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25556/petition-for-rulemaking-of-joseph-william-ramirez",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25556.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-15",
+      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-2113-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FTC-2026-2113"
+    },
+    {
+      "title": "Petition for Rulemaking of the Association of Home Appliance Manufacturers",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from the Association of Home Appliance Manufacturers and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-25555",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25555/petition-for-rulemaking-of-the-association-of-home-appliance-manufacturers",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25555.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-15",
+      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-2080-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FTC-2026-2080"
+    },
+    {
+      "title": "Petition for Rulemaking of Stephen N.B. Jones, Jr.",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Stephen N.B. Jones, Jr., and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-25554",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25554/petition-for-rulemaking-of-stephen-nb-jones-jr",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25554.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-01-15",
+      "comment_url": "http://www.regulations.gov/commenton/FTC-2026-1915-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FTC-2026-1915"
+    },
     {
       "title": "Manifest for USPS Returns Service Labels",
       "type": "Proposed Rule",
@@ -668,14 +957,14 @@
         }
       ],
       "comments_close_on": "2027-01-11",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7753",
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2025-1296-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "0648-BL51"
       ],
       "significant": false,
       "comments_count": 4,
-      "docket_id": "NOAA_FRDOC_0001"
+      "docket_id": "NOAA-NMFS-2025-1296"
     },
     {
       "title": "Ensuring Program Integrity for Head Start Programs",
