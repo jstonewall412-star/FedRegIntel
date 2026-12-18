@@ -1,8 +1,160 @@
 {
-  "updated_at": "2026-12-17T14:23:49.236811+00:00",
-  "as_of": "2026-12-17",
-  "count": 233,
+  "updated_at": "2026-12-18T13:56:06.652919+00:00",
+  "as_of": "2026-12-18",
+  "count": 231,
   "documents": [
+    {
+      "title": "Amendment of Class D and E Airspace, and Removal and Establishment of Class E Airspace Over Wrightstown, NJ",
+      "type": "Proposed Rule",
+      "abstract": "This action proposes to amend, establish, and remove Class D and Class E airspace over Wrightstown, NJ. This action would increase the lateral dimensions of the Wrightstown, NJ Class D airspace to appropriately contain Instrument Flight Rules (IFR) operations at Mc Guire Field (Joint Base Mc Guire Dix Lakehurst). This action would also remove the Wrightstown, NJ Class E4 airspace, as this volume of airspace would be included in the modified Class D airspace. This action would also update verbiage in the Class D airspace legal description to accommodate part-time control tower operations. This action would also update the geographic coordinates for Mc Guire Field in both the Wrightstown, NJ Class D and Class E5 airspace legal descriptions. This action would also update the geographic coordinates for Lakewood Airport in the Class E5 airspace legal description. This action would also establish part-time Class E airspace extending upward from the surface for Mc Guire Field, at the request of the United States Air Force (USAF), to be effective during control tower closures.",
+      "document_number": "2026-25836",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25836/amendment-of-class-d-and-e-airspace-and-removal-and-establishment-of-class-e-airspace-over",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25836.pdf",
+      "publication_date": "2026-12-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA66"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Bombardier, Inc., Model CL-600-1A11 (600), CL-600-2A12 (601), and CL-600-2B16 (601-3A and 601-3R Variants) airplanes and certain Bombardier, Inc., Model CL-600-2B16 (604 Variant) airplanes. This proposed AD was prompted by a determination that a new airworthiness limitation is necessary. This proposed AD would require revising the existing maintenance or inspection program, as applicable, to incorporate a new airworthiness limitation. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-25811",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25811/airworthiness-directives-bombardier-inc-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25811.pdf",
+      "publication_date": "2026-12-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Airworthiness Directives; DG Aviation GmbH (Type Certificate Previously Held by DG Flugzeugbau GmbH) Gliders",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all DG Aviation GmbH Model DG-800A, DG-800B, and DG-808C gliders. This proposed AD was prompted by an occurrence where the ball of one of the two pivoting bearings of the control stick suspension moved out of the bearing housing. This proposed AD would require a one-time inspection of the control column pivoting bearings for excessive free play or rattling, replacement if applicable, and installation of new bushes, a securing plate, a washer, and locknuts. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-25807",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25807/airworthiness-directives-dg-aviation-gmbh-type-certificate-previously-held-by-dg-flugzeugbau-gmbh",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25807.pdf",
+      "publication_date": "2026-12-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Airworthiness Directives; DG Aviation GmbH (Type Certificate Previously Held by DG Flugzeugbau GmbH) Gliders",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all DG Aviation GmbH Model DG-100 and DG-400 gliders. This proposed AD was prompted by an occurrence where the ball of one of the two pivoting bearings of the control stick suspension moved out of the bearing housing. This proposed AD would require a one-time inspection of the control column pivoting bearings for free play or rattling, replacement if applicable, and installation of new bushes, a securing plate, a washer, and locknuts. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-25805",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25805/airworthiness-directives-dg-aviation-gmbh-type-certificate-previously-held-by-dg-flugzeugbau-gmbh",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25805.pdf",
+      "publication_date": "2026-12-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-01",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
     {
       "title": "Short Position and Short Activity Reporting",
       "type": "Proposed Rule",
@@ -51,7 +203,7 @@
           "slug": "federal-communications-commission"
         }
       ],
-      "comments_close_on": "2027-02-09",
+      "comments_close_on": "2027-01-25",
       "comment_url": null,
       "effective_on": null,
       "regulation_id_numbers": [],
@@ -108,14 +260,14 @@
         }
       ],
       "comments_close_on": "2027-01-19",
-      "comment_url": "http://www.regulations.gov/commenton/ED_FRDOC_0001-1161",
+      "comment_url": "http://www.regulations.gov/commenton/ED-2026-OESE-3303-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "1810-AB71"
       ],
       "significant": null,
-      "comments_count": 0,
-      "docket_id": "ED_FRDOC_0001"
+      "comments_count": 2,
+      "docket_id": "ED-2026-OESE-3303"
     },
     {
       "title": "Airworthiness Directives; Textron Aviation Inc. (Type Certificate Previously Held by Cessna Aircraft Company) Airplanes",
@@ -146,14 +298,14 @@
         }
       ],
       "comments_close_on": "2027-02-01",
-      "comment_url": "http://www.regulations.gov/commenton/FAA_FRDOC_0001-28725",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15301-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": null,
-      "docket_id": "FAA_FRDOC_0001"
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15301"
     },
     {
       "title": "Arizona: Approval of State Coal Combustion Residuals Permit Program",
@@ -175,12 +327,12 @@
         }
       ],
       "comments_close_on": "2027-02-16",
-      "comment_url": "http://www.regulations.gov/commenton/EPA_FRDOC_0001-33350",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OLEM-2026-4325-0001",
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
       "comments_count": 0,
-      "docket_id": "EPA_FRDOC_0001"
+      "docket_id": "EPA-HQ-OLEM-2026-4325"
     },
     {
       "title": "Airworthiness Directives; Airbus Helicopters",
@@ -349,7 +501,7 @@
         "1625-AA00"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "USCG-2026-1469"
     },
     {
@@ -389,6 +541,44 @@
       "significant": false,
       "comments_count": 0,
       "docket_id": "TTB-2026-0009"
+    },
+    {
+      "title": "Request for Information Related to Recordkeeping for Tax Return and Operational Report Requirements",
+      "type": "Proposed Rule",
+      "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) is issuing this Request for Information (RFI) to solicit input on opportunities to reduce operational and tax-related recordkeeping burdens on alcohol industry members, while still obtaining information necessary to comply with Federal law and ensure appropriate tax payment. Specifically, TTB is seeking input on how the bureau may streamline or reduce recordkeeping requirements as they relate to operations and Federal excise taxes. TTB is particularly interested in comments about requirements that may appear duplicative, outdated, or heavily burdensome, and opportunities to use less burdensome information sources. TTB plans to use this information to inform the development of deregulatory proposals.",
+      "document_number": "2026-25562",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25562/request-for-information-related-to-recordkeeping-for-tax-return-and-operational-report-requirements",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25562.pdf",
+      "publication_date": "2026-12-16",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "name": "Alcohol and Tobacco Tax and Trade Bureau",
+          "id": 18,
+          "url": "https://www.federalregister.gov/agencies/alcohol-and-tobacco-tax-and-trade-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/18",
+          "parent_id": 497,
+          "slug": "alcohol-and-tobacco-tax-and-trade-bureau"
+        }
+      ],
+      "comments_close_on": "2027-03-16",
+      "comment_url": "http://www.regulations.gov/commenton/TTB-2026-0007-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1513-AC68"
+      ],
+      "significant": false,
+      "comments_count": 1,
+      "docket_id": "TTB-2026-0007"
     },
     {
       "title": "Petition for Rulemaking of Joseph William Ramirez",
@@ -441,7 +631,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FTC-2026-2080"
     },
     {
@@ -589,7 +779,7 @@
         "1615-AD25"
       ],
       "significant": null,
-      "comments_count": 41,
+      "comments_count": 46,
       "docket_id": "USCIS-2026-0562"
     },
     {
@@ -703,7 +893,7 @@
         "0648-BO68"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NOAA-NMFS-2026-2707"
     },
     {
@@ -741,7 +931,7 @@
         "0910-AI70"
       ],
       "significant": false,
-      "comments_count": 32,
+      "comments_count": 37,
       "docket_id": "FDA-2018-N-4845"
     },
     {
@@ -1180,7 +1370,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 228,
+      "comments_count": 271,
       "docket_id": "ACF-2026-0958"
     },
     {
@@ -1216,7 +1406,7 @@
       "effective_on": "2026-12-11",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-12905"
     },
     {
@@ -1601,7 +1791,7 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": 97,
+      "comments_count": 113,
       "docket_id": "FMCSA-2023-0257"
     },
     {
@@ -1950,7 +2140,7 @@
         "2120-AM45"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FAA-2026-9939"
     },
     {
@@ -1988,7 +2178,7 @@
         "2120-AM44"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FAA-2026-9938"
     },
     {
@@ -2315,7 +2505,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "EPA-R05-OAR-2025-4182"
     },
     {
@@ -2342,7 +2532,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "EPA-R07-OAR-2026-8054"
     },
     {
@@ -2409,7 +2599,7 @@
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "FDA-2026-N-3565"
     },
     {
@@ -2447,7 +2637,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 12105,
+      "comments_count": 13972,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -2591,7 +2781,7 @@
         "1506-AB79"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FINCEN-2026-0331"
     },
     {
@@ -2658,7 +2848,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 919,
+      "comments_count": 964,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -2696,7 +2886,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 12,
+      "comments_count": 14,
       "docket_id": "FAA-2026-15412"
     },
     {
@@ -2899,78 +3089,6 @@
       "docket_id": "PBGC-2026-0232"
     },
     {
-      "title": "Fisheries of the Northeastern United States; Atlantic Surfclam and Ocean Quahog Fisheries; Proposed 2027-2028 Fishing Quotas",
-      "type": "Proposed Rule",
-      "abstract": "NMFS proposes to implement status quo commercial quotas for the Atlantic surfclam and ocean quahog fisheries for 2027 and projects status quo quotas for 2028. This action is necessary to establish allowable harvest levels of Atlantic surfclams and ocean quahogs that will prevent overfishing and allow harvesting of optimum yield. This action also proposes to suspend the minimum shell size for Atlantic surfclams for the 2027 fishing year. The intended effect of this action is to provide benefit to the industry from stable quotas to maintain a consistent market.",
-      "document_number": "2026-24427",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24427/fisheries-of-the-northeastern-united-states-atlantic-surfclam-and-ocean-quahog-fisheries-proposed",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24427.pdf",
-      "publication_date": "2026-12-02",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-17",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2971-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 4,
-      "docket_id": "NOAA-NMFS-2026-2971"
-    },
-    {
-      "title": "Fisheries of the Northeastern United States; Mid-Atlantic Blueline Tilefish Fisheries; 2027-2029 Specifications",
-      "type": "Proposed Rule",
-      "abstract": "In this action, NMFS proposes specifications for the 2027-2029 fishing years for the blueline tilefish fishery north of the North Carolina/Virginia border. The proposed action is necessary to establish allowable harvest levels and other management measures to prevent overfishing while allowing optimum yield, consistent with the Magnuson- Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act) and the Tilefish Fishery Management Plan (FMP).",
-      "document_number": "2026-24403",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24403/fisheries-of-the-northeastern-united-states-mid-atlantic-blueline-tilefish-fisheries-2027-2029",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24403.pdf",
-      "publication_date": "2026-12-02",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-17",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2674-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 9,
-      "docket_id": "NOAA-NMFS-2026-2674"
-    },
-    {
       "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
       "type": "Proposed Rule",
       "abstract": "NMFS proposes 2027 and 2028 harvest specifications, apportionments, and prohibited species catch limits for the groundfish fisheries of the Bering Sea and Aleutian Islands (BSAI). This action is necessary to establish harvest limits for groundfish during the 2027 and 2028 fishing years and to accomplish the goals and objectives of the Fishery Management Plan for Groundfish of the Bering Sea and Aleutian Islands Management Area (FMP). The 2027 harvest specifications supersede those previously set in the final 2026 and 2027 harvest specifications, and the 2028 harvest specifications will be superseded in early 2028 when the final 2028 and 2029 harvest specifications are published. The intended effect of this action is to conserve and manage the groundfish resources in the BSAI in accordance with the Magnuson- Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act).",
@@ -3108,7 +3226,7 @@
         "1140-AB06"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 6,
       "docket_id": "ATF-2026-0430"
     },
     {
@@ -3146,7 +3264,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 2535,
+      "comments_count": 2885,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -3289,7 +3407,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15289"
     },
     {
@@ -3325,7 +3443,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NOAA-NMFS-2026-3301"
     },
     {
@@ -3392,7 +3510,7 @@
         "0970-AD45"
       ],
       "significant": null,
-      "comments_count": 41,
+      "comments_count": 55,
       "docket_id": "ACF-2026-0793"
     },
     {
@@ -3430,7 +3548,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 45,
+      "comments_count": 46,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -3620,7 +3738,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 23,
+      "comments_count": 24,
       "docket_id": "NHTSA-2026-2476"
     },
     {
@@ -3904,7 +4022,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 18,
+      "comments_count": 19,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -4399,7 +4517,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 18912,
+      "comments_count": 20708,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -4466,7 +4584,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 28,
+      "comments_count": 989,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -4994,7 +5112,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2884,
+      "comments_count": 2895,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -5269,7 +5387,7 @@
         "2900-AS94"
       ],
       "significant": null,
-      "comments_count": 15,
+      "comments_count": 16,
       "docket_id": "VA-2026-VBA-0463"
     },
     {
@@ -5412,7 +5530,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 25,
+      "comments_count": 27,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -5453,7 +5571,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 65,
+      "comments_count": 67,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -5608,7 +5726,7 @@
         "0648-BO60"
       ],
       "significant": null,
-      "comments_count": 66,
+      "comments_count": 78,
       "docket_id": "NOAA-NMFS-2026-2014"
     },
     {
@@ -5787,66 +5905,8 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1198,
+      "comments_count": 1225,
       "docket_id": "ETA-2026-0133"
-    },
-    {
-      "title": "Discontinuing Premium Collection From Policyholders on Certain National Service Life Insurance Policies",
-      "type": "Proposed Rule",
-      "abstract": "The Department of Veterans Affairs (VA) is proposing to amend its National Service Life Insurance (NSLI) regulations to cease collecting premiums from veterans with NSLI policies identified by the prefixes \"V,\" \"J,\" and \"JR.\" VA has determined there are sufficient financial resources to cover the remaining active policies, enabling veterans to benefit from continued coverage without having to pay future premiums. These programs cover predominantly World War II- era veterans.",
-      "document_number": "2026-23364",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23364/discontinuing-premium-collection-from-policyholders-on-certain-national-service-life-insurance",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23364.pdf",
-      "publication_date": "2026-11-17",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF VETERANS AFFAIRS",
-          "name": "Veterans Affairs Department",
-          "id": 520,
-          "url": "https://www.federalregister.gov/agencies/veterans-affairs-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/520",
-          "parent_id": null,
-          "slug": "veterans-affairs-department"
-        }
-      ],
-      "comments_close_on": "2026-12-17",
-      "comment_url": "http://www.regulations.gov/commenton/VA-2026-VBA-0430-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2900-AS98"
-      ],
-      "significant": null,
-      "comments_count": 26,
-      "docket_id": "VA-2026-VBA-0430"
-    },
-    {
-      "title": "Small Business Investment Company (SBIC) Leverage Availability",
-      "type": "Rule",
-      "abstract": "The U.S. Small Business Administration (\"SBA\" or \"Agency\") is publishing this interim final rule (\"IFR\") amending the U.S. Small Business Administration's loan guarantee regulations applicable to the Small Business Investment Company (\"SBIC\") program to implement the provisions of the Investing in All of America Act of 2025 (\"the Investing Act\"). These provisions increase the maximum amount of leverage available to SBICs issuing standard debentures in ratios of up to two-to-one against private capital, update the private capital definition to include certain government-sponsored corporations and college/university trusts or endowments, and grant Small Business Investment Companies access to additional \"bonus\" leverage for investments in critical technology areas, small manufacturers, rural areas, and low-income geographic areas, all in conformance with the Investing Act.",
-      "document_number": "2026-23358",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23358/small-business-investment-company-sbic-leverage-availability",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23358.pdf",
-      "publication_date": "2026-11-17",
-      "agencies": [
-        {
-          "raw_name": "SMALL BUSINESS ADMINISTRATION",
-          "name": "Small Business Administration",
-          "id": 468,
-          "url": "https://www.federalregister.gov/agencies/small-business-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/468",
-          "parent_id": null,
-          "slug": "small-business-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-17",
-      "comment_url": "http://www.regulations.gov/commenton/SBA-2026-0232-0001",
-      "effective_on": "2026-11-17",
-      "regulation_id_numbers": [
-        "3245-AI77"
-      ],
-      "significant": null,
-      "comments_count": 2,
-      "docket_id": "SBA-2026-0232"
     },
     {
       "title": "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",
@@ -5885,64 +5945,6 @@
       "significant": true,
       "comments_count": 9,
       "docket_id": "FDA-2025-N-2699"
-    },
-    {
-      "title": "Advisory Committee on Reactor Safeguards Functions",
-      "type": "Rule",
-      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is amending its regulations in response to section 4.(b) of Executive Order (E.O.) 14300, \"Ordering the Reform of the Nuclear Regulatory Commission.\" Specifically, this direct final rule revises the NRC's regulations to reduce the personnel and functions of the Advisory Committee on Reactor Safeguards (ACRS) to the minimum necessary to fulfill the ACRS's statutory obligations.",
-      "document_number": "2026-23343",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23343/advisory-committee-on-reactor-safeguards-functions",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23343.pdf",
-      "publication_date": "2026-11-17",
-      "agencies": [
-        {
-          "raw_name": "NUCLEAR REGULATORY COMMISSION",
-          "name": "Nuclear Regulatory Commission",
-          "id": 383,
-          "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
-          "parent_id": null,
-          "slug": "nuclear-regulatory-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-17",
-      "comment_url": "http://www.regulations.gov/commenton/NRC-2025-0974-0001",
-      "effective_on": "2027-02-01",
-      "regulation_id_numbers": [
-        "3150-AL43"
-      ],
-      "significant": null,
-      "comments_count": 1,
-      "docket_id": "NRC-2025-0974"
-    },
-    {
-      "title": "Advisory Committee on Reactor Safeguards Functions",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is proposing to amend its regulations in response to Section 4.(b) of Executive Order (E.O.) 14300, \"Ordering the Reform of the Nuclear Regulatory Commission.\" Specifically, this proposed rule revises the NRC's regulations to reduce the personnel and functions of the Advisory Committee on Reactor Safeguards (ACRS) to the minimum necessary to fulfill the ACRS's statutory obligations.",
-      "document_number": "2026-23342",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23342/advisory-committee-on-reactor-safeguards-functions",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23342.pdf",
-      "publication_date": "2026-11-17",
-      "agencies": [
-        {
-          "raw_name": "NUCLEAR REGULATORY COMMISSION",
-          "name": "Nuclear Regulatory Commission",
-          "id": 383,
-          "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
-          "parent_id": null,
-          "slug": "nuclear-regulatory-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-17",
-      "comment_url": "http://www.regulations.gov/commenton/NRC-2025-0974-0002",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "3150-AL43"
-      ],
-      "significant": null,
-      "comments_count": 28,
-      "docket_id": "NRC-2025-0974"
     },
     {
       "title": "Airworthiness Directives; Dassault Aviation Airplanes",
@@ -6359,7 +6361,7 @@
         "1219-AC22"
       ],
       "significant": null,
-      "comments_count": 43,
+      "comments_count": 45,
       "docket_id": "MSHA-2026-0200"
     },
     {
@@ -6460,7 +6462,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FDA-2026-N-12508"
     },
     {
@@ -6610,7 +6612,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 65,
+      "comments_count": 69,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -6648,7 +6650,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13808"
     },
     {
@@ -6686,7 +6688,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 46998,
+      "comments_count": 47795,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -6724,7 +6726,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 20094,
+      "comments_count": 21465,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -6789,7 +6791,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 15,
+      "comments_count": 17,
       "docket_id": "CMS-2026-2344"
     },
     {
@@ -6865,7 +6867,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 13,
+      "comments_count": 15,
       "docket_id": "FNA-2026-0595"
     },
     {
@@ -7044,7 +7046,7 @@
         "2133-AC01"
       ],
       "significant": true,
-      "comments_count": 5,
+      "comments_count": 42,
       "docket_id": "MARAD-2026-0728"
     },
     {
@@ -7406,7 +7408,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 6,
       "docket_id": "FAA-2026-11821"
     },
     {
@@ -7486,44 +7488,6 @@
       "docket_id": "FAA-2026-11819"
     },
     {
-      "title": "Airworthiness Directives; BRP-Rotax GmbH & Co KG (Formerly BRP-Powertrain GMBH & CO KG and Bombardier-Rotax GmbH) Engines",
-      "type": "Rule",
-      "abstract": "The FAA is adopting a new airworthiness directive (AD) for all BRP-Rotax GmbH & Co KG (BRP-Rotax) Model 915 iSc2 C24, 915 iSc3 C24, 916 iSc2 A, 916 iSc2 C24, 916 iSc3 A, and 916 iSc3 C24 engines. This AD was prompted by a report of oil leakage from cracks in the wall of the turbocharger valve housing due to insufficient thickness. This AD requires replacement of the turbocharger valve housing and reidentification of the turbocharger. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-22307",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/02/2026-22307/airworthiness-directives-brp-rotax-gmbh-and-co-kg-formerly-brp-powertrain-gmbh-and-co-kg-and",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-02/pdf/2026-22307.pdf",
-      "publication_date": "2026-11-02",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-17",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11820-0001",
-      "effective_on": "2026-11-04",
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 0,
-      "docket_id": "FAA-2026-11820"
-    },
-    {
       "title": "Infant Formula Nutrient Requirements",
       "type": "Proposed Rule",
       "abstract": "The Food and Drug Administration (FDA or we) proposes to amend the regulations on nutrient specifications and labeling for infant formula as part of its phased, comprehensive review of infant formula nutrients. This action, if finalized, would amend the minimum and/or maximum levels of four required nutrients, change the unit of measure for certain nutrients, change the permitted source to meet one of the nutrient requirements, and amend the content of the required labeling. This action also includes a comprehensive assessment of four additional nutrients for which we conclude that the current required levels remain appropriate and reflect the best available scientific evidence on infant nutritional requirements and safe intake levels.",
@@ -7558,7 +7522,7 @@
         "0910-AJ34"
       ],
       "significant": null,
-      "comments_count": 33,
+      "comments_count": 34,
       "docket_id": "FDA-2026-N-10832"
     },
     {
@@ -7587,7 +7551,7 @@
         "0930-AA40"
       ],
       "significant": null,
-      "comments_count": 19,
+      "comments_count": 21,
       "docket_id": "SAMHSA-2026-0002"
     },
     {
@@ -7616,7 +7580,7 @@
         "0930-AA41"
       ],
       "significant": null,
-      "comments_count": 9,
+      "comments_count": 11,
       "docket_id": "SAMHSA-2026-0001"
     },
     {
@@ -7764,7 +7728,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 83,
+      "comments_count": 87,
       "docket_id": "FNA-2026-0496"
     },
     {
@@ -7793,7 +7757,7 @@
         "3133-AG24"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "NCUA-2026-1888"
     },
     {
@@ -7822,7 +7786,7 @@
         "3133-AG21"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "NCUA-2026-1886"
     },
     {
@@ -7851,7 +7815,7 @@
         "3133-AG26"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "NCUA-2026-1887"
     },
     {
@@ -7965,7 +7929,7 @@
         "1024-AF12"
       ],
       "significant": null,
-      "comments_count": 23,
+      "comments_count": 27,
       "docket_id": "NPS-2026-0232"
     },
     {
@@ -8039,7 +8003,7 @@
         "1625-AC48"
       ],
       "significant": true,
-      "comments_count": 13,
+      "comments_count": 14,
       "docket_id": "USCG-2025-0392"
     }
   ]
