@@ -1,8 +1,770 @@
 {
-  "updated_at": "2026-12-18T13:56:05.455362+00:00",
-  "latest_date": "2026-12-18",
-  "issue_count": 21,
+  "updated_at": "2026-12-19T13:16:12.295544+00:00",
+  "latest_date": "2026-12-21",
+  "issue_count": 24,
   "documents": [
+    {
+      "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
+      "type": "Proposed Rule",
+      "abstract": "We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; and removal's general consistency with the broad directives and administrative priorities discussed in Executive Orders 14163 and 14218.",
+      "document_number": "2026-26064",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-26064.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "Social Security Administration",
+          "name": "Social Security Administration",
+          "id": 470,
+          "url": "https://www.federalregister.gov/agencies/social-security-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/470",
+          "parent_id": null,
+          "slug": "social-security-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-19",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0960-AJ10"
+      ]
+    },
+    {
+      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+      "type": "Proposed Rule",
+      "abstract": "In this document, the Federal Communications Commission (FCC or Commission) proposes rules that could lead to the auction of 25 megahertz of prime, mid-band spectrum in the 1675-1695 MHz and 2020- 2025 MHz bands, thereby harnessing the spectrum for advanced communications services, including flexible-use terrestrial networks, innovative direct-to-device operations, or a hybrid of both. This item expands on the Commission's 2019 Notice of Proposed Rulemaking proposing rules to reallocate the 1675-1680 MHz portion of the band for shared use between incumbent federal operations and new, non-federal flexible wireless operations. By proposing to make the 1675-1695 MHz and 2020-2025 MHz bands available through auction for terrestrial commercial use with a secondary Mobile Satellite Service (MSS) allocation for supplemental coverage from space, the Commission continues to facilitate maximum flexibility to ensure the best use of the spectrum.",
+      "document_number": "2026-25976",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25976.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "comments_close_on": "2027-02-19",
+      "comment_url": null,
+      "effective_on": "2027-01-20",
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+      "type": "Proposed Rule",
+      "abstract": "In this document, the Federal Communications Commission (Commission) proposes to modernize rules for direct-to-device (D2D) over licensed spectrum. The proposals would update the Supplemental Coverage from Space (SCS) framework and harmonize SCS and Mobile Satellite Spectrum (MSS) rules. This Notice of Proposed Rulemaking (NPRM) proposes to make additional spectrum available for SCS and to introduce operational flexibility by eliminating burdensome SCS requirements. The NPRM maintains existing SCS satellite licensing requirements, seeks comment on allowing SCS operators to lease, assign, and transfer control of SCS licenses, and proposes and seeks comment on revised SCS technical rules. The NPRM also proposes to transition existing SCS authorizations to the modernized SCS framework and to establish D2D performance requirements for both SCS and MSS licenses.",
+      "document_number": "2026-25973",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25973.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICTIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "comments_close_on": "2027-03-22",
+      "comment_url": null,
+      "effective_on": "2027-02-19",
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+      "type": "Proposed Rule",
+      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those investigations.",
+      "document_number": "2026-25972",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25972.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "comments_close_on": "2027-03-22",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0910-AJ13"
+      ]
+    },
+    {
+      "title": "Federal Management Regulation; Disposition of Federal Firearms",
+      "type": "Rule",
+      "abstract": "GSA is amending the Federal Management Regulation (FMR) to revise requirements governing the destruction of certain Federal firearms. This final rule instructs executive agencies not to destroy operable firearms classified under Federal Supply Class 1005, Guns, through 30mm (FSC 1005), that are excess or surplus to Federal needs, while GSA develops additional disposition procedures. This rule does not prohibit the destruction of firearms that are required to be destroyed by law or that are permanently inoperable, unserviceable, unsafe, damaged beyond repair, or otherwise unsuitable for disposition by means other than destruction.",
+      "document_number": "2026-25971",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25971.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "GENERAL SERVICES ADMINISTRATION",
+          "name": "General Services Administration",
+          "id": 210,
+          "url": "https://www.federalregister.gov/agencies/general-services-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/210",
+          "parent_id": null,
+          "slug": "general-services-administration"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2027-01-20",
+      "regulation_id_numbers": [
+        "3090-AL18"
+      ]
+    },
+    {
+      "title": "Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations",
+      "type": "Proposed Rule",
+      "abstract": "This action proposes implementing the New England Fishery Management Council's Framework Adjustment to revise Essential Fish Habitat designations for all life history stages of Atlantic herring, monkfish, Atlantic cod, smooth skate, thorny skate, barndoor skate, little skate, winter skate, clearnose skate, and rosette skate. This rule would adjust the Northeast Multispecies, Monkfish, Northeast Skate Complex and Atlantic Herring fishery management plans. This would establish new skate egg designations, remove deep continental slope habitats for smooth and thorny skates, eliminate peripheral EFH for Atlantic cod in isolated offshore areas of the Mid-Atlantic Bight, and replace the former coarse, inshore estuary-wide designations.",
+      "document_number": "2026-25965",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25965.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-20",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0648-BO41"
+      ]
+    },
+    {
+      "title": "Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
+      "type": "Rule",
+      "abstract": "In this final rule, NMFS removes the regulations regarding the pelagic and demersal indicator species lists in the Atlantic highly migratory species (HMS) pelagic and bottom longline fisheries. The term \"indicator species\" in this action refers to indicating the type of fishing gear used in HMS restricted areas and is not related in any way to ecosystem or environmental indicator species. These changes would directly impact pelagic and bottom longline fishermen who hold HMS fishing permits and fish in gear restricted areas designated in the HMS regulations. The purpose of this action is to increase fishing flexibilities, remove regulatory inefficiencies, and optimize the ability of pelagic and bottom longline fisheries to harvest available quotas to the extent practicable while still achieving fishery management and conservation goals.",
+      "document_number": "2026-25963",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25963.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2027-01-20",
+      "regulation_id_numbers": [
+        "0648-BN27"
+      ]
+    },
+    {
+      "title": "Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
+      "type": "Rule",
+      "abstract": "NMFS issues this temporary rule to withhold a portion of the commercial allocation of deep-water grouper (DWG) for the 2027 fishing year in anticipation of the implementation of Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). If approved and implemented, Amendment 58B would, in part, prevent overfishing of yellowedge grouper and reduce the DWG commercial annual catch limit (ACL) and commercial quota. This temporary rule will withhold a portion of the distribution of DWG individual fishing quota (IFQ) allocation on January 1, 2027, to shareholders in the Groupers and Tilefishes IFQ (GT-IFQ) program in the amount equal to the anticipated reduction in the commercial quota.",
+      "document_number": "2026-25959",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25959.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2027-01-01",
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-582; Eastern United States",
+      "type": "Proposed Rule",
+      "abstract": "This action proposes to establish United States Area Navigation (RNAV) Route T-582 and amend RNAV Routes T-356, T-358, and T-398 in the eastern United States. The FAA is proposing this action to improve the safety and efficiency of Instrument Flight Rule (IFR) operations in and around the Charlotte, NC airspace.",
+      "document_number": "2026-25955",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25955/establishment-and-amendment-of-united-states-area-navigation-routes-t-356-t-358-t-398-and-t-582",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25955.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-04",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA66"
+      ]
+    },
+    {
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "type": "Rule",
+      "abstract": "NMFS is opening directed fishing for Pacific cod by catcher vessels (CVs) greater than or equal to 50 feet (ft; 15.2 meters (m)) length overall using hook-and-line (HAL) gear in the Central Regulatory Area of the Gulf of Alaska (CGOA). This action is necessary to prevent the underharvest of, and to achieve the full use of, the 2026 total allowable catch (TAC) of Pacific cod allocated to CVs greater than or equal to 50 ft (15.2 m) length overall using HAL gear in the CGOA.",
+      "document_number": "2026-25944",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25944.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": "2027-01-05",
+      "comment_url": null,
+      "effective_on": "2026-12-21",
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
+      "type": "Rule",
+      "abstract": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "document_number": "2026-25943",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25943.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2026-12-21",
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
+      "type": "Rule",
+      "abstract": "This document announces the renewal of 50 substances listed on the National List of Allowed and Prohibited Substances within the U.S. Department of Agriculture's organic regulations. This document reflects the outcome of the 2027 sunset review process and addresses recommendations submitted to the Secretary of Agriculture, through the Agricultural Marketing Service's National Organic Program, by the National Organic Standards Board.",
+      "document_number": "2026-25937",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25937/national-organic-program-2027-sunset-review-and-substance-renewals-national-list-of-allowed-and",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25937.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Agricultural Marketing Service",
+          "name": "Agricultural Marketing Service",
+          "id": 9,
+          "url": "https://www.federalregister.gov/agencies/agricultural-marketing-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/9",
+          "parent_id": 12,
+          "slug": "agricultural-marketing-service"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "International Competitive Services: Discontinuation of Airmail M-bags and Changes to International Priority Airmail Service",
+      "type": "Rule",
+      "abstract": "The Postal Service will revise Mailing Standards of the United States Postal Service, International Mail Manual (IMM[supreg]), and Notice 123, Price List, to terminate Airmail M-bag service as established by the Governors of the United States Postal Service. The Postal Service is also modifying the mailer preparation requirements for International Priority Airmail[supreg] (IPA[supreg]) service and relocating the mailing standards into a new section of the IMM.",
+      "document_number": "2026-25931",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25931/international-competitive-services-discontinuation-of-airmail-m-bags-and-changes-to-international",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25931.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "POSTAL SERVICE",
+          "name": "Postal Service",
+          "id": 410,
+          "url": "https://www.federalregister.gov/agencies/postal-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/410",
+          "parent_id": null,
+          "slug": "postal-service"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2027-01-17",
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
+      "type": "Rule",
+      "abstract": "The rule extends the deadline for eligible producers and handlers to apply for OCCSP for the 2025 and 2026 program years until March 31, 2027.",
+      "document_number": "2026-25913",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25913.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Commodity Credit Corporation",
+          "name": "Commodity Credit Corporation",
+          "id": 76,
+          "url": "https://www.federalregister.gov/agencies/commodity-credit-corporation",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/76",
+          "parent_id": 12,
+          "slug": "commodity-credit-corporation"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2026-12-21",
+      "regulation_id_numbers": [
+        "0560-AI85"
+      ]
+    },
+    {
+      "title": "Safety Zones; Fireworks Displays in the USCG East District-Philadelphia, PA",
+      "type": "Rule",
+      "abstract": "The Coast Guard will enforce a safety zone for the Delaware River Waterfront Corp New Years Eve Celebration fireworks display on the Delaware River on December 31, 2026 and on January 1, 2027, to provide for the safety of life on navigable waterways during this event. Our regulation for marine events within the USCG East District identifies the regulated area for this event in Philadelphia, PA. During the enforcement periods, the operator of any vessel in the regulated area must comply with directions from the Patrol Commander or any Official Patrol displaying a Coast Guard ensign.",
+      "document_number": "2026-25911",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25911/safety-zones-fireworks-displays-in-the-uscg-east-district-philadelphia-pa",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25911.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
+          "name": "Homeland Security Department",
+          "id": 227,
+          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
+          "parent_id": null,
+          "slug": "homeland-security-department"
+        },
+        {
+          "raw_name": "Coast Guard",
+          "name": "Coast Guard",
+          "id": 53,
+          "url": "https://www.federalregister.gov/agencies/coast-guard",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
+          "parent_id": 227,
+          "slug": "coast-guard"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Safety Zone; Lower Mississippi River, Natchez, MS",
+      "type": "Rule",
+      "abstract": "The Coast Guard is establishing a temporary safety zone for navigable waters on the Lower Mississippi River. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with an overwater fireworks display. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port, Sector Lower Mississippi River, or their designated representative.",
+      "document_number": "2026-25910",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25910/safety-zone-lower-mississippi-river-natchez-ms",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25910.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
+          "name": "Homeland Security Department",
+          "id": 227,
+          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
+          "parent_id": null,
+          "slug": "homeland-security-department"
+        },
+        {
+          "raw_name": "Coast Guard",
+          "name": "Coast Guard",
+          "id": 53,
+          "url": "https://www.federalregister.gov/agencies/coast-guard",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
+          "parent_id": 227,
+          "slug": "coast-guard"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2026-12-31",
+      "regulation_id_numbers": [
+        "1625-AA00"
+      ]
+    },
+    {
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "type": "Proposed Rule",
+      "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while aligning the program with current scientific understanding and DOE's mission to foster nuclear innovation and technologies. The proposal would eliminate reference to the \"as low as reasonably achievable\" (\"ALARA\") principle and make minor updates to these regulations to improve clarity, delete obsolete references, and make other conforming changes. DOE also is considering the merits of an increase in the public dose limit to better align with current scientific understanding, while continuing to provide reasonable assurance of adequate protection of public health and safety.",
+      "document_number": "2026-25906",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25906.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF ENERGY",
+          "name": "Energy Department",
+          "id": 136,
+          "url": "https://www.federalregister.gov/agencies/energy-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
+          "parent_id": null,
+          "slug": "energy-department"
+        }
+      ],
+      "comments_close_on": "2027-01-20",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1901-AB75"
+      ]
+    },
+    {
+      "title": "Regulations for Grazing Administration, Exclusive of Alaska",
+      "type": "Rule",
+      "abstract": "The Bureau of Land Management (BLM) and Office of Hearings and Appeals (OHA) have issued a final rule, Grazing Administration-- Exclusive of Alaska, to revise the regulations that administer the BLM's grazing program; establish a new part addressing land health management, with certain provisions relocated from existing regulations; and make conforming updates to the regulations that govern administrative appeals of BLM grazing decisions to OHA's Departmental Cases Hearings Division (DCHD).",
+      "document_number": "2026-25904",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25904.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE INTERIOR",
+          "name": "Interior Department",
+          "id": 253,
+          "url": "https://www.federalregister.gov/agencies/interior-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
+          "parent_id": null,
+          "slug": "interior-department"
+        },
+        {
+          "raw_name": "Office of the Secretary"
+        },
+        {
+          "raw_name": "Bureau of Land Management",
+          "name": "Land Management Bureau",
+          "id": 275,
+          "url": "https://www.federalregister.gov/agencies/land-management-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/275",
+          "parent_id": 253,
+          "slug": "land-management-bureau"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2027-01-20",
+      "regulation_id_numbers": [
+        "1004-AE82"
+      ]
+    },
+    {
+      "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+      "type": "Rule",
+      "abstract": "This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV (1400-AE73) (State IFR)). It also creates a new license exception and expands the scope of an existing license exception in the EAR. The new License Exception Commercial Space Activities (CSA) will authorize exports, reexports, and transfers (in- country) of certain items intended for eligible programs or use in space tourism and research, and the expanded License Exception Aircraft, vessels and spacecraft (AVS) will authorize retrieval of spacecraft after splash down. The new License Exception CSA will include most of the Artemis Programs, as well as several other NASA programs, but will not include the Human Landing System (HLS) at this time. The list of programs authorized under License Exception CSA is not static and agencies will update this list consistent with Administration space policy priorities while safeguarding national security.",
+      "document_number": "2026-25903",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25903.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "Bureau of Industry and Security",
+          "name": "Industry and Security Bureau",
+          "id": 241,
+          "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/241",
+          "parent_id": 54,
+          "slug": "industry-and-security-bureau"
+        }
+      ],
+      "comments_close_on": "2027-02-19",
+      "comment_url": null,
+      "effective_on": "2027-06-01",
+      "regulation_id_numbers": [
+        "0694-AJ87"
+      ]
+    },
+    {
+      "title": "International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV",
+      "type": "Rule",
+      "abstract": "In support of the President's Executive Order on Reforming Foreign Defense Sales To Improve Speed and Accountability, of April 9, 2025, the Department of State (the Department) issues this interim final rule (IFR) removing those items that no longer warrant designation on the U.S. Munitions List (USML), adding new license exemptions for certain space-related activities, clarifying and standardizing the regulatory text, and making limited additions to the USML. The changes in this IFR also address the public comments received in response to the proposed rule published on October 23, 2024.",
+      "document_number": "2026-25902",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25902.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF STATE",
+          "name": "State Department",
+          "id": 476,
+          "url": "https://www.federalregister.gov/agencies/state-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/476",
+          "parent_id": null,
+          "slug": "state-department"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2027-06-01",
+      "regulation_id_numbers": [
+        "1400-AE73"
+      ]
+    },
+    {
+      "title": "Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and Precious Coral Fisheries in Hawaii",
+      "type": "Rule",
+      "abstract": "NMFS is implementing annual catch limits (ACL) and an accountability measure (AM) for the Hawaii deepwater shrimp and precious coral fisheries for each fishing year from 2026 to 2028. The ACLs and AMs are unchanged from past measures implemented for the fisheries. As a post-season AM, NMFS will determine whether the average catch of any stock from the most recent 3 years exceeds an ACL and reduce the ACL for that stock for the subsequent fishing year by the amount of any overage. This rule supports the long-term sustainability of Hawaii deepwater shrimp and precious coral fisheries.",
+      "document_number": "2026-25895",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25895/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25895.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": "2027-01-20",
+      "regulation_id_numbers": [
+        "0648-BN76"
+      ]
+    },
+    {
+      "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+      "type": "Proposed Rule",
+      "abstract": "The USDA Food and Nutrition Administration is extending the public comment period for the proposed rule, \"Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans,\" which was published in the Federal Register on December 4, 2026, at 91 FR 79788. This action extends the public comment period by 30 days from January 4, 2027, to February 2, 2027, after considering requests to allow additional time for interested parties to submit comments on the proposed rule.",
+      "document_number": "2026-25892",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25892.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Food and Nutrition Administration",
+          "name": "Food and Nutrition Administration",
+          "id": 625,
+          "url": "https://www.federalregister.gov/agencies/food-and-nutrition-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/625",
+          "parent_id": 12,
+          "slug": "food-and-nutrition-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-02",
+      "comment_url": null,
+      "effective_on": "2026-12-04",
+      "regulation_id_numbers": [
+        "0584-AF17"
+      ]
+    },
+    {
+      "title": "Filing of Food Additive Petition From Clean Works, Inc.; Hydroxyl Radicals as an Antimicrobial Agent",
+      "type": "Proposed Rule",
+      "abstract": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Clean Works, Inc., proposing that we amend our food additive regulations to provide for the safe use of hydroxyl radicals produced in situ from the degradation of hydrogen peroxide and ozone in the presence of ultraviolet-C (UV-C) radiation, intended as an antimicrobial agent on leafy greens, berries, eggs, and poultry.",
+      "document_number": "2026-25879",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25879/filing-of-food-additive-petition-from-clean-works-inc-hydroxyl-radicals-as-an-antimicrobial-agent",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25879.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines",
+      "type": "Proposed Rule",
+      "abstract": "PHMSA extends to January 4, 2026, the public comment period following the public advisory committee meetings on the \"Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines\" proposed rule.",
+      "document_number": "2026-25869",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25869/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25869.pdf",
+      "publication_date": "2026-12-21",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Pipeline and Hazardous Materials Safety Administration",
+          "name": "Pipeline and Hazardous Materials Safety Administration",
+          "id": 408,
+          "url": "https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/408",
+          "parent_id": 492,
+          "slug": "pipeline-and-hazardous-materials-safety-administration"
+        }
+      ],
+      "comments_close_on": null,
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2137-AF44"
+      ]
+    },
     {
       "title": "Trump Accounts",
       "type": "Proposed Rule",
@@ -32,7 +794,7 @@
         }
       ],
       "comments_close_on": null,
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/IRS-2026-1321-0206",
       "effective_on": null,
       "regulation_id_numbers": [
         "1545-BR91"
@@ -241,7 +1003,7 @@
         }
       ],
       "comments_close_on": "2027-02-01",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-16138-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA66"
@@ -335,7 +1097,7 @@
         }
       ],
       "comments_close_on": "2027-02-01",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15297-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA64"
@@ -370,7 +1132,7 @@
         }
       ],
       "comments_close_on": "2027-02-01",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15315-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA64"
@@ -405,7 +1167,7 @@
         }
       ],
       "comments_close_on": "2027-02-01",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15314-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA64"
@@ -536,7 +1298,7 @@
         }
       ],
       "comments_close_on": null,
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15302-0001",
       "effective_on": "2026-12-23",
       "regulation_id_numbers": [
         "2120-AA64"
@@ -571,7 +1333,7 @@
         }
       ],
       "comments_close_on": null,
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/USDA-2026-0232-0001",
       "effective_on": "2027-01-19",
       "regulation_id_numbers": [
         "0503-AA93"
@@ -2281,745 +3043,6 @@
       ]
     },
     {
-      "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
-      "type": "Rule",
-      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is amending its spent fuel storage regulations by adding the Gesellschaft f[uuml]r Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage System to the \"List of approved spent fuel storage casks\" as Certificate of Compliance No. 1052.",
-      "document_number": "2026-25369",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25369.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "NUCLEAR REGULATORY COMMISSION",
-          "name": "Nuclear Regulatory Commission",
-          "id": 383,
-          "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
-          "parent_id": null,
-          "slug": "nuclear-regulatory-commission"
-        }
-      ],
-      "comments_close_on": "2027-01-13",
-      "comment_url": "http://www.regulations.gov/commenton/NRC-2026-3566-0001",
-      "effective_on": "2027-03-01",
-      "regulation_id_numbers": [
-        "3150-AL74"
-      ]
-    },
-    {
-      "title": "List of Approved Spent Fuel Storage Casks: CASTOR® geo69 Dry Storage System",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is proposing to amend its spent fuel storage regulations by adding the Gesellschaft f[uuml]r Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage listing to the \"List of approved spent fuel storage casks\" under Amendment No. 0 to Certificate of Compliance No. 1052.",
-      "document_number": "2026-25368",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25368/list-of-approved-spent-fuel-storage-casks-castor-geo69-dry-storage-system",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25368.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "NUCLEAR REGULATORY COMMISSION",
-          "name": "Nuclear Regulatory Commission",
-          "id": 383,
-          "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
-          "parent_id": null,
-          "slug": "nuclear-regulatory-commission"
-        }
-      ],
-      "comments_close_on": "2027-01-13",
-      "comment_url": "http://www.regulations.gov/commenton/NRC-2026-3566-0002",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "3150-AL74"
-      ]
-    },
-    {
-      "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
-      "type": "Rule",
-      "abstract": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
-      "document_number": "2026-25361",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25361.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
-          "name": "Federal Deposit Insurance Corporation",
-          "id": 164,
-          "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
-          "parent_id": null,
-          "slug": "federal-deposit-insurance-corporation"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2027-01-18",
-      "regulation_id_numbers": [
-        "3064-AG19",
-        "3064-AG20"
-      ]
-    },
-    {
-      "title": "Drawbridge Operation Regulation; Canaveral Barge Canal, Port Canaveral, FL",
-      "type": "Rule",
-      "abstract": "The Coast Guard has issued a temporary deviation from the operating schedule that governs the SR 401 Drawbridges, across the Canaveral Barge Canal, mile 5.5, at Port Canaveral, FL. The Canaveral Port Authority requested the Coast Guard consider placing additional opening restrictions to assist with vehicle congestion. This deviation will test a change to the drawbridge operation schedule to determine whether a permanent change to the schedule is needed. We invite your comments on this proposed change.",
-      "document_number": "2026-25355",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25355/drawbridge-operation-regulation-canaveral-barge-canal-port-canaveral-fl",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25355.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": "http://www.regulations.gov/commenton/USCG-2026-1488-0001",
-      "effective_on": "2026-12-18",
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Temporary Modification of Enforcement; Security Zone; West Zone, Palm Beach, FL",
-      "type": "Rule",
-      "abstract": "The Coast Guard is temporarily modifying the enforcement of the West Zone of the established security zone for navigable waters that encompass all waters of Lake Worth Lagoon and certain waters of the Intracoastal Waterway and the Atlantic Ocean surrounding the Mar-A- Lago Club and the Southern Boulevard Bridge in Palm Beach, Florida (FL). This temporary modification is needed to protect the attendees of the 2026 G20 Leaders' Summit from terrorist acts, sabotage, or other subversive acts. Entry of vessels or persons into the West Zone is prohibited unless specifically authorized by the Captain of the Port, Sector Miami.",
-      "document_number": "2026-25352",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25352/temporary-modification-of-enforcement-security-zone-west-zone-palm-beach-fl",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25352.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-14",
-      "regulation_id_numbers": [
-        "1625-AA87"
-      ]
-    },
-    {
-      "title": "Security Zone; VIP Visit to Vizcaya Museum, Miami, FL",
-      "type": "Rule",
-      "abstract": "The Coast Guard is establishing a temporary security zone for navigable waters of Biscayne Bay in connection with a VIP visit to Vizcaya Museum and Gardens event in Miami, Florida. The security zone is needed to protect a dignitary, official party, accompanying personnel, the public, and surrounding waterways from potential terrorists' acts, sabotage, or subversive acts. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port (COTP) Sector Miami.",
-      "document_number": "2026-25351",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25351/security-zone-vip-visit-to-vizcaya-museum-miami-fl",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25351.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-14",
-      "regulation_id_numbers": [
-        "1625-AA87"
-      ]
-    },
-    {
-      "title": "Incentive Awards Program",
-      "type": "Rule",
-      "abstract": "This rule amends part 0 of title 28 of the Code of Federal Regulations to raise the threshold below which certain component heads may approve employee incentive cash awards, from $7,500 to the statutory limit unless otherwise authorized. The rule also updates the functions of the Department of Justice's Incentives Awards Board and retitles it the \"Attorney General Awards Board\" to better reflect how its functions will change in light of the higher approval threshold for employee incentive cash awards.",
-      "document_number": "2026-25349",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25349/incentive-awards-program",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25349.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF JUSTICE",
-          "name": "Justice Department",
-          "id": 268,
-          "url": "https://www.federalregister.gov/agencies/justice-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/268",
-          "parent_id": null,
-          "slug": "justice-department"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-14",
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Bassinets and Cradles",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Consumer Product Safety Commission's (Commission or CPSC) mandatory rule, Safety Standard for Bassinets and Cradles, incorporates by reference ASTM F2194-25, Standard Consumer Safety Specification for Bassinets and Cradles. ASTM notified the Commission that it has revised this incorporated voluntary standard. CPSC seeks comment on whether the revision improves the safety of bassinets and cradles.",
-      "document_number": "2026-25343",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25343/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-bassinets-and",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25343.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "CONSUMER PRODUCT SAFETY COMMISSION",
-          "name": "Consumer Product Safety Commission",
-          "id": 84,
-          "url": "https://www.federalregister.gov/agencies/consumer-product-safety-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/84",
-          "parent_id": null,
-          "slug": "consumer-product-safety-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-28",
-      "comment_url": "http://www.regulations.gov/commenton/CPSC-2010-0028-0110",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Air Plan Approval; Texas; Updates to Public Participation for Air Quality Permit Applications",
-      "type": "Proposed Rule",
-      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is proposing to approve revisions to the Texas State Implementation Plan (SIP) submitted by the Texas Commission on Environmental Quality (TCEQ) on April 14, 2026, to update the public participation requirements for air quality permit applications.",
-      "document_number": "2026-25338",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25338/air-plan-approval-texas-updates-to-public-participation-for-air-quality-permit-applications",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25338.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2027-01-13",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2026-3301-0001",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Air Plan Approval; Arkansas; Crittenden County Second 10-Year Maintenance Plan for the 2008 Ozone Standard",
-      "type": "Proposed Rule",
-      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA) is proposing to approve revisions to the Arkansas State Implementation Plan (SIP). On June 10, 2025, the State of Arkansas, through the Arkansas Department of Energy and Environment (Arkansas E&E), submitted the State's plan for maintaining the 2008 ozone National Ambient Air Quality Standard (NAAQS or standard) through 2036 for the Arkansas portion of the tri-State Memphis, Tennessee-Mississippi-Arkansas 2008 ozone NAAQS nonattainment area (hereinafter referred to as the \"Memphis, TN-MS-AR Area\") and the Arkansas portion is hereinafter referred to as the \"Crittenden County Area\" or \"Area.\" The EPA is proposing to approve and incorporate this maintenance plan, including the 2036 motor vehicle emission budgets (budgets) for nitrogen oxides (NO<INF>X</INF>) and volatile organic compounds (VOCs) for the Crittenden County Area, into the SIP. The EPA is also initiating the adequacy process for these budgets.",
-      "document_number": "2026-25337",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25337/air-plan-approval-arkansas-crittenden-county-second-10-year-maintenance-plan-for-the-2008-ozone",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25337.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2027-01-13",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2025-0681-0001",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
-      "type": "Rule",
-      "abstract": "The Environmental Protection Agency (EPA or Agency) published a final rule in the Federal Register on November 16, 2026, titled \"Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements.\" The document approved revisions to the South Carolina State Implementation Plan (SIP) revising South Carolina Department of Environmental Services (SC DES) air regulations concerning the State's source testing requirements and regulations prescribing minor source permit program requirements, including minor new source review requirements. The document also partially approved and partially conditionally approved regulations prescribing control requirements for certain stationary sources of nitrogen oxides. The EPA approved and conditionally approved those changes pursuant to the Clean Air Act. An error in the instructions amending the Code of Federal Regulations (CFR) in the document is identified and corrected in this action. This correction does not change any final action taken by the EPA in the November 16, 2026, final rule.",
-      "document_number": "2026-25328",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25328.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-16",
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Air Plan Approval; Colorado; Carbon Monoxide Maintenance Plan Repeals and Approval of SIP Revisions",
-      "type": "Proposed Rule",
-      "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve revisions submitted on December 16, 2024, to the Colorado State Implementation Plan (SIP) that revise Colorado's Regulations 1 and 4. These revisions also remove carbon monoxide maintenance plans for five carbon monoxide maintenance areas: Colorado Springs, Denver-Boulder, Fort Collins, Greeley, and Longmont.",
-      "document_number": "2026-25327",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25327/air-plan-approval-colorado-carbon-monoxide-maintenance-plan-repeals-and-approval-of-sip-revisions",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25327.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2027-01-13",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R08-OAR-2026-1453-0002",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
-      "type": "Proposed Rule",
-      "abstract": "This action corrects an NPRM that the FAA published in the Federal Register on November 13, 2026, proposing to amend Class C airspace at the President Donald J. Trump International Airport (DJT), West Palm Beach, FL. Specifically, this action corrects an error in the preamble discussion and in the proposed amendment to the Class C airspace legal description of Area E.",
-      "document_number": "2026-25326",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25326/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25326.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2027-01-12",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-5281-0008",
-      "effective_on": "2026-11-13",
-      "regulation_id_numbers": [
-        "2120-AA66"
-      ]
-    },
-    {
-      "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
-      "type": "Proposed Rule",
-      "abstract": "On November 3, 2026, PHMSA published a notice of proposed rulemaking (NPRM), titled \"Pipeline Safety: Amendments to Liquefied Natural Gas Facilities,\" in the Federal Register which proposes updates to regulations for liquefied natural gas (LNG) facilities by incorporating by reference the most recent industry safety standards and making other changes to account for more than two decades of improvements and technological advancements. The rulemaking also responds to Congressional mandates directing PHMSA to integrate risk- based regulatory approaches for certain LNG facilities. PHMSA originally scheduled the public comment period for the proposed rule to close on January 4, 2027. PHMSA received two requests from three stakeholders to extend the comment period an additional 30 days. Based on those requests, PHMSA is extending the comment period an additional 15 days, from January 4, 2027 to January 19, 2027.",
-      "document_number": "2026-25324",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25324/pipeline-safety-amendments-to-liquefied-natural-gas-facilities-extension-of-comment-period",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25324.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Pipeline and Hazardous Materials Safety Administration",
-          "name": "Pipeline and Hazardous Materials Safety Administration",
-          "id": 408,
-          "url": "https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/408",
-          "parent_id": 492,
-          "slug": "pipeline-and-hazardous-materials-safety-administration"
-        }
-      ],
-      "comments_close_on": "2027-01-19",
-      "comment_url": "http://www.regulations.gov/commenton/PHMSA-2019-0091-7651",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2137-AF45"
-      ]
-    },
-    {
-      "title": "Airworthiness Directives; Airbus SAS Airplanes",
-      "type": "Rule",
-      "abstract": "The FAA is superseding Airworthiness Directive (AD) 2026-18- 03, which applied to certain Airbus SAS Model A318-112; Model A319-115, -132, and -133; Model A320-214, -216, -232, -233, -251N, and -271N; and Model A321-211, -213, -231, -271N, -251NX, -253NX, and -271NX airplanes. AD 2026-18-03 required repetitive detailed visual inspections (DVIs) of the affected parts and applicable corrective actions, and provided a one-time special detailed inspection (SDI) as an optional terminating action for the repetitive inspections. Since the FAA issued AD 2026-18-03, the FAA has determined that the SDI must be required. This AD continues to require the repetitive DVIs and applicable corrective actions, and requires the SDI as terminating action for the repetitive DVIs. The FAA is issuing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-25320",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25320.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15299-0001",
-      "effective_on": "2026-12-29",
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ]
-    },
-    {
-      "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
-      "type": "Rule",
-      "abstract": "The U.S. Department of Energy (\"DOE\") is removing standards for consumer conventional cooking products issued in a direct final rule published on February 14, 2024, in compliance with a decision of the United States Court of Appeals for the Fifth Circuit.",
-      "document_number": "2026-25249",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25249.pdf",
-      "publication_date": "2026-12-14",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF ENERGY",
-          "name": "Energy Department",
-          "id": 136,
-          "url": "https://www.federalregister.gov/agencies/energy-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/136",
-          "parent_id": null,
-          "slug": "energy-department"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-14",
-      "regulation_id_numbers": [
-        "1904-AG21"
-      ]
-    },
-    {
-      "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
-      "type": "Rule",
-      "abstract": "This document corrects a technical error in the regulation text of the final rule entitled, \"Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity\" that was published in the Federal Register on October 28, 2026, and has a stated effective date of December 28, 2026.",
-      "document_number": "2026-25282",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25282.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Office of the Secretary"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-28",
-      "regulation_id_numbers": [
-        "0955-AA09"
-      ]
-    },
-    {
-      "title": "Eliminating Accessibility Barriers",
-      "type": "Proposed Rule",
-      "abstract": "In this document, the Federal Communications Commission (FCC or Commission) proposes to modernize its communications accessibility rules. The Commission seeks comment on proposals for ensuring that the rules are technology-neutral and forward-looking, reflect the current marketplace, and provide flexibility for developers to innovate and incorporate accessibility. The Commission also seeks comment on any marketplace barriers that impede accessibility, opportunities for improving communications accessibility and usability, and specific barriers to accessibility that have been identified in other Commission proceedings.",
-      "document_number": "2026-25281",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25281.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
-          "name": "Federal Communications Commission",
-          "id": 161,
-          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
-          "parent_id": null,
-          "slug": "federal-communications-commission"
-        }
-      ],
-      "comments_close_on": "2027-01-11",
-      "comment_url": null,
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
-      "type": "Rule",
-      "abstract": "This rule finalizes portions of the interim final rule (IFR) published in the Federal Register on January 12, 2023, that added freestanding ESRD facilities as a category of TRICARE-authorized institutional providers and established a new reimbursement methodology for such facilities. These permanent changes aligned TRICARE coverage and reimbursement of dialysis services more closely with Medicare's ESRD Prospective Payment System (PPS), ensuring TRICARE beneficiaries with ESRD have improved access to dialysis care, consistent with TRICARE's statutory requirements to reimburse like Medicare, where practicable. In this final rule, the DoD (referred to herein as \"the Department\" or \"Department of War\") terminates the temporary adoption of Medicare's New COVID-19 Technology Add-on Payments (NCTAPs), and also adopts as final, without substantive change, the ESRD provisions promulgated in the IFR that published in the Federal Register on January 12, 2023. These edits do not alter provider eligibility, payment methodology, or beneficiary cost-sharing established in the IFR.",
-      "document_number": "2026-25273",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25273.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF DEFENSE",
-          "name": "Defense Department",
-          "id": 103,
-          "url": "https://www.federalregister.gov/agencies/defense-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/103",
-          "parent_id": null,
-          "slug": "defense-department"
-        },
-        {
-          "raw_name": "Office of the Secretary"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2027-01-11",
-      "regulation_id_numbers": [
-        "0720-AB85"
-      ]
-    },
-    {
-      "title": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
-      "type": "Rule",
-      "abstract": "In this document, the Federal Communications Commission (Commission) announces that the Office of Management and Budget has approved revised information collection requirements under OMB Control Number 3060-0798, as adopted in the Commission's Report and Orders, FCC 22-53, FCC 26-9, FCC 20-164, and FCC 19-62, and announces effective date.",
-      "document_number": "2026-25272",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25272.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
-          "name": "Federal Communications Commission",
-          "id": 161,
-          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
-          "parent_id": null,
-          "slug": "federal-communications-commission"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-17",
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
-      "type": "Rule",
-      "abstract": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss), as attested by the employer. Additionally, they will be limited to nationals of designated countries. These supplemental visas will be distributed in three allocations based on the petitioner's start date of need through the end of the fiscal year.",
-      "document_number": "2026-25257",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25257.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Employment and Training Administration",
-          "name": "Employment and Training Administration",
-          "id": 133,
-          "url": "https://www.federalregister.gov/agencies/employment-and-training-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/133",
-          "parent_id": 271,
-          "slug": "employment-and-training-administration"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": "http://www.regulations.gov/commenton/ETA-2026-0199-0001",
-      "effective_on": "2026-12-10",
-      "regulation_id_numbers": [
-        "1205-AC35",
-        "1615-AD27"
-      ]
-    },
-    {
-      "title": "Special Local Regulation; Protestant Cay, St. Croix, USVI",
-      "type": "Rule",
-      "abstract": "The Coast Guard is establishing a temporary special local regulation for certain waters of Christiansted Harbor, during a Christmas Boat Parade and Fireworks Display in St. Croix, U.S. Virgin Islands (USVI). This action is necessary to provide for the safety of life on these navigable waters near Christiansted Harbor, USVI, during a Christmas Boat Parade and Fireworks Display event on December 12, 2026, from 5:00 p.m. through 9:30 p.m. This regulation prohibits persons and vessels from entering the regulated area unless specifically authorized by the Captain of the Port Sector San Juan or their designated representative.",
-      "document_number": "2026-25251",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25251.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-12",
-      "regulation_id_numbers": [
-        "1625-AA08"
-      ]
-    },
-    {
-      "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
-      "type": "Rule",
-      "abstract": "The Food and Drug Administration (FDA or we) is confirming the effective date of December 14, 2026, for the amendments to the dairy standards of identity in the final rule that appeared in the Federal Register of October 13, 2026.",
-      "document_number": "2026-25229",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25229.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Food and Drug Administration",
-          "name": "Food and Drug Administration",
-          "id": 199,
-          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
-          "parent_id": 221,
-          "slug": "food-and-drug-administration"
-        }
-      ],
-      "comments_close_on": null,
-      "comment_url": null,
-      "effective_on": "2026-12-14",
-      "regulation_id_numbers": [
-        "0910-AI72"
-      ]
-    },
-    {
-      "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
-      "type": "Proposed Rule",
-      "abstract": "FRA proposes to amend its regulations protecting certain SSP and RRP information from use in litigation by removing language stating that the protected information must have been compiled or collected \"solely\" for a railroad safety risk reduction program purpose.",
-      "document_number": "2026-25228",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25228.pdf",
-      "publication_date": "2026-12-11",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Railroad Administration",
-          "name": "Federal Railroad Administration",
-          "id": 185,
-          "url": "https://www.federalregister.gov/agencies/federal-railroad-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/185",
-          "parent_id": 492,
-          "slug": "federal-railroad-administration"
-        }
-      ],
-      "comments_close_on": "2027-01-11",
-      "comment_url": "http://www.regulations.gov/commenton/FRA-2026-3235-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2130-AD62"
-      ]
-    },
-    {
-      "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
-      "type": "Proposed Rule",
-      "abstract": "On October 29, 2026, the U.S. Environmental Protection Agency (EPA) proposed a rule titled \"Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review.\" The EPA announced a public hearing for November 16, 2026, and set December 16, 2026, as the deadline for submitting public comments. Due to significant public interest in the proposed rule, the EPA offered an additional day of public hearing on November 17, 2026. Accordingly, to provide interested parties with 30 days to provide comment following the conclusion of the public hearing, the EPA is extending the public comment period for this proposed rule, which was scheduled to close on December 16, 2026. The comment period will now end on December 18, 2026.",
-      "document_number": "2026-24778",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24778.pdf",
-      "publication_date": "2026-12-07",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2025-0163-0274",
-      "effective_on": "2026-10-29",
-      "regulation_id_numbers": [
-        "2060-AW73"
-      ]
-    },
-    {
       "title": "Airworthiness Directives; The Boeing Company Airplanes",
       "type": "Rule",
       "abstract": "The FAA is superseding Airworthiness Directive (AD) 2026-21- 08, which applied to certain The Boeing Company Model 737-700, -700C, - 800, and -900ER series airplanes. AD 2026-21-08 required a detailed inspection of the left- and right-side form-in-place (FiP) gasket at the engine fuel shutoff valve access panel for correct sealant installation, a fluid leak test of the engine fuel shutoff valve access panels for any leak, and applicable on-condition actions. Since the FAA issued AD 2026-21-08, the FAA has determined that the compliance time exception specified in paragraph (h) of AD 2026-21-08 omits reference to a certain date. This AD retains all of the requirements of AD 2026- 21-08 and adds the omitted reference to the compliance time exception specified in paragraph (h) of this AD. The FAA is issuing this AD to address the unsafe condition on these products.",
@@ -3195,137 +3218,6 @@
       "regulation_id_numbers": [
         "1625-AA00"
       ]
-    },
-    {
-      "title": "Air Plan Approval; Texas; Revisions to Concrete Batch Plant Standard Permit",
-      "type": "Proposed Rule",
-      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is proposing to approve revisions to the Texas State Implementation Plan (SIP) submitted by the Texas Commission on Environmental Quality (TCEQ) on April 2, 2026, to update the provisions for standard permits (SP) for concrete batch plants (CBP) that perform wet batching, dry batching, or central mixing.",
-      "document_number": "2026-23521",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23521/air-plan-approval-texas-revisions-to-concrete-batch-plant-standard-permit",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23521.pdf",
-      "publication_date": "2026-11-18",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2026-2878-0001",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Air Plan Approval; Texas; Collin County Second 10-Year Maintenance Plan for the 2008 Lead Standard",
-      "type": "Proposed Rule",
-      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA) is proposing to approve a revision to the Texas State Implementation Plan (SIP) containing the State's plan for maintaining the 2008 Lead (Pb) National Ambient Air Quality Standard (NAAQS or standard) through 2037 for the Collin County area, submitted by the State of Texas, through the Texas Commission on Environmental Quality (TCEQ) on September 25, 2025.",
-      "document_number": "2026-23519",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23519/air-plan-approval-texas-collin-county-second-10-year-maintenance-plan-for-the-2008-lead-standard",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23519.pdf",
-      "publication_date": "2026-11-18",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2025-2301-0001",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Air Plan Approval; Virginia; Interstate Transport Requirements for the 2010 SO2 NAAQS",
-      "type": "Proposed Rule",
-      "abstract": "Pursuant to the Federal Clean Air Act (CAA or Act), the U.S. Environmental Protection Agency (EPA) is proposing to approve a State implementation plan (SIP) revision submitted by the Commonwealth of Virginia demonstrating that Virginia satisfies the interstate transport requirements of the CAA, for the 2010 1-hour sulfur dioxide (SO<INF>2</INF>) primary national ambient air quality standard (NAAQS). Specifically, the EPA proposes to find that the Virginia SIP contains adequate provisions prohibiting emissions from Commonwealth sources from contributing significantly to nonattainment or interfering with maintenance of the 2010 SO<INF>2</INF> NAAQS in any other State, consistent with the good neighbor provision of the CAA.",
-      "document_number": "2026-23517",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23517/air-plan-approval-virginia-interstate-transport-requirements-for-the-2010-so2-naaqs",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23517.pdf",
-      "publication_date": "2026-11-18",
-      "agencies": [
-        {
-          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
-          "name": "Environmental Protection Agency",
-          "id": 145,
-          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
-          "parent_id": null,
-          "slug": "environmental-protection-agency"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-0661-0001",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Mariana Islands Training and Testing Study Area",
-      "type": "Proposed Rule",
-      "abstract": "NMFS has received a request from the U.S. Department of the Navy (including the U.S. Navy and the U.S. Marine Corps; Navy) and on behalf of the U.S. Coast Guard (Coast Guard), U.S. Army (Army), and U.S. Air Force (Air Force) (hereafter, Navy, Coast Guard, Army, and Air Force are collectively referred to as the Action Proponents) for Incidental Take Regulations (ITR) and an associated Letter of Authorization (LOA) pursuant to the Marine Mammal Protection Act (MMPA). The requested regulations would govern the authorization of take of marine mammals incidental to training and testing activities and modernization and sustainment of ranges conducted in the Mariana Islands Training and Testing (MITT) Study Area over the course of 7 years from July 2027 through July 2034. NMFS requests comments on this proposed rule. NMFS will consider public comments prior to making any final decision on the promulgation of the requested ITR and issuance of the LOA; agency responses to public comments will be summarized in the final rule, if issued. The Action Proponents' activities are considered military readiness activities pursuant to the MMPA, as amended by the National Defense Authorization Act for Fiscal Year 2004 (2004 NDAA) and the NDAA for Fiscal Year 2019 (2019 NDAA).",
-      "document_number": "2026-23450",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23450.pdf",
-      "publication_date": "2026-11-18",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2014-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0648-BO60"
-      ]
-    },
-    {
-      "title": "Safety Standard for Button Cell or Coin Batteries and Consumer Products Containing Such Batteries",
-      "type": "Rule",
-      "abstract": "In September 2023, the U.S. Consumer Product Safety Commission (CPSC or Commission) issued a safety standard for button cell or coin batteries and consumer products containing such products in accordance with Reese's Law. The standard incorporated by reference ANSI/UL 4200A- 2023, Standard for Safety for Products Incorporating Button Batteries or Coin Cell Batteries. UL Standards and Engagement (ULSE) has now issued a revised standard, ANSI/UL 4200A-2026. Consistent with Reese's Law, this direct final rule updates the mandatory safety standard to incorporate by reference ANSI/UL 4200A-2026.",
-      "document_number": "2026-23435",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23435/safety-standard-for-button-cell-or-coin-batteries-and-consumer-products-containing-such-batteries",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-18/pdf/2026-23435.pdf",
-      "publication_date": "2026-11-18",
-      "agencies": [
-        {
-          "raw_name": "CONSUMER PRODUCT SAFETY COMMISSION",
-          "name": "Consumer Product Safety Commission",
-          "id": 84,
-          "url": "https://www.federalregister.gov/agencies/consumer-product-safety-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/84",
-          "parent_id": null,
-          "slug": "consumer-product-safety-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/CPSC-2023-0004-0156",
-      "effective_on": "2027-02-13",
-      "regulation_id_numbers": []
     },
     {
       "title": "Television Broadcasting Services Odessa, Texas",
@@ -3621,146 +3513,6 @@
       ]
     },
     {
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus Helicopters Model AS350B2, AS350B3, and EC130B4 helicopters. This proposed AD was prompted by a report of an occurrence of partial blocking of a pilot pedal. This proposed AD would require modifying and reidentifying an affected fuse cover and would prohibit installing an affected fuse cover on any helicopter. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-22400",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22400/airworthiness-directives-airbus-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22400.pdf",
-      "publication_date": "2026-11-03",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-13795-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ]
-    },
-    {
-      "title": "Airworthiness Directives; The Boeing Company Airplanes",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2024-25-09, which applies to certain The Boeing Company Model 757 airplanes. AD 2024-25-09 requires installing new relays and changing certain wire bundles leading to the power transfer unit (PTU) control valve. Since the FAA issued AD 2024-25-09, the FAA determined that the requirements bulletin mandated by AD 2024-25-09 contains errors. In some cases, those errors prevent the actions required by AD 2024-25-09 from being fully accomplished. In other cases, the errors would allow actions that could introduce new hazards affecting the operation and thus the availability of the PTU. This proposed AD would require, depending on the airplane configuration, installing new relays and new connectors, changing certain wire bundles, doing an operational test, and applicable on-condition actions. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-22383",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22383/airworthiness-directives-the-boeing-company-airplanes",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22383.pdf",
-      "publication_date": "2026-11-03",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11821-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ]
-    },
-    {
-      "title": "Airworthiness Directives; Embraer S.A. (Type Certificate Previously Held by Yaborã Indústria Aeronáutica S.A.; Embraer S.A.) Airplanes",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2024-17-03, which applies to certain Embraer S.A. Model ERJ 190-100 STD, -100 LR, -100 IGW, and -100 ECJ airplanes; and Model ERJ 190-200 STD, -200 LR, and -200 IGW airplanes. AD 2024-17-03 requires revising the existing maintenance or inspection program, as applicable, to incorporate new or more restrictive airworthiness limitations. Since the FAA issued AD 2024-17-03, the FAA has determined that new or more restrictive airworthiness limitations are necessary. This proposed AD would continue to require certain actions in AD 2024-17-03 and would require revising the existing maintenance or inspection program, as applicable, to incorporate new or more restrictive airworthiness limitations. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-22382",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22382/airworthiness-directives-embraer-sa-type-certificate-previously-held-by-yabor-indstria-aeronutica-sa",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22382.pdf",
-      "publication_date": "2026-11-03",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11822-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ]
-    },
-    {
-      "title": "Airworthiness Directives; MD Helicopters, LLC Helicopters",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 90- 19-02, which applies to all MD Helicopters, LLC (type certificate previously held by McDonnell Douglas Helicopter Company) Model 369, 369A, 369D, 369E, 369F, 369FF, 369H, 369HE, 369HM, and 369HS, helicopters, that are equipped with a cargo hook. AD 90-19-02 requires replacing the overrunning clutch assembly and sprag assembly with airworthy parts and repetitively inspecting the sprag assembly, clutch inner and outer races of the overrunning clutch assembly. Since the FAA issued AD 90-19-02, after further analysis the FAA determined that additional helicopter models are affected by this unsafe condition. This proposed AD would expand the applicability and would require removing certain overrunning clutch assemblies and certain overrunning clutch subassemblies from service, installing or replacing parts, and reidentifying certain overrunning clutch assemblies, as applicable. This proposed AD would also require for certain model helicopters, revising the Airworthiness Limitations Section (ALS) of the existing aircraft maintenance manual (AMM) or instructions for continued airworthiness (ICA) and the existing approved maintenance or inspection program, as applicable. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-22373",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22373/airworthiness-directives-md-helicopters-llc-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22373.pdf",
-      "publication_date": "2026-11-03",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-11819-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ]
-    },
-    {
       "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
       "type": "Proposed Rule",
       "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children.\" The draft guidance, when finalized, will establish action levels for cadmium in certain processed foods intended for babies and young children less than 2 years old. The draft guidance is intended to set achievable action levels that will help further reduce cadmium in the food supply.",
@@ -3974,41 +3726,6 @@
       "effective_on": null,
       "regulation_id_numbers": [
         "0579-AE83"
-      ]
-    },
-    {
-      "title": "Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
-      "type": "Proposed Rule",
-      "abstract": "The National Park Service (NPS) proposes to amend special regulations for Gates of the Arctic National Park and Preserve (Gates) to establish a process by which the Superintendent can establish reasonable mitigation measures on the use of off-road vehicles (ORVs) for subsistence purposes by local rural residents of Anaktuvuk Pass, but only when such use is causing or likely to cause an adverse impact to public health and safety, resources, historic or scientific values, subsistence uses, or endangered or threatened species.",
-      "document_number": "2026-21300",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21300/gates-of-the-arctic-national-park-and-preserve-use-of-off-road-vehicles-for-subsistence-purposes-by",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-19/pdf/2026-21300.pdf",
-      "publication_date": "2026-10-19",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF THE INTERIOR",
-          "name": "Interior Department",
-          "id": 253,
-          "url": "https://www.federalregister.gov/agencies/interior-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/253",
-          "parent_id": null,
-          "slug": "interior-department"
-        },
-        {
-          "raw_name": "National Park Service",
-          "name": "National Park Service",
-          "id": 362,
-          "url": "https://www.federalregister.gov/agencies/national-park-service",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/362",
-          "parent_id": 253,
-          "slug": "national-park-service"
-        }
-      ],
-      "comments_close_on": "2026-12-18",
-      "comment_url": "http://www.regulations.gov/commenton/NPS-2026-0232-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1024-AF12"
       ]
     }
   ]
