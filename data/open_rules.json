@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T13:22:21.865971+00:00",
-  "as_of": "2026-12-20",
+  "updated_at": "2026-12-21T16:53:35.234573+00:00",
+  "as_of": "2026-12-21",
   "count": 230,
   "documents": [
     {
@@ -23,14 +23,14 @@
         }
       ],
       "comments_close_on": "2027-02-19",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/SSA-2026-1123-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "0960-AJ10"
       ],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "SSA-2026-1123"
     },
     {
       "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
@@ -56,7 +56,7 @@
       "effective_on": "2027-01-20",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": null,
+      "comments_count": 0,
       "docket_id": null
     },
     {
@@ -83,7 +83,7 @@
       "effective_on": "2027-02-19",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": null,
+      "comments_count": 0,
       "docket_id": null
     },
     {
@@ -115,14 +115,14 @@
         }
       ],
       "comments_close_on": "2027-03-22",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FDA_FRDOC_0001-14671",
       "effective_on": null,
       "regulation_id_numbers": [
         "0910-AJ13"
       ],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "FDA_FRDOC_0001"
     },
     {
       "title": "Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations",
@@ -153,14 +153,14 @@
         }
       ],
       "comments_close_on": "2027-01-20",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-0694-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "0648-BO41"
       ],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "NOAA-NMFS-2026-0694"
     },
     {
       "title": "Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-582; Eastern United States",
@@ -191,14 +191,14 @@
         }
       ],
       "comments_close_on": "2027-02-04",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15486-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "FAA-2026-15486"
     },
     {
       "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
@@ -229,12 +229,12 @@
         }
       ],
       "comments_close_on": "2027-01-05",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/NOAA_FRDOC_0001-7759",
       "effective_on": "2026-12-21",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "NOAA_FRDOC_0001"
     },
     {
       "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
@@ -256,14 +256,14 @@
         }
       ],
       "comments_close_on": "2027-01-20",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/DOE_FRDOC_0001-5496",
       "effective_on": null,
       "regulation_id_numbers": [
         "1901-AB75"
       ],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "DOE_FRDOC_0001"
     },
     {
       "title": "Export Administration Regulations: Combined Space Reform (CSR)",
@@ -294,14 +294,14 @@
         }
       ],
       "comments_close_on": "2027-02-19",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/BIS_FRDOC_0001-0729",
       "effective_on": "2027-06-01",
       "regulation_id_numbers": [
         "0694-AJ87"
       ],
       "significant": true,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "BIS_FRDOC_0001"
     },
     {
       "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
@@ -332,14 +332,14 @@
         }
       ],
       "comments_close_on": "2027-02-02",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FNA_FRDOC_0001-0056",
       "effective_on": "2026-12-04",
       "regulation_id_numbers": [
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "FNA_FRDOC_0001"
     },
     {
       "title": "Amendment of Class D and E Airspace, and Removal and Establishment of Class E Airspace Over Wrightstown, NJ",
@@ -604,7 +604,7 @@
         "1810-AB71"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 5,
       "docket_id": "ED-2026-OESE-3303"
     },
     {
@@ -669,7 +669,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-HQ-OLEM-2026-4325"
     },
     {
@@ -1088,7 +1088,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "CPSC-2024-0034"
     },
     {
@@ -1269,7 +1269,7 @@
         "0910-AI70"
       ],
       "significant": false,
-      "comments_count": 46,
+      "comments_count": 54,
       "docket_id": "FDA-2018-N-4845"
     },
     {
@@ -1410,7 +1410,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "CPSC-2010-0028"
     },
     {
@@ -1567,7 +1567,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -1632,7 +1632,7 @@
         "2130-AD62"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FRA-2026-3235"
     },
     {
@@ -1708,7 +1708,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 317,
+      "comments_count": 328,
       "docket_id": "ACF-2026-0958"
     },
     {
@@ -2440,7 +2440,7 @@
         "3038-AF84"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "CFTC-2026-2476"
     },
     {
@@ -2478,7 +2478,7 @@
         "2120-AM45"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "FAA-2026-9939"
     },
     {
@@ -2516,7 +2516,7 @@
         "2120-AM44"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FAA-2026-9938"
     },
     {
@@ -2946,7 +2946,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 18942,
+      "comments_count": 20769,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -3157,7 +3157,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 1026,
+      "comments_count": 1457,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -3195,7 +3195,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 18,
+      "comments_count": 30,
       "docket_id": "FAA-2026-15412"
     },
     {
@@ -3573,7 +3573,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 3870,
+      "comments_count": 4176,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -3752,7 +3752,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "NOAA-NMFS-2026-3301"
     },
     {
@@ -3857,7 +3857,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 61,
+      "comments_count": 63,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -4047,7 +4047,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 24,
+      "comments_count": 25,
       "docket_id": "NHTSA-2026-2476"
     },
     {
@@ -4360,7 +4360,7 @@
         "2070-AB27"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "EPA-HQ-OPPT-2026-9934"
     },
     {
@@ -4535,7 +4535,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13830"
     },
     {
@@ -4826,7 +4826,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 23674,
+      "comments_count": 24028,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -4893,7 +4893,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 1442,
+      "comments_count": 1501,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -5421,7 +5421,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2919,
+      "comments_count": 2943,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -5880,7 +5880,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 71,
+      "comments_count": 72,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -6851,7 +6851,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 49049,
+      "comments_count": 49324,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -6889,7 +6889,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 29272,
+      "comments_count": 29827,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -7106,7 +7106,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13801"
     },
     {
@@ -7209,7 +7209,7 @@
         "2133-AC01"
       ],
       "significant": true,
-      "comments_count": 58,
+      "comments_count": 59,
       "docket_id": "MARAD-2026-0728"
     },
     {
@@ -7533,7 +7533,7 @@
         "0910-AJ34"
       ],
       "significant": null,
-      "comments_count": 35,
+      "comments_count": 36,
       "docket_id": "FDA-2026-N-10832"
     },
     {
@@ -7591,7 +7591,7 @@
         "0930-AA41"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "SAMHSA-2026-0001"
     },
     {
@@ -7629,7 +7629,7 @@
         "2137-AF75"
       ],
       "significant": false,
-      "comments_count": 21,
+      "comments_count": 22,
       "docket_id": "PHMSA-2025-0048"
     },
     {
@@ -7739,7 +7739,7 @@
         "0584-AE99"
       ],
       "significant": true,
-      "comments_count": 99,
+      "comments_count": 100,
       "docket_id": "FNA-2026-0496"
     },
     {
@@ -7768,7 +7768,7 @@
         "3133-AG24"
       ],
       "significant": null,
-      "comments_count": 9,
+      "comments_count": 10,
       "docket_id": "NCUA-2026-1888"
     },
     {
@@ -7797,7 +7797,7 @@
         "3133-AG21"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "NCUA-2026-1886"
     },
     {
@@ -7826,7 +7826,7 @@
         "3133-AG26"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "NCUA-2026-1887"
     },
     {
@@ -7976,7 +7976,7 @@
         "1625-AC48"
       ],
       "significant": true,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "USCG-2025-0392"
     }
   ]
