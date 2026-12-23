@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:00:58.954040+00:00",
+  "updated_at": "2026-12-23T14:54:50.731110+00:00",
   "latest_date": "2026-12-22",
   "issue_count": 35,
   "documents": [
@@ -175,7 +175,7 @@
         }
       ],
       "comments_close_on": "2027-02-22",
-      "comment_url": "http://www.regulations.gov/commenton/BSEE_FRDOC_0001-0332",
+      "comment_url": "http://www.regulations.gov/commenton/MMA-2026-0174-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "1014-AA60"
@@ -237,7 +237,7 @@
       ],
       "comments_close_on": null,
       "comment_url": null,
-      "effective_on": "2027-01-05",
+      "effective_on": "2027-01-21",
       "regulation_id_numbers": [
         "0694-AK51"
       ]
@@ -261,7 +261,7 @@
           "slug": "state-department"
         }
       ],
-      "comments_close_on": null,
+      "comments_close_on": "2027-02-05",
       "comment_url": null,
       "effective_on": "2027-02-22",
       "regulation_id_numbers": [
@@ -296,7 +296,7 @@
           "slug": "national-oceanic-and-atmospheric-administration"
         }
       ],
-      "comments_close_on": null,
+      "comments_close_on": "2027-01-06",
       "comment_url": null,
       "effective_on": "2027-01-01",
       "regulation_id_numbers": []
@@ -399,8 +399,8 @@
           "slug": "food-and-drug-administration"
         }
       ],
-      "comments_close_on": "2027-01-21",
-      "comment_url": "http://www.regulations.gov/commenton/FDA_FRDOC_0001-14676",
+      "comments_close_on": null,
+      "comment_url": "http://www.regulations.gov/commenton/FDA-2025-N-1225-0016",
       "effective_on": "2027-02-22",
       "regulation_id_numbers": [
         "0910-AJ11"
@@ -467,7 +467,7 @@
           "slug": "national-oceanic-and-atmospheric-administration"
         }
       ],
-      "comments_close_on": null,
+      "comments_close_on": "2027-01-06",
       "comment_url": null,
       "effective_on": "2027-01-01",
       "regulation_id_numbers": []
@@ -902,7 +902,7 @@
       ],
       "comments_close_on": null,
       "comment_url": null,
-      "effective_on": "2025-05-16",
+      "effective_on": "2027-06-21",
       "regulation_id_numbers": [
         "1903-AA24"
       ]
@@ -928,7 +928,7 @@
       ],
       "comments_close_on": null,
       "comment_url": null,
-      "effective_on": "2025-05-16",
+      "effective_on": "2027-06-21",
       "regulation_id_numbers": [
         "1903-AA23"
       ]
@@ -954,7 +954,7 @@
       ],
       "comments_close_on": null,
       "comment_url": null,
-      "effective_on": "2025-05-16",
+      "effective_on": "2027-06-21",
       "regulation_id_numbers": [
         "1903-AA22"
       ]
@@ -980,7 +980,7 @@
       ],
       "comments_close_on": null,
       "comment_url": null,
-      "effective_on": "2025-05-16",
+      "effective_on": "2027-06-21",
       "regulation_id_numbers": [
         "1903-AA20"
       ]
@@ -1897,7 +1897,7 @@
           "slug": "internal-revenue-service"
         }
       ],
-      "comments_close_on": null,
+      "comments_close_on": "2027-01-19",
       "comment_url": "http://www.regulations.gov/commenton/IRS-2026-1321-0206",
       "effective_on": null,
       "regulation_id_numbers": [
@@ -2401,7 +2401,7 @@
           "slug": "federal-aviation-administration"
         }
       ],
-      "comments_close_on": null,
+      "comments_close_on": "2027-02-01",
       "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15302-0001",
       "effective_on": "2026-12-23",
       "regulation_id_numbers": [
@@ -3119,6 +3119,41 @@
       "regulation_id_numbers": []
     },
     {
+      "title": "Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan",
+      "type": "Proposed Rule",
+      "abstract": "NMFS proposes regulations to implement Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan (FMP). This framework would modify the in-season and post-season accountability measures for the commercial scup fishery. The purpose of this action is to increase flexibility and provide the commercial scup industry with greater opportunities to harvest more of the available commercial quota without risking the sustainability of the scup stock.",
+      "document_number": "2026-25441",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25441/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25441.pdf",
+      "publication_date": "2026-12-15",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": "2026-12-30",
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2707-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0648-BO68"
+      ]
+    },
+    {
       "title": "Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Bassinets and Cradles",
       "type": "Proposed Rule",
       "abstract": "The U.S. Consumer Product Safety Commission's (Commission or CPSC) mandatory rule, Safety Standard for Bassinets and Cradles, incorporates by reference ASTM F2194-25, Standard Consumer Safety Specification for Bassinets and Cradles. ASTM notified the Commission that it has revised this incorporated voluntary standard. CPSC seeks comment on whether the revision improves the safety of bassinets and cradles.",
@@ -3141,6 +3176,74 @@
       "comment_url": "http://www.regulations.gov/commenton/CPSC-2010-0028-0110",
       "effective_on": null,
       "regulation_id_numbers": []
+    },
+    {
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
+      "type": "Proposed Rule",
+      "abstract": "NMFS proposes 2027 and 2028 harvest specifications, apportionments, and Pacific halibut prohibited species catch (PSC) limits for the groundfish fishery of the Gulf of Alaska (GOA). This action is necessary to establish harvest limits for groundfish during the 2027 and 2028 fishing years and to accomplish the goals and objectives of the Fishery Management Plan for the Groundfish fisheries of the Gulf of Alaska (FMP). The 2027 harvest specifications supersede those previously set in the final 2026 and 2027 harvest specifications, and the 2028 harvest specifications will be superseded in early 2028 when the final 2028 and 2029 harvest specifications are published. The intended effect of this action is to conserve and manage the groundfish resources in the GOA in accordance with the Magnuson-Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act).",
+      "document_number": "2026-24248",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24248/fisheries-of-the-exclusive-economic-zone-off-alaska-gulf-of-alaska-2027-and-2028-harvest",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24248.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "National Oceanic and Atmospheric Administration",
+          "name": "National Oceanic and Atmospheric Administration",
+          "id": 361,
+          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
+          "parent_id": 54,
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ],
+      "comments_close_on": "2026-12-30",
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-3301-0001",
+      "effective_on": null,
+      "regulation_id_numbers": []
+    },
+    {
+      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
+      "type": "Proposed Rule",
+      "abstract": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
+      "document_number": "2026-24239",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24239.pdf",
+      "publication_date": "2026-11-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Administration for Children and Families",
+          "name": "Children and Families Administration",
+          "id": 49,
+          "url": "https://www.federalregister.gov/agencies/children-and-families-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/49",
+          "parent_id": 221,
+          "slug": "children-and-families-administration"
+        }
+      ],
+      "comments_close_on": "2026-12-30",
+      "comment_url": "http://www.regulations.gov/commenton/ACF-2026-0793-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0970-AD45"
+      ]
     },
     {
       "title": "Exceptional Addressing Changes",
@@ -3984,71 +4087,38 @@
       ]
     },
     {
-      "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
+      "title": "Clarification of Certain Mariner Training Requirements",
       "type": "Proposed Rule",
-      "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children.\" The draft guidance, when finalized, will establish action levels for cadmium in certain processed foods intended for babies and young children less than 2 years old. The draft guidance is intended to set achievable action levels that will help further reduce cadmium in the food supply.",
-      "document_number": "2026-21670",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21670.pdf",
-      "publication_date": "2026-10-23",
+      "abstract": "The Coast Guard proposes removing six requirements related to endorsements for the International Convention on Standards of Training, Certification, and Watchkeeping for Seafarers, 1978, as amended, and the Seafarer's Training, Certification, and Watchkeeping Code. Changes would affect Masters and Officers in Charge of a Navigational Watch of less than 500 GT in near-coastal waters; Officers in Charge of an Engineering Watch, Designated Duty Engineers, and Electro-technical Ratings of 750 kW/1,000 HP or more. This proposed action includes technical revisions to remove duplicative or outdated language from the regulatory text, reduces regulatory burdens, and promotes equivalent compliance standards with international requirements.",
+      "document_number": "2026-20087",
+      "html_url": "https://www.federalregister.gov/documents/2026/10/01/2026-20087/clarification-of-certain-mariner-training-requirements",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/pdf/2026-20087.pdf",
+      "publication_date": "2026-10-01",
       "agencies": [
         {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
+          "name": "Homeland Security Department",
+          "id": 227,
+          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
           "parent_id": null,
-          "slug": "health-and-human-services-department"
+          "slug": "homeland-security-department"
         },
         {
-          "raw_name": "Food and Drug Administration",
-          "name": "Food and Drug Administration",
-          "id": 199,
-          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
-          "parent_id": 221,
-          "slug": "food-and-drug-administration"
+          "raw_name": "Coast Guard",
+          "name": "Coast Guard",
+          "id": 53,
+          "url": "https://www.federalregister.gov/agencies/coast-guard",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
+          "parent_id": 227,
+          "slug": "coast-guard"
         }
       ],
-      "comments_close_on": "2026-12-22",
-      "comment_url": "http://www.regulations.gov/commenton/FDA-2025-D-4023-0001",
-      "effective_on": null,
-      "regulation_id_numbers": []
-    },
-    {
-      "title": "Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
-      "type": "Proposed Rule",
-      "abstract": "The Food and Nutrition Administration (FNA or the Agency), an agency of the U.S. Department of Agriculture (USDA or the Department), is issuing a rule proposing changes to Supplemental Nutrition Assistance Program (SNAP, the Program) regulations to modernize Electronic Benefit Transfer (EBT) technology and align EBT with consumer payment processing industry standards, improving both Program integrity and convenience for SNAP clients. These proposed changes will protect SNAP benefits from thieves and ensure benefits are accessible by approved households.",
-      "document_number": "2026-21658",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21658.pdf",
-      "publication_date": "2026-10-23",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Food and Nutrition Administration",
-          "name": "Food and Nutrition Administration",
-          "id": 625,
-          "url": "https://www.federalregister.gov/agencies/food-and-nutrition-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/625",
-          "parent_id": 12,
-          "slug": "food-and-nutrition-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-22",
-      "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0496-0001",
+      "comments_close_on": "2026-12-30",
+      "comment_url": "http://www.regulations.gov/commenton/USCG-2025-0392-0001",
       "effective_on": null,
       "regulation_id_numbers": [
-        "0584-AE99"
+        "1625-AC48"
       ]
     }
   ]
