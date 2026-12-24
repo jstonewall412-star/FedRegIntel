@@ -1,8 +1,248 @@
 {
-  "updated_at": "2026-12-23T14:54:51.750453+00:00",
-  "as_of": "2026-12-23",
-  "count": 236,
+  "updated_at": "2026-12-24T14:52:14.194260+00:00",
+  "as_of": "2026-12-24",
+  "count": 242,
   "documents": [
+    {
+      "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is seeking comment on a determination that the Allegan County, Michigan (MI); Berrien County, MI; Chicago, Illinois-Indiana-Wisconsin (IL-IN-WI); Milwaukee, WI; Muskegon County, MI; Sheboygan County, WI; and the Illinois portion of the St. Louis, Missouri (MO)-IL areas did not attain the 2015 ozone National Ambient Air Quality Standards (NAAQS) by the applicable attainment date. The effect of not attaining by the applicable attainment date is that the areas are reclassified by operation of law to \"Serious\" nonattainment for the 2015 ozone NAAQS. On December 17, 2024, the EPA published a final action which determined that the seven areas did not attain the 2015 ozone NAAQS by the Moderate area attainment date (\"December 2024 Rule\"). On July 16, 2026, the EPA received a petition for reconsideration of that final action from the State of Wisconsin. On July 28, 2026, the EPA granted the petition for reconsideration and stated the Agency's intention to undergo a notice and comment rulemaking. Therefore, the EPA is seeking comment on the determination that the seven areas did not attain by the attainment date.",
+      "document_number": "2026-26227",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26227/reconsideration-of-reclassification-of-areas-in-illinois-indiana-michigan-and-wisconsin-to-serious",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26227.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-22",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R05-OAR-2024-0546-0015",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 1,
+      "docket_id": "EPA-R05-OAR-2024-0546"
+    },
+    {
+      "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
+      "type": "Proposed Rule",
+      "abstract": "The Environmental Protection Agency (EPA) is proposing to approve revisions to the Allegheny County portion of the Pennsylvania state implementation plan (SIP) for the attainment and maintenance of the national ambient air quality standards (NAAQS). This proposed revision amends multiple sections of Allegheny County Health Department (ACHD), Article XXI, Air Pollution Control Rules and Regulations, as they relate to fees for permit applications, administration fees, and maintenance fees. This action is being taken under the Clean Air Act (CAA, the \"Act\").",
+      "document_number": "2026-26223",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26223/air-plan-approval-pennsylvania-revisions-to-allegheny-county-article-xxi-permitting-fees",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26223.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-22",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R03-OAR-2026-8086-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-R03-OAR-2026-8086"
+    },
+    {
+      "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+      "type": "Proposed Rule",
+      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA or \"the Agency\") is proposing to approve the portion of the State Implementation Plan (SIP) submittal from the State of Arizona demonstrating that the State satisfies the interstate transport requirements of CAA section 110(a)(2)(D)(i)(I), also known as the \"good neighbor\" provision, for the 2010 1-hour sulfur dioxide (SO<INF>2</INF>) primary National Ambient Air Quality Standard (NAAQS). The good neighbor provision requires each State's implementation plan contain adequate provisions prohibiting the interstate transport of air pollution in amounts that will contribute significantly to nonattainment, or interfere with maintenance, of a NAAQS in any other State.",
+      "document_number": "2026-26221",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26221/air-quality-state-implementation-plan-approval-arizona-infrastructure-requirements-for-the-2010",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26221.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-22",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2022-0979-0006",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-R09-OAR-2022-0979"
+    },
+    {
+      "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+      "type": "Proposed Rule",
+      "abstract": "Under the Clean Air Act (CAA or \"Act\"), the U.S. Environmental Protection Agency (EPA or \"Agency\") is proposing to approve a request from the State of California to reclassify the Sacramento Metro, California ozone nonattainment area from \"Serious\" to \"Severe\" for the 2015 ozone national ambient air quality standards (NAAQS or \"standards\"). We are also proposing to reclassify, in the same manner as State land, reservations and other area of Indian country located within the Sacramento Metro nonattainment area where the EPA or a Tribe has demonstrated that the Tribe has jurisdiction. Upon final reclassification of the Sacramento Metro ozone nonattainment area as a Severe area for the 2015 ozone NAAQS, the applicable attainment date should be as expeditious as practicable but no later than August 3, 2033. With respect to Severe State implementation plan (SIP) element submittal dates that have passed, the EPA is proposing to establish a submittal deadline of no later than 18 months from the effective date of reclassification, to the extent that such revisions have not already been submitted.",
+      "document_number": "2026-26218",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26218/designation-of-areas-for-air-quality-planning-purposes-california-sacramento-metro-ozone",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26218.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-22",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R09-OAR-2026-4456-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-R09-OAR-2026-4456"
+    },
+    {
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
+      "type": "Proposed Rule",
+      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is notifying the public that we have received a CAA section 111(d)/129 negative declaration from Albuquerque-Bernalillo County in New Mexico for existing incinerators subject to the Other Solid Waste Incineration units (OSWI) Emission Guidelines (EG). This negative declaration certifies that existing incinerators subject to the OSWI EG and the requirements of CAA sections 111(d) and 129 do not exist within specified jurisdictions in Albuquerque-Bernalillo County. The EPA is proposing to accept the negative declaration and amend the agency regulations in accordance with the requirements of the CAA.",
+      "document_number": "2026-26215",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26215/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26215.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-22",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-R06-OAR-2026-10726-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "EPA-R06-OAR-2026-10726"
+    },
+    {
+      "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to rescind the May 2, 2024, regulation entitled Water Quality Standards Regulatory Revisions to Protect Tribal Reserved Rights (2024 Final Rule). The 2024 Final Rule revised the EPA's Clean Water Act (CWA) water quality standards (WQS) regulations to add requirements for States establishing WQS in waters where Tribes hold and assert rights to CWA-protected aquatic and aquatic-dependent resources reserved through treaties, statutes, or Executive orders. In this action, the EPA proposes to rescind the 2024 Final Rule as exceeding the Agency's authority under the best reading of the relevant provisions of the CWA.",
+      "document_number": "2026-26200",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26200.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OW-2021-0791-0368",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2040-AG55"
+      ],
+      "significant": null,
+      "comments_count": 1,
+      "docket_id": "EPA-HQ-OW-2021-0791"
+    },
+    {
+      "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
+      "type": "Proposed Rule",
+      "abstract": "The Secretary of Agriculture is authorized by section 1614(c)(5) of the Agricultural Act of 2014 as amended (Act) to conduct mandatory surveys of dairy product manufacturing costs and dairy product yield information and publish the results biennially. This proposed rule offers procedures for the U.S. Department of Agriculture (USDA) Agricultural Marketing Service (AMS) to implement a Mandatory Cost of Manufacturing and Product Yield Survey (COMPYS) and publish a biennial Manufacturing Cost and Product Yield Report (Biennial Report). This proposed rule also requests public comments. AMS intends to request Office of Management and Budget (OMB) approval of new information collection request for reporting and recordkeeping requirements in accordance with this proposed rule. The information collection would be published in a separate Federal Register publication, at a later date, and would also be open for public comment.",
+      "document_number": "2026-26181",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26181.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Agricultural Marketing Service",
+          "name": "Agricultural Marketing Service",
+          "id": 9,
+          "url": "https://www.federalregister.gov/agencies/agricultural-marketing-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/9",
+          "parent_id": 12,
+          "slug": "agricultural-marketing-service"
+        }
+      ],
+      "comments_close_on": "2027-02-08",
+      "comment_url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2791",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "0581-AE47"
+      ],
+      "significant": null,
+      "comments_count": 1,
+      "docket_id": "AMS_FRDOC_0001"
+    },
+    {
+      "title": "Premium Tax Credit; Correction",
+      "type": "Proposed Rule",
+      "abstract": "This document corrects a notice of proposed rulemaking (REG- 101576-26) published in the Federal Register on October 15, 2026, modifying regulations applicable to the premium tax credit (PTC) in order to reflect statutory changes.",
+      "document_number": "2026-26176",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26176.pdf",
+      "publication_date": "2026-12-23",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Internal Revenue Service",
+          "name": "Internal Revenue Service",
+          "id": 254,
+          "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+          "parent_id": 497,
+          "slug": "internal-revenue-service"
+        }
+      ],
+      "comments_close_on": "2027-01-22",
+      "comment_url": "http://www.regulations.gov/commenton/IRS-2026-1420-0059",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1545-BS15"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "IRS-2026-1420"
+    },
     {
       "title": "Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA",
       "type": "Proposed Rule",
@@ -36,7 +276,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 6,
       "docket_id": "FAA-2026-2732"
     },
     {
@@ -62,12 +302,12 @@
         }
       ],
       "comments_close_on": "2027-02-22",
-      "comment_url": "http://www.regulations.gov/commenton/HHSIG_FRDOC_0001-0467",
+      "comment_url": "http://www.regulations.gov/commenton/HHSIG-2026-0067-0001",
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
-      "docket_id": "HHSIG_FRDOC_0001"
+      "comments_count": 1,
+      "docket_id": "HHSIG-2026-0067"
     },
     {
       "title": "Revisions to the Safety and Environmental Management Systems Regulations",
@@ -104,7 +344,7 @@
         "1014-AA60"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "MMA-2026-0174"
     },
     {
@@ -133,7 +373,7 @@
         "0970-AD29"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 515,
       "docket_id": "HHS_FRDOC_0001"
     },
     {
@@ -194,11 +434,11 @@
         }
       ],
       "comments_close_on": "2027-01-06",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2025-1098-0038",
       "effective_on": "2027-01-01",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "NOAA-NMFS-2025-1098"
     },
     {
@@ -230,12 +470,12 @@
         }
       ],
       "comments_close_on": "2027-01-06",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2025-1164-0036",
       "effective_on": "2027-01-01",
       "regulation_id_numbers": [],
       "significant": null,
       "comments_count": 0,
-      "docket_id": "NOAA_FRDOC_0001"
+      "docket_id": "NOAA-NMFS-2025-1164"
     },
     {
       "title": "Updating Docket Clerk Address and Other Miscellaneous Revisions",
@@ -310,7 +550,7 @@
         "1210-AC43"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 3,
       "docket_id": "EBSA-2026-0529"
     },
     {
@@ -348,7 +588,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15319"
     },
     {
@@ -462,7 +702,7 @@
         "2130-AD71"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FRA-2026-3339"
     },
     {
@@ -576,7 +816,7 @@
         "2130-AD68"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FRA-2026-3336"
     },
     {
@@ -652,7 +892,7 @@
         "0584-AE71"
       ],
       "significant": true,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FNA-2026-0727"
     },
     {
@@ -704,14 +944,14 @@
         }
       ],
       "comments_close_on": "2027-01-19",
-      "comment_url": "http://www.regulations.gov/commenton/FMCS_FRDOC_0001-0005",
+      "comment_url": null,
       "effective_on": null,
       "regulation_id_numbers": [
         "3076-AA32"
       ],
       "significant": null,
       "comments_count": 0,
-      "docket_id": "FMCS_FRDOC_0001"
+      "docket_id": "FMCS-2026-0232"
     },
     {
       "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
@@ -739,7 +979,7 @@
         "0960-AJ10"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 3,
       "docket_id": "SSA-2026-1123"
     },
     {
@@ -831,7 +1071,7 @@
         "0910-AJ13"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 15,
       "docket_id": "FDA-2026-N-14105"
     },
     {
@@ -972,7 +1212,7 @@
         "1901-AB75"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 7,
       "docket_id": "DOE_FRDOC_0001"
     },
     {
@@ -1010,7 +1250,7 @@
         "0694-AJ87"
       ],
       "significant": true,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "BIS_FRDOC_0001"
     },
     {
@@ -1077,7 +1317,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 1,
+      "comments_count": 6,
       "docket_id": "FNA-2026-0892"
     },
     {
@@ -1115,7 +1355,7 @@
         "1545-BR91"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 26,
       "docket_id": "IRS-2026-1321"
     },
     {
@@ -1419,7 +1659,7 @@
         "1810-AB71"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 81,
       "docket_id": "ED-2026-OESE-3303"
     },
     {
@@ -1811,7 +2051,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FTC-2026-1915"
     },
     {
@@ -1903,7 +2143,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "CPSC-2024-0034"
     },
     {
@@ -1932,7 +2172,7 @@
         "1615-AD25"
       ],
       "significant": null,
-      "comments_count": 52,
+      "comments_count": 54,
       "docket_id": "USCIS-2026-0562"
     },
     {
@@ -2046,7 +2286,7 @@
         "0648-BO68"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "NOAA-NMFS-2026-2707"
     },
     {
@@ -2084,7 +2324,7 @@
         "0910-AI70"
       ],
       "significant": false,
-      "comments_count": 55,
+      "comments_count": 63,
       "docket_id": "FDA-2018-N-4845"
     },
     {
@@ -2225,7 +2465,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "CPSC-2010-0028"
     },
     {
@@ -2382,7 +2622,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 1,
+      "comments_count": 114,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -2523,7 +2763,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 364,
+      "comments_count": 582,
       "docket_id": "ACF-2026-0958"
     },
     {
@@ -2944,7 +3184,7 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": 135,
+      "comments_count": 153,
       "docket_id": "FMCSA-2023-0257"
     },
     {
@@ -3255,7 +3495,7 @@
         "3038-AF84"
       ],
       "significant": null,
-      "comments_count": 12,
+      "comments_count": 13,
       "docket_id": "CFTC-2026-2476"
     },
     {
@@ -3369,7 +3609,7 @@
         "0648-BO62"
       ],
       "significant": null,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
@@ -3443,7 +3683,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "COE-2026-0100"
     },
     {
@@ -3548,7 +3788,7 @@
         "2070-AL35"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 8,
       "docket_id": "EPA-HQ-OPPT-2023-0360"
     },
     {
@@ -3629,7 +3869,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EPA-R05-OAR-2025-4182"
     },
     {
@@ -3656,7 +3896,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 5,
       "docket_id": "EPA-R07-OAR-2026-8054"
     },
     {
@@ -3685,7 +3925,7 @@
         "3076-AA32"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "FMCS-2026-0232"
     },
     {
@@ -3761,7 +4001,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 22910,
+      "comments_count": 26620,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -3972,7 +4212,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 1831,
+      "comments_count": 2575,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -4010,7 +4250,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 32,
+      "comments_count": 39,
       "docket_id": "FAA-2026-15412"
     },
     {
@@ -4113,7 +4353,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 29,
+      "comments_count": 35,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -4245,7 +4485,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "NOAA-NMFS-2026-2278"
     },
     {
@@ -4388,7 +4628,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 4518,
+      "comments_count": 4992,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -4426,7 +4666,7 @@
         "1018-BJ18"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 9,
       "docket_id": "FWS-R1-ES-2026-3862"
     },
     {
@@ -4464,7 +4704,7 @@
         "1018-BH43"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FWS-R4-ES-2026-1420"
     },
     {
@@ -4634,7 +4874,7 @@
         "0970-AD45"
       ],
       "significant": null,
-      "comments_count": 81,
+      "comments_count": 108,
       "docket_id": "ACF-2026-0793"
     },
     {
@@ -4672,7 +4912,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 65,
+      "comments_count": 72,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -4710,7 +4950,7 @@
         "1018-BH31"
       ],
       "significant": false,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "FWS-R1-ES-2024-0121"
     },
     {
@@ -4786,7 +5026,7 @@
         "1018-BH07"
       ],
       "significant": false,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FWS-R2-ES-2023-0254"
     },
     {
@@ -4862,7 +5102,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 25,
+      "comments_count": 27,
       "docket_id": "NHTSA-2026-2476"
     },
     {
@@ -5014,7 +5254,7 @@
         "0648-BO32"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "NOAA-NMFS-2026-2938"
     },
     {
@@ -5117,7 +5357,7 @@
         "1018-BI19"
       ],
       "significant": false,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FWS-R4-ES-2026-0892"
     },
     {
@@ -5146,7 +5386,7 @@
         "2050-AH30"
       ],
       "significant": false,
-      "comments_count": 21,
+      "comments_count": 28,
       "docket_id": "EPA-HQ-OLEM-2024-0124"
     },
     {
@@ -5175,7 +5415,7 @@
         "2070-AB27"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 5,
       "docket_id": "EPA-HQ-OPPT-2026-9934"
     },
     {
@@ -5451,7 +5691,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13827"
     },
     {
@@ -5565,7 +5805,7 @@
         "1018-BI86"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 11,
       "docket_id": "FWS-R2-ES-2026-2278"
     },
     {
@@ -5603,7 +5843,7 @@
         "1018-BH42"
       ],
       "significant": false,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "FWS-R4-ES-2024-0045"
     },
     {
@@ -5641,7 +5881,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 24028,
+      "comments_count": 26390,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -5708,7 +5948,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 1540,
+      "comments_count": 1605,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -5746,7 +5986,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 3,
       "docket_id": "FAA-2026-13828"
     },
     {
@@ -5889,7 +6129,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13831"
     },
     {
@@ -5927,7 +6167,7 @@
         "1014-AA56"
       ],
       "significant": true,
-      "comments_count": 6,
+      "comments_count": 10,
       "docket_id": "MMA-2026-0166"
     },
     {
@@ -5967,33 +6207,6 @@
       "significant": false,
       "comments_count": 1,
       "docket_id": "FAA-2026-15115"
-    },
-    {
-      "title": "Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting",
-      "type": "Proposed Rule",
-      "abstract": "In this document, the Federal Communications Commission (FCC or Commission) initiates a rulemaking to establish a vetting process for applicants for, and other recipients of, certain new funding awards of high-cost Universal Service Fund (USF) support.",
-      "document_number": "2026-23830",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23830/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23830.pdf",
-      "publication_date": "2026-11-23",
-      "agencies": [
-        {
-          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
-          "name": "Federal Communications Commission",
-          "id": 161,
-          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
-          "parent_id": null,
-          "slug": "federal-communications-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-23",
-      "comment_url": null,
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": null
     },
     {
       "title": "Amendment of Class D and E Airspace and Removal of Class E Airspace Over Lebanon, NH",
@@ -6061,33 +6274,6 @@
       "docket_id": null
     },
     {
-      "title": "Regulations Implementing the Privacy Act",
-      "type": "Proposed Rule",
-      "abstract": "The Occupational Safety and Health Review Commission (OSHRC) is proposing revisions to its regulations implementing the Privacy Act of 1974. The proposed amendments to the Privacy Act regulations provide additional information on how to submit a Privacy Act request and revise the requirements for verifying a requester's identity.",
-      "document_number": "2026-23762",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23762/regulations-implementing-the-privacy-act",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23762.pdf",
-      "publication_date": "2026-11-23",
-      "agencies": [
-        {
-          "raw_name": "OCCUPATIONAL SAFETY AND HEALTH REVIEW COMMISSION",
-          "name": "Occupational Safety and Health Review Commission",
-          "id": 387,
-          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-review-commission",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/387",
-          "parent_id": null,
-          "slug": "occupational-safety-and-health-review-commission"
-        }
-      ],
-      "comments_close_on": "2026-12-23",
-      "comment_url": null,
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": null
-    },
-    {
       "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
       "type": "Proposed Rule",
       "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all ATR-GIE Avions de Transport R[eacute]gional Model ATR42 and ATR72 airplanes. This proposed AD was prompted by a review of mooring loads that revealed that winds within the currently defined wind profiles could lead to loads exceeding the certification limits on the nose landing gear (NLG) and main landing gear (MLG) while the airplane is moored. This proposed AD would require revising the existing maintenance or inspection program, as applicable, to incorporate a revised maintenance procedure (MP) for mooring the airplane. The FAA is proposing this AD to address the unsafe condition on these products.",
@@ -6122,7 +6308,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13826"
     },
     {
@@ -6160,7 +6346,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-13823"
     },
     {
@@ -6198,7 +6384,7 @@
         "1018-BH87"
       ],
       "significant": false,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "FWS-R2-ES-2026-1651"
     },
     {
@@ -6236,7 +6422,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 2960,
+      "comments_count": 2996,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -6303,7 +6489,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 42,
+      "comments_count": 43,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -6379,7 +6565,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13820"
     },
     {
@@ -6589,7 +6775,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 32,
+      "comments_count": 34,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -6630,7 +6816,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 72,
+      "comments_count": 78,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -6742,7 +6928,7 @@
         "2120-AM16"
       ],
       "significant": null,
-      "comments_count": 9,
+      "comments_count": 11,
       "docket_id": "FAA-2026-3538"
     },
     {
@@ -6818,7 +7004,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1253,
+      "comments_count": 1274,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -7008,7 +7194,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-13802"
     },
     {
@@ -7274,7 +7460,7 @@
         "1219-AC22"
       ],
       "significant": null,
-      "comments_count": 48,
+      "comments_count": 57,
       "docket_id": "MSHA-2026-0200"
     },
     {
@@ -7525,7 +7711,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 73,
+      "comments_count": 81,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -7601,7 +7787,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 49324,
+      "comments_count": 59771,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -7639,7 +7825,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 31433,
+      "comments_count": 33836,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -7704,7 +7890,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 23,
+      "comments_count": 30,
       "docket_id": "CMS-2026-2344"
     },
     {
@@ -7780,7 +7966,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 16,
+      "comments_count": 18,
       "docket_id": "FNA-2026-0595"
     },
     {
@@ -7818,7 +8004,7 @@
         "2133-AC01"
       ],
       "significant": true,
-      "comments_count": 60,
+      "comments_count": 62,
       "docket_id": "MARAD-2026-0728"
     },
     {
@@ -7847,7 +8033,7 @@
         "3133-AG12"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "NCUA-2026-1884"
     },
     {
@@ -7952,7 +8138,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 17,
+      "comments_count": 18,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -7990,7 +8176,7 @@
         "0910-AJ34"
       ],
       "significant": null,
-      "comments_count": 37,
+      "comments_count": 39,
       "docket_id": "FDA-2026-N-10832"
     },
     {
@@ -8019,7 +8205,7 @@
         "0930-AA40"
       ],
       "significant": null,
-      "comments_count": 22,
+      "comments_count": 23,
       "docket_id": "SAMHSA-2026-0002"
     },
     {
@@ -8048,7 +8234,7 @@
         "0930-AA41"
       ],
       "significant": null,
-      "comments_count": 13,
+      "comments_count": 14,
       "docket_id": "SAMHSA-2026-0001"
     },
     {
@@ -8086,7 +8272,7 @@
         "2137-AF75"
       ],
       "significant": false,
-      "comments_count": 24,
+      "comments_count": 27,
       "docket_id": "PHMSA-2025-0048"
     },
     {
