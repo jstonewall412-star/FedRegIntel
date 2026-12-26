@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:48:44.027946+00:00",
+  "updated_at": "2026-12-26T14:12:44.219661+00:00",
   "count": 526,
   "documents": {
     "2026-11545": {
@@ -5980,7 +5980,7 @@
       "significant": false,
       "comments_count": 57,
       "docket_id": "FAA-2026-10991",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-18828": {
       "title": "Shared Certificates and Pooled Hiring Actions",
@@ -6078,7 +6078,7 @@
       "significant": false,
       "comments_count": 1,
       "docket_id": "FAA-2026-11287",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-18914": {
       "title": "International Traffic in Arms Regulations: Modification of Civil Aircraft To Incorporate Aircraft Survivability Equipment",
@@ -6630,7 +6630,7 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": null,
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-19260": {
       "title": "Rescission of Rule 14a-8's Federal Regulation of Shareholder Proposals and Amendments to Rule 14a-4",
@@ -6661,7 +6661,7 @@
       "significant": true,
       "comments_count": 0,
       "docket_id": null,
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-19290": {
       "title": "Privacy Act Regulations",
@@ -7222,7 +7222,7 @@
       "significant": null,
       "comments_count": 728,
       "docket_id": "SBA-2026-0199",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-19568": {
       "title": "Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight",
@@ -8346,7 +8346,7 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": null,
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-20371": {
       "title": "Proposal of Special Measure Prohibiting the Transmittal of Funds Regarding Transactions Involving the A7 Network's Sub-Agents",
@@ -9041,7 +9041,7 @@
       "comments_count": 0,
       "docket_id": null,
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-20865": {
       "title": "Periodic Reporting",
@@ -9171,7 +9171,7 @@
       "comments_count": 1105,
       "docket_id": "USCIS-2026-0529",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-20956": {
       "title": "Removing 30-Day Refugee Termination Notice",
@@ -9232,7 +9232,13 @@
       "comments_count": 6,
       "docket_id": "EPA-HQ-OPPT-2026-7327",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26",
+      "final_rule": {
+        "title": "Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions",
+        "document_number": "2026-26112",
+        "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date",
+        "publication_date": "2026-12-23"
+      }
     },
     "2026-20979": {
       "title": "Food Additives Permitted in Feed and Drinking Water of Animals; Chromium Propionate",
@@ -9367,7 +9373,13 @@
       "comments_count": 2,
       "docket_id": "ACF-2026-0826",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26",
+      "final_rule": {
+        "title": "Further Reducing Bureaucracy and Burden From the Administration for Native Americans",
+        "document_number": "2026-26199",
+        "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26199/further-reducing-bureaucracy-and-burden-from-the-administration-for-native-americans",
+        "publication_date": "2026-12-23"
+      }
     },
     "2026-21030": {
       "title": "AP1000 Design Certification Renewal",
@@ -9820,7 +9832,7 @@
       "comments_count": 483,
       "docket_id": "EPA-HQ-OAR-2024-0505",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-21205": {
       "title": "Fishery Management Plans of St. Croix and St. Thomas and St. John; Spiny Lobster Management Measures",
@@ -9860,7 +9872,7 @@
       "comments_count": 4,
       "docket_id": "NOAA-NMFS-2026-2146",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-21260": {
       "title": "Television Broadcasting Services Des Moines, Iowa",
@@ -9984,7 +9996,7 @@
       "comments_count": 27,
       "docket_id": "NPS-2026-0232",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-21310": {
       "title": "Customs Requirements and Payment Procedures for Certain Customs Charges",
@@ -10101,7 +10113,7 @@
       "comments_count": 48,
       "docket_id": "CFTC-2026-2213",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-21383": {
       "title": "New Source Performance Standards and National Emission Standards for Hazardous Air Pollutants; Delegation of Authority to Northwest Clean Air Agency, Washington State",
@@ -10775,7 +10787,7 @@
       "comments_count": 62,
       "docket_id": "NHTSA-2026-1519",
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-21818": {
       "title": "Space Modernization for the 21st Century",
@@ -10862,7 +10874,7 @@
       "comments_count": 107,
       "docket_id": "CMS-2026-3367",
       "first_seen": "2026-10-27",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-21907": {
       "title": "Special Conditions: Embraer S.A. Model ERJ 190-400 Airplane; Embraer Enhanced Takeoff System",
@@ -10936,7 +10948,7 @@
         "2137-AF75"
       ],
       "significant": false,
-      "comments_count": 28,
+      "comments_count": 30,
       "docket_id": "PHMSA-2025-0048",
       "first_seen": "2026-10-27"
     },
@@ -11269,7 +11281,7 @@
       "comments_count": 11,
       "docket_id": "EPA-HQ-OPPT-2026-5974",
       "first_seen": "2026-10-31",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-22337": {
       "title": "Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices",
@@ -11334,7 +11346,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 18,
+      "comments_count": 19,
       "docket_id": "PHMSA-2019-0091",
       "first_seen": "2026-11-03"
     },
@@ -11373,7 +11385,7 @@
         "2120-AL86"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FAA-2022-1315",
       "first_seen": "2026-11-04"
     },
@@ -11473,7 +11485,7 @@
         "3133-AG12"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NCUA-2026-1884",
       "first_seen": "2026-11-04"
     },
@@ -11596,7 +11608,7 @@
         "2133-AC01"
       ],
       "significant": true,
-      "comments_count": 65,
+      "comments_count": 66,
       "docket_id": "MARAD-2026-0728",
       "first_seen": "2026-11-05"
     },
@@ -11663,7 +11675,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 18,
+      "comments_count": 19,
       "docket_id": "FNA-2026-0595",
       "first_seen": "2026-11-06"
     },
@@ -11741,7 +11753,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 31,
+      "comments_count": 32,
       "docket_id": "CMS-2026-2344",
       "first_seen": "2026-11-07"
     },
@@ -11823,7 +11835,7 @@
       "comments_count": 7,
       "docket_id": "FAA-2026-9937",
       "first_seen": "2026-11-09",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-22784": {
       "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
@@ -11863,7 +11875,7 @@
       "comments_count": 9,
       "docket_id": "FAA-2026-9942",
       "first_seen": "2026-11-09",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-22812": {
       "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
@@ -11900,7 +11912,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 34831,
+      "comments_count": 35127,
       "docket_id": "CMS-2026-3631",
       "first_seen": "2026-11-10"
     },
@@ -11942,7 +11954,7 @@
       "comments_count": 25433,
       "docket_id": "NOAA-NMFS-2026-2410",
       "first_seen": "2026-11-09",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-22826": {
       "title": "Pecans Grown in the States of Alabama, Arkansas, Arizona, California, Florida, Georgia, Kansas, Louisiana, Missouri, Mississippi, North Carolina, New Mexico, Oklahoma, South Carolina, and Texas; Changes to Membership and Handling Requirements",
@@ -12044,7 +12056,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 62930,
+      "comments_count": 63944,
       "docket_id": "BLM-2026-0298",
       "first_seen": "2026-11-10"
     },
@@ -12157,7 +12169,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 83,
+      "comments_count": 84,
       "docket_id": "ETA-2026-0100",
       "first_seen": "2026-11-10"
     },
@@ -12199,7 +12211,7 @@
       "comments_count": 11485,
       "docket_id": "FNA-2026-0661",
       "first_seen": "2026-11-10",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-22944": {
       "title": "Modification to Work Requirements for Able-Bodied Adults",
@@ -12239,7 +12251,7 @@
       "comments_count": 298,
       "docket_id": "FNA-2026-0628",
       "first_seen": "2026-11-10",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-22951": {
       "title": "Special Conditions: Gulfstream Aerospace Corporation, Model GVII-G400 Airplane; Flight Envelope Protection: Takeoff Stall Protection",
@@ -12274,7 +12286,7 @@
       "effective_on": "2026-11-10",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-9408",
       "first_seen": "2026-11-10"
     },
@@ -12350,7 +12362,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-14192",
       "first_seen": "2026-11-11"
     },
@@ -12736,7 +12748,7 @@
       "comments_count": 21,
       "docket_id": "NHTSA-2026-1519",
       "first_seen": "2026-11-14",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-23342": {
       "title": "Advisory Committee on Reactor Safeguards Functions",
@@ -12767,7 +12779,7 @@
       "comments_count": 28,
       "docket_id": "NRC-2025-0974",
       "first_seen": "2026-11-17",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-23343": {
       "title": "Advisory Committee on Reactor Safeguards Functions",
@@ -12925,7 +12937,7 @@
       "comments_count": 26,
       "docket_id": "VA-2026-VBA-0430",
       "first_seen": "2026-11-17",
-      "final_checked": "2026-12-18"
+      "final_checked": "2026-12-26"
     },
     "2026-23370": {
       "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
@@ -12962,7 +12974,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1278,
+      "comments_count": 1287,
       "docket_id": "ETA-2026-0133",
       "first_seen": "2026-11-17"
     },
@@ -13001,7 +13013,7 @@
         "2120-AM16"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "FAA-2026-3538",
       "first_seen": "2026-11-17"
     },
@@ -13071,7 +13083,7 @@
       "comments_count": 78,
       "docket_id": "NOAA-NMFS-2026-2014",
       "first_seen": "2026-11-18",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-23461": {
       "title": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
@@ -13383,7 +13395,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 3013,
+      "comments_count": 3027,
       "docket_id": "FWS-R8-ES-2026-2938",
       "first_seen": "2026-11-20"
     },
@@ -13652,7 +13664,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 1610,
+      "comments_count": 1615,
       "docket_id": "EBSA-2026-0463",
       "first_seen": "2026-11-24"
     },
@@ -13721,7 +13733,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 27557,
+      "comments_count": 28565,
       "docket_id": "CMS-2026-3533",
       "first_seen": "2026-11-25"
     },
@@ -14102,7 +14114,7 @@
       "comments_count": 299,
       "docket_id": "FS-2018-0052",
       "first_seen": "2026-11-26",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-24140": {
       "title": "Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles",
@@ -14139,7 +14151,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 30,
+      "comments_count": 31,
       "docket_id": "NHTSA-2026-2476",
       "first_seen": "2026-11-26"
     },
@@ -14172,7 +14184,7 @@
       "comments_count": 13,
       "docket_id": "USDA-2026-0001",
       "first_seen": "2026-11-26",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-24149": {
       "title": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
@@ -14404,7 +14416,7 @@
         "0970-AD45"
       ],
       "significant": null,
-      "comments_count": 113,
+      "comments_count": 114,
       "docket_id": "ACF-2026-0793",
       "first_seen": "2026-11-28"
     },
@@ -14542,7 +14554,7 @@
         "1018-BJ18"
       ],
       "significant": null,
-      "comments_count": 13,
+      "comments_count": 14,
       "docket_id": "FWS-R1-ES-2026-3862",
       "first_seen": "2026-11-28"
     },
@@ -14581,7 +14593,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 5210,
+      "comments_count": 5556,
       "docket_id": "NOAA-NOS-2026-1718",
       "first_seen": "2026-12-01"
     },
@@ -14740,7 +14752,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 37,
+      "comments_count": 38,
       "docket_id": "ACF-2026-1057",
       "first_seen": "2026-12-04"
     },
@@ -14807,7 +14819,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 2723,
+      "comments_count": 2808,
       "docket_id": "DOJ-OAG-2026-0232",
       "first_seen": "2026-12-04"
     },
@@ -14846,7 +14858,7 @@
         "1506-AB79"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FINCEN-2026-0331",
       "first_seen": "2026-12-04"
     },
@@ -14955,7 +14967,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 27812,
+      "comments_count": 29164,
       "docket_id": "FNA-2026-0859",
       "first_seen": "2026-12-04"
     },
@@ -15052,7 +15064,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EPA-R09-OAR-2025-2928",
       "first_seen": "2026-12-04"
     },
@@ -15082,7 +15094,7 @@
         "2070-AL35"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "EPA-HQ-OPPT-2023-0360",
       "first_seen": "2026-12-05"
     },
@@ -15154,7 +15166,7 @@
       "comments_count": 0,
       "docket_id": "EPA-HQ-OAR-2025-0163",
       "first_seen": "2026-12-05",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     },
     "2026-24780": {
       "title": "Restricted Area: Fort McNair",
@@ -15827,7 +15839,7 @@
         "2700-AE91"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "NASA-2026-0496",
       "first_seen": "2026-12-11"
     },
@@ -15903,7 +15915,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 619,
+      "comments_count": 634,
       "docket_id": "ACF-2026-0958",
       "first_seen": "2026-12-11"
     },
@@ -16048,7 +16060,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 116,
+      "comments_count": 117,
       "docket_id": "PHMSA-2019-0091",
       "first_seen": "2026-12-12"
     },
@@ -16233,7 +16245,7 @@
         "0910-AI70"
       ],
       "significant": false,
-      "comments_count": 220,
+      "comments_count": 354,
       "docket_id": "FDA-2018-N-4845",
       "first_seen": "2026-12-15"
     },
@@ -16369,7 +16381,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "CPSC-2024-0034",
       "first_seen": "2026-12-15"
     },
@@ -16453,7 +16465,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FTC-2026-2080",
       "first_seen": "2026-12-16"
     },
@@ -16520,7 +16532,7 @@
         "1513-AC68"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "TTB-2026-0007",
       "first_seen": "2026-12-18"
     },
@@ -16647,7 +16659,7 @@
         "1810-AB71"
       ],
       "significant": null,
-      "comments_count": 85,
+      "comments_count": 88,
       "docket_id": "ED-2026-OESE-3303",
       "first_seen": "2026-12-17"
     },
@@ -16912,7 +16924,7 @@
         "1545-BR91"
       ],
       "significant": null,
-      "comments_count": 36,
+      "comments_count": 38,
       "docket_id": "IRS-2026-1321",
       "first_seen": "2026-12-23"
     },
@@ -16951,7 +16963,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15486",
       "first_seen": "2026-12-19"
     },
@@ -17457,7 +17469,7 @@
         "1210-AC43"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "EBSA-2026-0529",
       "first_seen": "2026-12-22"
     },
@@ -17625,7 +17637,7 @@
         "0970-AD29"
       ],
       "significant": null,
-      "comments_count": 539,
+      "comments_count": 545,
       "docket_id": "HHS_FRDOC_0001",
       "first_seen": "2026-12-22"
     },
@@ -17840,7 +17852,7 @@
         "2040-AG55"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "EPA-HQ-OW-2021-0791",
       "first_seen": "2026-12-24"
     },
@@ -17924,7 +17936,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "EPA-R05-OAR-2024-0546",
       "first_seen": "2026-12-24"
     },
@@ -18121,7 +18133,7 @@
       "comments_count": 0,
       "docket_id": null,
       "first_seen": "2026-10-25",
-      "final_checked": "2026-12-19"
+      "final_checked": "2026-12-26"
     }
   }
 }
