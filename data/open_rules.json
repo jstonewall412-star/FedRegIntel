@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T14:12:44.219661+00:00",
-  "as_of": "2026-12-26",
+  "updated_at": "2026-12-27T14:36:35.865654+00:00",
+  "as_of": "2026-12-27",
   "count": 245,
   "documents": [
     {
@@ -249,7 +249,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-R03-OAR-2026-8086"
     },
     {
@@ -276,7 +276,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-R09-OAR-2022-0979"
     },
     {
@@ -303,7 +303,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "EPA-R09-OAR-2026-4456"
     },
     {
@@ -330,7 +330,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 2,
       "docket_id": "EPA-R06-OAR-2026-10726"
     },
     {
@@ -359,7 +359,7 @@
         "2040-AG55"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "EPA-HQ-OW-2021-0791"
     },
     {
@@ -397,7 +397,7 @@
         "0581-AE47"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "AMS_FRDOC_0001"
     },
     {
@@ -471,7 +471,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FAA-2026-2732"
     },
     {
@@ -501,7 +501,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "HHSIG-2026-0067"
     },
     {
@@ -539,7 +539,7 @@
         "1014-AA60"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "MMA-2026-0174"
     },
     {
@@ -568,7 +568,7 @@
         "0970-AD29"
       ],
       "significant": null,
-      "comments_count": 545,
+      "comments_count": 564,
       "docket_id": "HHS_FRDOC_0001"
     },
     {
@@ -633,7 +633,7 @@
       "effective_on": "2027-01-01",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NOAA-NMFS-2025-1098"
     },
     {
@@ -669,7 +669,7 @@
       "effective_on": "2027-01-01",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "NOAA-NMFS-2025-1164"
     },
     {
@@ -707,7 +707,7 @@
         "2130-AD67"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FRA-2026-3335"
     },
     {
@@ -745,7 +745,7 @@
         "1210-AC43"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 9,
       "docket_id": "EBSA-2026-0529"
     },
     {
@@ -821,7 +821,7 @@
         "2130-AD74"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FRA-2026-3341"
     },
     {
@@ -859,7 +859,7 @@
         "2130-AD72"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FRA-2026-3340"
     },
     {
@@ -897,7 +897,7 @@
         "2130-AD71"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FRA-2026-3339"
     },
     {
@@ -935,7 +935,7 @@
         "2130-AD70"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FRA-2026-3338"
     },
     {
@@ -973,7 +973,7 @@
         "2130-AD69"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FRA-2026-3337"
     },
     {
@@ -1011,7 +1011,7 @@
         "2130-AD68"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FRA-2026-3336"
     },
     {
@@ -1049,7 +1049,7 @@
         "2130-AD66"
       ],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FRA-2026-3334"
     },
     {
@@ -1087,7 +1087,7 @@
         "0584-AE71"
       ],
       "significant": true,
-      "comments_count": 2,
+      "comments_count": 7,
       "docket_id": "FNA-2026-0727"
     },
     {
@@ -1174,7 +1174,7 @@
         "0960-AJ10"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "SSA-2026-1123"
     },
     {
@@ -1266,7 +1266,7 @@
         "0910-AJ13"
       ],
       "significant": null,
-      "comments_count": 16,
+      "comments_count": 18,
       "docket_id": "FDA-2026-N-14105"
     },
     {
@@ -1304,7 +1304,7 @@
         "0648-BO41"
       ],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "NOAA-NMFS-2026-0694"
     },
     {
@@ -1378,7 +1378,7 @@
       "effective_on": "2026-12-21",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "NOAA-NMFS-2025-1164"
     },
     {
@@ -1407,7 +1407,7 @@
         "1901-AB75"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "DOE_FRDOC_0001"
     },
     {
@@ -1445,7 +1445,7 @@
         "0694-AJ87"
       ],
       "significant": true,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "BIS_FRDOC_0001"
     },
     {
@@ -1550,7 +1550,7 @@
         "1545-BR91"
       ],
       "significant": null,
-      "comments_count": 38,
+      "comments_count": 39,
       "docket_id": "IRS-2026-1321"
     },
     {
@@ -1854,7 +1854,7 @@
         "1810-AB71"
       ],
       "significant": null,
-      "comments_count": 88,
+      "comments_count": 91,
       "docket_id": "ED-2026-OESE-3303"
     },
     {
@@ -2022,7 +2022,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "EPA-R04-OAR-2026-0893"
     },
     {
@@ -2127,7 +2127,7 @@
         "1513-AD06"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "TTB-2026-0009"
     },
     {
@@ -2165,7 +2165,7 @@
         "1513-AC68"
       ],
       "significant": false,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "TTB-2026-0007"
     },
     {
@@ -2192,7 +2192,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FTC-2026-2113"
     },
     {
@@ -2219,7 +2219,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 4,
       "docket_id": "FTC-2026-2080"
     },
     {
@@ -2246,7 +2246,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FTC-2026-1915"
     },
     {
@@ -2311,7 +2311,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FAA-2026-15292"
     },
     {
@@ -2367,7 +2367,7 @@
         "1615-AD25"
       ],
       "significant": null,
-      "comments_count": 54,
+      "comments_count": 56,
       "docket_id": "USCIS-2026-0562"
     },
     {
@@ -2405,7 +2405,7 @@
         "2126-AC74"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FMCSA-2025-0104"
     },
     {
@@ -2443,7 +2443,7 @@
         "0694-AK17"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "BIS-2026-0265"
     },
     {
@@ -2519,7 +2519,7 @@
         "0910-AI70"
       ],
       "significant": false,
-      "comments_count": 354,
+      "comments_count": 442,
       "docket_id": "FDA-2018-N-4845"
     },
     {
@@ -2633,7 +2633,7 @@
         "3150-AL74"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NRC-2026-3566"
     },
     {
@@ -2741,7 +2741,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "EPA-R08-OAR-2026-1453"
     },
     {
@@ -2817,7 +2817,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 117,
+      "comments_count": 118,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -2882,7 +2882,7 @@
         "2130-AD62"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FRA-2026-3235"
     },
     {
@@ -2920,7 +2920,7 @@
         "0648-BL51"
       ],
       "significant": false,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "NOAA-NMFS-2025-1296"
     },
     {
@@ -2958,7 +2958,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 634,
+      "comments_count": 665,
       "docket_id": "ACF-2026-0958"
     },
     {
@@ -2994,7 +2994,7 @@
       "effective_on": "2026-12-11",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-12905"
     },
     {
@@ -3023,7 +3023,7 @@
         "2700-AE91"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "NASA-2026-0496"
     },
     {
@@ -3097,7 +3097,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-15298"
     },
     {
@@ -3135,7 +3135,7 @@
         "1513-AD05"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "TTB-2026-0008"
     },
     {
@@ -3173,7 +3173,7 @@
         "1513-AD17"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "TTB-2026-0013"
     },
     {
@@ -3211,7 +3211,7 @@
         "1513-AD15"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "TTB-2026-0012"
     },
     {
@@ -3249,7 +3249,7 @@
         "1513-AD12"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "TTB-2026-0011"
     },
     {
@@ -3287,7 +3287,7 @@
         "1513-AD10"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "TTB-2026-0010"
     },
     {
@@ -3379,7 +3379,7 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": 156,
+      "comments_count": 160,
       "docket_id": "FMCSA-2023-0257"
     },
     {
@@ -3433,7 +3433,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FTC-2026-2014"
     },
     {
@@ -3471,7 +3471,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15294"
     },
     {
@@ -3509,7 +3509,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15288"
     },
     {
@@ -3547,7 +3547,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-15296"
     },
     {
@@ -3585,7 +3585,7 @@
         "0581-AE60"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "AMS_FRDOC_0001"
     },
     {
@@ -3623,7 +3623,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FAA-2025-0349"
     },
     {
@@ -3690,7 +3690,7 @@
         "3038-AF84"
       ],
       "significant": null,
-      "comments_count": 14,
+      "comments_count": 16,
       "docket_id": "CFTC-2026-2476"
     },
     {
@@ -3728,7 +3728,7 @@
         "2120-AM45"
       ],
       "significant": null,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "FAA-2026-9939"
     },
     {
@@ -3766,7 +3766,7 @@
         "2120-AM44"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FAA-2026-9938"
     },
     {
@@ -3878,7 +3878,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "COE-2026-0100"
     },
     {
@@ -3954,7 +3954,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 4,
       "docket_id": "FAA-2026-15293"
     },
     {
@@ -4158,7 +4158,7 @@
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 17,
+      "comments_count": 18,
       "docket_id": "FDA-2026-N-3565"
     },
     {
@@ -4196,7 +4196,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 29164,
+      "comments_count": 30944,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -4228,7 +4228,7 @@
         "1093-AA31"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 7,
       "docket_id": "DOI-2026-0364"
     },
     {
@@ -4266,7 +4266,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15287"
     },
     {
@@ -4378,7 +4378,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15291"
     },
     {
@@ -4407,7 +4407,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 2808,
+      "comments_count": 2881,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -4445,7 +4445,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 41,
+      "comments_count": 42,
       "docket_id": "FAA-2026-15412"
     },
     {
@@ -4481,7 +4481,7 @@
       "effective_on": "2026-12-03",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FDA-2000-N-0011"
     },
     {
@@ -4519,7 +4519,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-15290"
     },
     {
@@ -4548,7 +4548,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 38,
+      "comments_count": 39,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -4577,7 +4577,7 @@
         "3206-AP15"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "OPM-2026-0465"
     },
     {
@@ -4785,7 +4785,7 @@
         "1140-AB06"
       ],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "ATF-2026-0430"
     },
     {
@@ -4823,7 +4823,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 5556,
+      "comments_count": 5900,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -4861,7 +4861,7 @@
         "1018-BJ18"
       ],
       "significant": null,
-      "comments_count": 14,
+      "comments_count": 15,
       "docket_id": "FWS-R1-ES-2026-3862"
     },
     {
@@ -4899,7 +4899,7 @@
         "1018-BH43"
       ],
       "significant": false,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FWS-R4-ES-2026-1420"
     },
     {
@@ -4966,7 +4966,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15289"
     },
     {
@@ -5107,7 +5107,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 74,
+      "comments_count": 75,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -5145,7 +5145,7 @@
         "1018-BH31"
       ],
       "significant": false,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "FWS-R1-ES-2024-0121"
     },
     {
@@ -5183,7 +5183,7 @@
         "1018-BH95"
       ],
       "significant": false,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FWS-R2-ES-2024-0158"
     },
     {
@@ -5221,7 +5221,7 @@
         "1018-BH07"
       ],
       "significant": false,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "FWS-R2-ES-2023-0254"
     },
     {
@@ -5297,7 +5297,7 @@
         "2127-AM69"
       ],
       "significant": true,
-      "comments_count": 31,
+      "comments_count": 34,
       "docket_id": "NHTSA-2026-2476"
     },
     {
@@ -5335,7 +5335,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-15285"
     },
     {
@@ -5373,7 +5373,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-13833"
     },
     {
@@ -5411,7 +5411,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-15286"
     },
     {
@@ -5449,7 +5449,7 @@
         "0648-BO32"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "NOAA-NMFS-2026-2938"
     },
     {
@@ -5514,7 +5514,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FAA-2026-13834"
     },
     {
@@ -5552,7 +5552,7 @@
         "1018-BI19"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FWS-R4-ES-2026-0892"
     },
     {
@@ -5639,7 +5639,7 @@
         "2050-AH51"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "EPA-HQ-OLEM-2026-2773"
     },
     {
@@ -5693,7 +5693,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "EPA-R03-OAR-2018-0042"
     },
     {
@@ -5785,7 +5785,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-13830"
     },
     {
@@ -5886,7 +5886,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "FAA-2026-13827"
     },
     {
@@ -5924,7 +5924,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FAA-2026-13824"
     },
     {
@@ -5962,7 +5962,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15215"
     },
     {
@@ -6000,7 +6000,7 @@
         "1018-BI86"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "FWS-R2-ES-2026-2278"
     },
     {
@@ -6038,7 +6038,7 @@
         "1018-BH42"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FWS-R4-ES-2024-0045"
     },
     {
@@ -6076,7 +6076,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 28565,
+      "comments_count": 29235,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -6143,7 +6143,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 1615,
+      "comments_count": 1624,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -6172,7 +6172,7 @@
         "2900-AS64"
       ],
       "significant": null,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "VA-2026-VHA-0496"
     },
     {
@@ -6210,7 +6210,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-13832"
     },
     {
@@ -6248,7 +6248,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 0,
+      "comments_count": 1,
       "docket_id": "FAA-2026-13825"
     },
     {
@@ -6286,7 +6286,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FAA-2026-13831"
     },
     {
@@ -6324,7 +6324,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-15115"
     },
     {
@@ -6362,7 +6362,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FAA-2026-14224"
     },
     {
@@ -6427,7 +6427,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 4,
+      "comments_count": 5,
       "docket_id": "FAA-2026-13826"
     },
     {
@@ -6503,7 +6503,7 @@
         "1018-BH87"
       ],
       "significant": false,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "FWS-R2-ES-2026-1651"
     },
     {
@@ -6541,7 +6541,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 3027,
+      "comments_count": 3057,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -6608,7 +6608,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 44,
+      "comments_count": 46,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -6789,7 +6789,7 @@
         "2900-AS94"
       ],
       "significant": null,
-      "comments_count": 16,
+      "comments_count": 17,
       "docket_id": "VA-2026-VBA-0463"
     },
     {
@@ -6894,7 +6894,7 @@
         "0694-AK50"
       ],
       "significant": null,
-      "comments_count": 36,
+      "comments_count": 39,
       "docket_id": "BIS-2026-0628"
     },
     {
@@ -6935,7 +6935,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 80,
+      "comments_count": 83,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -6971,7 +6971,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "EBSA-2026-0397"
     },
     {
@@ -7123,7 +7123,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1287,
+      "comments_count": 1295,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -7161,7 +7161,7 @@
         "0910-AI91"
       ],
       "significant": true,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "FDA-2025-N-2699"
     },
     {
@@ -7465,7 +7465,7 @@
         "2120-AA66"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FAA-2026-5281"
     },
     {
@@ -7680,7 +7680,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FDA-2026-N-12508"
     },
     {
@@ -7830,7 +7830,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 84,
+      "comments_count": 85,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -7906,7 +7906,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 63944,
+      "comments_count": 64997,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -7944,7 +7944,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 35127,
+      "comments_count": 35403,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -7982,7 +7982,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 32,
+      "comments_count": 33,
       "docket_id": "CMS-2026-2344"
     },
     {
@@ -8058,7 +8058,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 19,
+      "comments_count": 20,
       "docket_id": "FNA-2026-0595"
     },
     {
@@ -8268,7 +8268,7 @@
         "0910-AJ34"
       ],
       "significant": null,
-      "comments_count": 39,
+      "comments_count": 40,
       "docket_id": "FDA-2026-N-10832"
     },
     {
@@ -8326,7 +8326,7 @@
         "0930-AA41"
       ],
       "significant": null,
-      "comments_count": 14,
+      "comments_count": 16,
       "docket_id": "SAMHSA-2026-0001"
     },
     {
