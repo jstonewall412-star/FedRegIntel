@@ -1,8 +1,37 @@
 {
-  "updated_at": "2026-12-30T15:13:44.368490+00:00",
-  "as_of": "2026-12-30",
-  "count": 231,
+  "updated_at": "2026-12-31T15:18:58.465104+00:00",
+  "as_of": "2026-12-31",
+  "count": 228,
   "documents": [
+    {
+      "title": "Endorsement of American Society of Mechanical Engineers Code Case N-883-2",
+      "type": "Proposed Rule",
+      "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is considering an amendment to its regulations in 10 CFR 50.55a, \"Codes and Standards,\" to endorse American Society of Mechanical Engineers (ASME) Boiler and Pressure Vessel Code, Section III, \"Rules for Construction of Nuclear Facility Components,\" Code Case (CC) N-883, \"Construction of Items Prior to the Establishment of a Section III, Division 1 or Division 5 Owner,\" Revision 2 (N-883-2). In conjunction with this effort, the NRC is requesting public comment on a draft interim staff guidance (ISG), DRIS/DARL-XX-ISG-YYYY, titled \"Fabrication of ASME Code Stamped Components Prior to the Designation of an Owner.\" The ISG provides an acceptance process for components fabricated under ASME CC N-883-2 before an Owner (licensee or license applicant) has been designated. This advance notice of proposed rulemaking is intended to increase regulatory transparency, solicit early public input, and identify a pathway to enable the future deployment of nuclear reactors by providing a clear regulatory framework for the early procurement of ASME code stamped components fabricated under ASME CC N-883-2. The NRC is soliciting public comment on the contemplated action and invites stakeholders and interested persons to participate.",
+      "document_number": "2026-26594",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26594/endorsement-of-american-society-of-mechanical-engineers-code-case-n-883-2",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-31/pdf/2026-26594.pdf",
+      "publication_date": "2026-12-31",
+      "agencies": [
+        {
+          "raw_name": "NUCLEAR REGULATORY COMMISSION",
+          "name": "Nuclear Regulatory Commission",
+          "id": 383,
+          "url": "https://www.federalregister.gov/agencies/nuclear-regulatory-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/383",
+          "parent_id": null,
+          "slug": "nuclear-regulatory-commission"
+        }
+      ],
+      "comments_close_on": "2027-03-01",
+      "comment_url": "http://www.regulations.gov/commenton/NRC_FRDOC_0001-11027",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "3150-AL73"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "NRC_FRDOC_0001"
+    },
     {
       "title": "Airworthiness Directives; General Electric Company GE Aerospace Engines",
       "type": "Proposed Rule",
@@ -32,14 +61,14 @@
         }
       ],
       "comments_close_on": "2027-02-16",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15326-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 1,
+      "docket_id": "FAA-2026-15326"
     },
     {
       "title": "Form 990 Fiscal Sponsorship Reporting",
@@ -70,14 +99,14 @@
         }
       ],
       "comments_close_on": "2027-03-01",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/IRS-2026-1486-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "1545-BS21"
       ],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 1,
+      "docket_id": "IRS-2026-1486"
     },
     {
       "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
@@ -103,7 +132,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": null,
+      "comments_count": 0,
       "docket_id": null
     },
     {
@@ -126,14 +155,14 @@
         }
       ],
       "comments_close_on": "2027-03-15",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/ED-2026-OSERS-3763-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "1820-AB84"
       ],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 7,
+      "docket_id": "ED-2026-OSERS-3763"
     },
     {
       "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
@@ -159,7 +188,7 @@
       "effective_on": "2027-01-28",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": null,
+      "comments_count": 0,
       "docket_id": null
     },
     {
@@ -186,7 +215,7 @@
       "effective_on": "2027-01-28",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": null,
+      "comments_count": 0,
       "docket_id": null
     },
     {
@@ -224,8 +253,8 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 0,
+      "docket_id": "FMCSA-2023-0257"
     },
     {
       "title": "Securing the United States Bulk-Power System",
@@ -247,14 +276,14 @@
         }
       ],
       "comments_close_on": "2027-03-01",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/DOE-HQ-2026-1123-0195",
       "effective_on": null,
       "regulation_id_numbers": [
         "1901-AB79"
       ],
       "significant": null,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 7,
+      "docket_id": "DOE-HQ-2026-1123"
     },
     {
       "title": "Airworthiness Directives; Airbus SAS Airplanes",
@@ -285,14 +314,14 @@
         }
       ],
       "comments_close_on": "2027-02-12",
-      "comment_url": null,
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15300-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": null,
-      "docket_id": null
+      "comments_count": 1,
+      "docket_id": "FAA-2026-15300"
     },
     {
       "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
@@ -347,7 +376,7 @@
         "0960-AJ01"
       ],
       "significant": true,
-      "comments_count": 2,
+      "comments_count": 7,
       "docket_id": "SSA-2025-0816"
     },
     {
@@ -448,7 +477,7 @@
         "1218-AD46"
       ],
       "significant": false,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "OSHA-2026-0199"
     },
     {
@@ -524,7 +553,7 @@
         "1004-AF55"
       ],
       "significant": null,
-      "comments_count": 40,
+      "comments_count": 75,
       "docket_id": "BLM-2026-0365"
     },
     {
@@ -589,7 +618,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "EPA-R05-OAR-2024-0546"
     },
     {
@@ -726,7 +755,7 @@
         "2040-AG55"
       ],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "EPA-HQ-OW-2021-0791"
     },
     {
@@ -935,7 +964,7 @@
         "0970-AD29"
       ],
       "significant": null,
-      "comments_count": 605,
+      "comments_count": 618,
       "docket_id": "HHS_FRDOC_0001"
     },
     {
@@ -1036,7 +1065,7 @@
       "effective_on": "2027-01-01",
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "NOAA-NMFS-2025-1164"
     },
     {
@@ -1112,7 +1141,7 @@
         "1210-AC43"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "EBSA-2026-0529"
     },
     {
@@ -1302,7 +1331,7 @@
         "2130-AD70"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FRA-2026-3338"
     },
     {
@@ -1454,7 +1483,7 @@
         "0584-AE71"
       ],
       "significant": true,
-      "comments_count": 15,
+      "comments_count": 20,
       "docket_id": "FNA-2026-0727"
     },
     {
@@ -1671,7 +1700,7 @@
         "0648-BO41"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "NOAA-NMFS-2026-0694"
     },
     {
@@ -1774,7 +1803,7 @@
         "1901-AB75"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 14,
       "docket_id": "DOE-HQ-2025-0244"
     },
     {
@@ -1879,7 +1908,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "FNA-2026-0892"
     },
     {
@@ -1917,7 +1946,7 @@
         "1545-BR91"
       ],
       "significant": null,
-      "comments_count": 49,
+      "comments_count": 54,
       "docket_id": "IRS-2026-1321"
     },
     {
@@ -2532,7 +2561,7 @@
         "1513-AC68"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "TTB-2026-0007"
     },
     {
@@ -2707,7 +2736,7 @@
         "1615-AD25"
       ],
       "significant": null,
-      "comments_count": 63,
+      "comments_count": 65,
       "docket_id": "USCIS-2026-0562"
     },
     {
@@ -2787,44 +2816,6 @@
       "docket_id": "BIS-2026-0265"
     },
     {
-      "title": "Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan",
-      "type": "Proposed Rule",
-      "abstract": "NMFS proposes regulations to implement Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan (FMP). This framework would modify the in-season and post-season accountability measures for the commercial scup fishery. The purpose of this action is to increase flexibility and provide the commercial scup industry with greater opportunities to harvest more of the available commercial quota without risking the sustainability of the scup stock.",
-      "document_number": "2026-25441",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25441/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25441.pdf",
-      "publication_date": "2026-12-15",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-30",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2707-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0648-BO68"
-      ],
-      "significant": null,
-      "comments_count": 8,
-      "docket_id": "NOAA-NMFS-2026-2707"
-    },
-    {
       "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
       "type": "Proposed Rule",
       "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is proposing to amend the list of bulk drug substances that can be used in compounding under section 503A of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (the 503A Bulks List). Based on the results of FDA's scientific evaluations of information available at this time, and consultation with the Pharmacy Compounding Advisory Committee (PCAC) and the United States Pharmacopeia (USP) Convention, Incorporated, this proposed rule would add two substances to the 503A Bulks List, remove two substances, not include seventeen others, and make a technical amendment.",
@@ -2859,7 +2850,7 @@
         "0910-AI70"
       ],
       "significant": false,
-      "comments_count": 600,
+      "comments_count": 620,
       "docket_id": "FDA-2018-N-4845"
     },
     {
@@ -3271,7 +3262,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 804,
+      "comments_count": 832,
       "docket_id": "ACF-2026-0958"
     },
     {
@@ -3692,7 +3683,7 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": 179,
+      "comments_count": 193,
       "docket_id": "FMCSA-2023-0257"
     },
     {
@@ -4003,7 +3994,7 @@
         "3038-AF84"
       ],
       "significant": null,
-      "comments_count": 17,
+      "comments_count": 19,
       "docket_id": "CFTC-2026-2476"
     },
     {
@@ -4117,7 +4108,7 @@
         "0648-BO62"
       ],
       "significant": null,
-      "comments_count": 18,
+      "comments_count": 19,
       "docket_id": "NOAA-NMFS-2026-2542"
     },
     {
@@ -4296,7 +4287,7 @@
         "2070-AL35"
       ],
       "significant": null,
-      "comments_count": 10,
+      "comments_count": 11,
       "docket_id": "EPA-HQ-OPPT-2023-0360"
     },
     {
@@ -4509,7 +4500,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 33810,
+      "comments_count": 34469,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -4653,7 +4644,7 @@
         "1506-AB79"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FINCEN-2026-0331"
     },
     {
@@ -4720,7 +4711,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 3219,
+      "comments_count": 3371,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -4861,7 +4852,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 42,
+      "comments_count": 44,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -4890,7 +4881,7 @@
         "3206-AP15"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "OPM-2026-0465"
     },
     {
@@ -4957,7 +4948,7 @@
         "1212-AB66"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "PBGC-2026-0232"
     },
     {
@@ -4993,7 +4984,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "NOAA-NMFS-2026-2278"
     },
     {
@@ -5136,7 +5127,7 @@
         "0648-BO54"
       ],
       "significant": null,
-      "comments_count": 6211,
+      "comments_count": 6322,
       "docket_id": "NOAA-NOS-2026-1718"
     },
     {
@@ -5212,7 +5203,7 @@
         "1018-BH43"
       ],
       "significant": false,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "FWS-R4-ES-2026-1420"
     },
     {
@@ -5283,42 +5274,6 @@
       "docket_id": "FAA-2026-15289"
     },
     {
-      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
-      "type": "Proposed Rule",
-      "abstract": "NMFS proposes 2027 and 2028 harvest specifications, apportionments, and Pacific halibut prohibited species catch (PSC) limits for the groundfish fishery of the Gulf of Alaska (GOA). This action is necessary to establish harvest limits for groundfish during the 2027 and 2028 fishing years and to accomplish the goals and objectives of the Fishery Management Plan for the Groundfish fisheries of the Gulf of Alaska (FMP). The 2027 harvest specifications supersede those previously set in the final 2026 and 2027 harvest specifications, and the 2028 harvest specifications will be superseded in early 2028 when the final 2028 and 2029 harvest specifications are published. The intended effect of this action is to conserve and manage the groundfish resources in the GOA in accordance with the Magnuson-Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act).",
-      "document_number": "2026-24248",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24248/fisheries-of-the-exclusive-economic-zone-off-alaska-gulf-of-alaska-2027-and-2028-harvest",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24248.pdf",
-      "publication_date": "2026-11-30",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-30",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-3301-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [],
-      "significant": null,
-      "comments_count": 6,
-      "docket_id": "NOAA-NMFS-2026-3301"
-    },
-    {
       "title": "Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period",
       "type": "Proposed Rule",
       "abstract": "The FDIC is extending the public comment period on the proposed rule \"Large-Bank Deposit Insurance Determination Modernization,\" which was published in the Federal Register on November 4, 2026. The FDIC is extending the public comment period from January 4, 2027, to February 3, 2027, to provide interested parties with additional time to analyze the proposal and prepare comments.",
@@ -5346,44 +5301,6 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": null
-    },
-    {
-      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
-      "type": "Proposed Rule",
-      "abstract": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
-      "document_number": "2026-24239",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24239.pdf",
-      "publication_date": "2026-11-30",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "name": "Health and Human Services Department",
-          "id": 221,
-          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
-          "parent_id": null,
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "raw_name": "Administration for Children and Families",
-          "name": "Children and Families Administration",
-          "id": 49,
-          "url": "https://www.federalregister.gov/agencies/children-and-families-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/49",
-          "parent_id": 221,
-          "slug": "children-and-families-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-30",
-      "comment_url": "http://www.regulations.gov/commenton/ACF-2026-0793-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0970-AD45"
-      ],
-      "significant": null,
-      "comments_count": 142,
-      "docket_id": "ACF-2026-0793"
     },
     {
       "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With a Section 4(d) Rule for Blanding's Turtle",
@@ -5420,7 +5337,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 79,
+      "comments_count": 80,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -5800,7 +5717,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 6,
+      "comments_count": 7,
       "docket_id": "FAA-2026-13834"
     },
     {
@@ -5838,7 +5755,7 @@
         "1018-BI19"
       ],
       "significant": false,
-      "comments_count": 8,
+      "comments_count": 9,
       "docket_id": "FWS-R4-ES-2026-0892"
     },
     {
@@ -6160,7 +6077,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 31583,
+      "comments_count": 33018,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -6227,7 +6144,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 1640,
+      "comments_count": 1665,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -6625,7 +6542,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 3137,
+      "comments_count": 3160,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -6692,7 +6609,7 @@
         "1506-AB78"
       ],
       "significant": null,
-      "comments_count": 49,
+      "comments_count": 50,
       "docket_id": "FINCEN-2026-0298"
     },
     {
@@ -7019,7 +6936,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 85,
+      "comments_count": 87,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -7131,7 +7048,7 @@
         "2120-AM16"
       ],
       "significant": null,
-      "comments_count": 12,
+      "comments_count": 13,
       "docket_id": "FAA-2026-3538"
     },
     {
@@ -7207,7 +7124,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1321,
+      "comments_count": 1335,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -7509,7 +7426,7 @@
         "1205-AC31"
       ],
       "significant": null,
-      "comments_count": 94,
+      "comments_count": 98,
       "docket_id": "ETA-2026-0100"
     },
     {
@@ -7547,7 +7464,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 71079,
+      "comments_count": 71848,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -7623,7 +7540,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 35,
+      "comments_count": 40,
       "docket_id": "CMS-2026-2344"
     },
     {
@@ -7737,7 +7654,7 @@
         "2133-AC01"
       ],
       "significant": true,
-      "comments_count": 66,
+      "comments_count": 68,
       "docket_id": "MARAD-2026-0728"
     },
     {
@@ -7871,7 +7788,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 21,
+      "comments_count": 22,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -7983,44 +7900,6 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": "USCG-2026-0376"
-    },
-    {
-      "title": "Clarification of Certain Mariner Training Requirements",
-      "type": "Proposed Rule",
-      "abstract": "The Coast Guard proposes removing six requirements related to endorsements for the International Convention on Standards of Training, Certification, and Watchkeeping for Seafarers, 1978, as amended, and the Seafarer's Training, Certification, and Watchkeeping Code. Changes would affect Masters and Officers in Charge of a Navigational Watch of less than 500 GT in near-coastal waters; Officers in Charge of an Engineering Watch, Designated Duty Engineers, and Electro-technical Ratings of 750 kW/1,000 HP or more. This proposed action includes technical revisions to remove duplicative or outdated language from the regulatory text, reduces regulatory burdens, and promotes equivalent compliance standards with international requirements.",
-      "document_number": "2026-20087",
-      "html_url": "https://www.federalregister.gov/documents/2026/10/01/2026-20087/clarification-of-certain-mariner-training-requirements",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/pdf/2026-20087.pdf",
-      "publication_date": "2026-10-01",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": "2026-12-30",
-      "comment_url": "http://www.regulations.gov/commenton/USCG-2025-0392-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1625-AC48"
-      ],
-      "significant": true,
-      "comments_count": 16,
-      "docket_id": "USCG-2025-0392"
     }
   ]
 }
