@@ -1,37 +1,21 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T15:19:03.320397+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:51:03.364048+00:00",
   "posts": [
     {
       "kind": "trending",
-      "document_number": "2026-22860",
-      "url": "https://fedregintel.com/rules/2026-22860/",
-      "x": "📈 Gaining public comments (+769 since yesterday): Land Management Bureau's proposed rule, \"Revision of Regulations for Planning, Programming,…\". 71,848 public comments posted on Regulations.gov so far. Comments close Jan 11. Read it and weigh in: https://fedregintel.com/rules/2026-22860/",
-      "bluesky": "📈 Gaining public comments (+769 since yesterday): Land Management Bureau's proposed rule, \"Revision of Regulations for Planning, Programming, Budgeting\". 71,848 public comments posted on Regulations.gov so far. Comments close Jan 11. Read it and weigh in: https://fedregintel.com/rules/2026-22860/",
-      "long": "📈 Gaining public comments (+769 since yesterday): Land Management Bureau's proposed rule, \"Revision of Regulations for Planning, Programming, Budgeting\". 71,848 public comments posted on Regulations.gov so far. Comments close Jan 11. The page links the official document and the comment form: https://fedregintel.com/rules/2026-22860/",
-      "youtube": "📈 Gaining comments (+769 since yesterday): Land Management Bureau's proposed rule, \"Revision of Regulations for Planning, Programming, Budgeting.\" 71,848 public comments on Regulations.gov. Comments close Jan 11. https://fedregintel.com/rules/2026-22860/",
-      "x_length": 280
-    },
-    {
-      "kind": "deadline",
-      "document_number": "2026-24348",
-      "url": "https://fedregintel.com/rules/2026-24348/",
-      "x": "⏰ Comment period closes today: National Oceanic and Atmospheric Administration's proposed rule, \"Coastal Zone Management Act…\". 6,322 public comments posted on Regulations.gov so far. Comments close Dec 31. Read it and weigh in: https://fedregintel.com/rules/2026-24348/",
-      "bluesky": "⏰ Comment period closes today: National Oceanic and Atmospheric Administration's proposed rule, \"Coastal Zone Management Act Regulations Governing the…\". 6,322 public comments posted on Regulations.gov so far. Comments close Dec 31. Read it and weigh in: https://fedregintel.com/rules/2026-24348/",
-      "long": "⏰ Comment period closes today: National Oceanic and Atmospheric Administration's proposed rule, \"Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement\". 6,322 public comments posted on Regulations.gov so far. Comments close Dec 31. The page links the official document and the comment form: https://fedregintel.com/rules/2026-24348/",
-      "youtube": "⏰ Closing Dec 31: National Oceanic and Atmospheric Administration's proposed rule, \"Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement.\" 6,322 public comments on Regulations.gov. https://fedregintel.com/rules/2026-24348/",
-      "x_length": 262
+      "document_number": "2026-22812",
+      "url": "https://fedregintel.com/rules/2026-22812/",
+      "x": "📈 Gaining public comments (+7,236 since yesterday): Centers for Medicare & Medicaid Services's proposed rule, \"Medicare and Medicaid…\". 59,781 public comments posted on Regulations.gov so far. Comments close Jan 11. Read it and weigh in: https://fedregintel.com/rules/2026-22812/",
+      "bluesky": "📈 Gaining public comments (+7,236 since yesterday): Centers for Medicare & Medicaid Services's proposed rule, \"Medicare and Medicaid Programs; Cutting…\". 59,781 public comments posted on Regulations.gov so far. Comments close Jan 11. Read it and weigh in: https://fedregintel.com/rules/2026-22812/",
+      "long": "📈 Gaining public comments (+7,236 since yesterday): Centers for Medicare & Medicaid Services's proposed rule, \"Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care\". 59,781 public comments posted on Regulations.gov so far. Comments close Jan 11. The page links the official document and the comment form: https://fedregintel.com/rules/2026-22812/",
+      "youtube": "📈 Gaining comments (+7,236 since yesterday): Centers for Medicare & Medicaid Services's proposed rule, \"Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care.\" 59,781 public comments on Regulations.gov. Comments close Jan 11. https://fedregintel.com/rules/2026-22812/",
+      "x_length": 271
     }
   ],
-  "youtube": "Today's federal rules to watch 🗳\n\n📈 Gaining comments (+769 since yesterday): Land Management Bureau's proposed rule, \"Revision of Regulations for Planning, Programming, Budgeting.\" 71,848 public comments on Regulations.gov. Comments close Jan 11. https://fedregintel.com/rules/2026-22860/\n\n⏰ Closing Dec 31: National Oceanic and Atmospheric Administration's proposed rule, \"Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement.\" 6,322 public comments on Regulations.gov. https://fedregintel.com/rules/2026-24348/\n\nEvery rule open for comment, by deadline: https://fedregintel.com/rules/",
+  "youtube": "Today's federal rules to watch 🗳\n\n📈 Gaining comments (+7,236 since yesterday): Centers for Medicare & Medicaid Services's proposed rule, \"Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care.\" 59,781 public comments on Regulations.gov. Comments close Jan 11. https://fedregintel.com/rules/2026-22812/\n\nEvery rule open for comment, by deadline: https://fedregintel.com/rules/",
   "posted": {},
   "history": [
-    {
-      "date": "2026-12-01",
-      "trending": [
-        "2026-22936"
-      ]
-    },
     {
       "date": "2026-12-02",
       "trending": [
@@ -210,6 +194,12 @@
       "date": "2026-12-31",
       "trending": [
         "2026-22860"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "trending": [
+        "2026-22812"
       ]
     }
   ]

@@ -1,8 +1,165 @@
 {
-  "updated_at": "2026-12-31T15:18:58.465104+00:00",
-  "as_of": "2026-12-31",
-  "count": 228,
+  "updated_at": "2027-01-01T15:50:59.433779+00:00",
+  "as_of": "2027-01-01",
+  "count": 231,
   "documents": [
+    {
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "type": "Proposed Rule",
+      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for certain The Boeing Company Model 737-700, -700C, -800, -900, and - 900ER series airplanes. This proposed AD was prompted by a determination that new or more restrictive airworthiness limitations are necessary. This proposed AD would require revising the existing maintenance or inspection program, as applicable, to incorporate new or more restrictive airworthiness limitations. The FAA is proposing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-26711",
+      "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26711/airworthiness-directives-the-boeing-company-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26711.pdf",
+      "publication_date": "2027-01-04",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-18",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Petition for Partial Rule Exemption by Dover Fueling Solutions",
+      "type": "Proposed Rule",
+      "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Dover Fueling Solutions and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "document_number": "2026-26706",
+      "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26706/petition-for-partial-rule-exemption-by-dover-fueling-solutions",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26706.pdf",
+      "publication_date": "2027-01-04",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL TRADE COMMISSION",
+          "name": "Federal Trade Commission",
+          "id": 192,
+          "url": "https://www.federalregister.gov/agencies/federal-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/192",
+          "parent_id": null,
+          "slug": "federal-trade-commission"
+        }
+      ],
+      "comments_close_on": "2027-02-03",
+      "comment_url": null,
+      "effective_on": null,
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Eliminating Accessibility Barriers",
+      "type": "Proposed Rule",
+      "abstract": "In this document, the Consumer and Governmental Affairs Bureau (Bureau) extends the comment and reply comment periods of the Notice of Proposed Rulemaking (NPRM) previously released in the Federal Register to give commenters more time to develop more comprehensive responses.",
+      "document_number": "2026-26700",
+      "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26700/eliminating-accessibility-barriers",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26700.pdf",
+      "publication_date": "2027-01-04",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "comments_close_on": "2027-02-23",
+      "comment_url": null,
+      "effective_on": "2026-12-11",
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards; Extension of Comment Period",
+      "type": "Proposed Rule",
+      "abstract": "The Environmental Protection Agency (EPA) is extending the comment period for a proposed rule that published on December 4, 2026. The current comment period for the proposed rule is set to end on January 4, 2027. In response to a request from a stakeholder, the EPA is extending the comment period for the proposed action to January 19, 2027.",
+      "document_number": "2026-26674",
+      "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26674/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26674.pdf",
+      "publication_date": "2027-01-04",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "comments_close_on": "2027-01-19",
+      "comment_url": null,
+      "effective_on": "2026-12-04",
+      "regulation_id_numbers": [],
+      "significant": null,
+      "comments_count": null,
+      "docket_id": null
+    },
+    {
+      "title": "Limitation on Deduction for Business Interest Expense",
+      "type": "Proposed Rule",
+      "abstract": "This notice of proposed rulemaking provides proposed rules addressing the limitation on the deduction for business interest expense to reflect recent legislative changes. This document also withdraws a portion of a notice of proposed rulemaking published in the Proposed Rules section of the Federal Register on September 14, 2020. The proposed regulations would affect taxpayers with business interest expense.",
+      "document_number": "2026-26614",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-31/pdf/2026-26614.pdf",
+      "publication_date": "2026-12-31",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Internal Revenue Service",
+          "name": "Internal Revenue Service",
+          "id": 254,
+          "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+          "parent_id": 497,
+          "slug": "internal-revenue-service"
+        }
+      ],
+      "comments_close_on": "2027-03-01",
+      "comment_url": "http://www.regulations.gov/commenton/IRS-2026-1519-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1545-BR92"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "IRS-2026-1519"
+    },
     {
       "title": "Endorsement of American Society of Mechanical Engineers Code Case N-883-2",
       "type": "Proposed Rule",
@@ -23,14 +180,14 @@
         }
       ],
       "comments_close_on": "2027-03-01",
-      "comment_url": "http://www.regulations.gov/commenton/NRC_FRDOC_0001-11027",
+      "comment_url": "http://www.regulations.gov/commenton/NRC-2026-2938-0001",
       "effective_on": null,
       "regulation_id_numbers": [
         "3150-AL73"
       ],
       "significant": null,
       "comments_count": 0,
-      "docket_id": "NRC_FRDOC_0001"
+      "docket_id": "NRC-2026-2938"
     },
     {
       "title": "Airworthiness Directives; General Electric Company GE Aerospace Engines",
@@ -105,8 +262,84 @@
         "1545-BS21"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 4,
       "docket_id": "IRS-2026-1486"
+    },
+    {
+      "title": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+      "type": "Proposed Rule",
+      "abstract": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation. The proposed regulations would affect taxpayers that claim the foreign tax credit and sell or exchange certain inventory property outside the United States using a foreign office or fixed place of business.",
+      "document_number": "2026-26556",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26556.pdf",
+      "publication_date": "2026-12-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Internal Revenue Service",
+          "name": "Internal Revenue Service",
+          "id": 254,
+          "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+          "parent_id": 497,
+          "slug": "internal-revenue-service"
+        }
+      ],
+      "comments_close_on": "2027-03-01",
+      "comment_url": "http://www.regulations.gov/commenton/IRS-2026-1487-0001",
+      "effective_on": null,
+      "regulation_id_numbers": [
+        "1545-BR88"
+      ],
+      "significant": null,
+      "comments_count": 2,
+      "docket_id": "IRS-2026-1487"
+    },
+    {
+      "title": "Uniform Compliance Date for Food Labeling Regulations",
+      "type": "Rule",
+      "abstract": "FSIS is establishing January 1, 2030, as the uniform compliance date for new meat and poultry product labeling regulations that will be issued between January 1, 2027, and December 31, 2028. FSIS periodically announces uniform compliance dates for new meat and poultry product labeling regulations to minimize the economic impact of label changes.",
+      "document_number": "2026-26549",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26549/uniform-compliance-date-for-food-labeling-regulations",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26549.pdf",
+      "publication_date": "2026-12-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Food Safety and Inspection Service",
+          "name": "Food Safety and Inspection Service",
+          "id": 201,
+          "url": "https://www.federalregister.gov/agencies/food-safety-and-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/201",
+          "parent_id": 12,
+          "slug": "food-safety-and-inspection-service"
+        }
+      ],
+      "comments_close_on": "2027-01-29",
+      "comment_url": "http://www.regulations.gov/commenton/FSIS-2022-0016-0016",
+      "effective_on": "2026-12-30",
+      "regulation_id_numbers": [
+        "0583-AD77"
+      ],
+      "significant": null,
+      "comments_count": 0,
+      "docket_id": "FSIS-2022-0016"
     },
     {
       "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
@@ -161,7 +394,7 @@
         "1820-AB84"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 12,
       "docket_id": "ED-2026-OSERS-3763"
     },
     {
@@ -183,9 +416,9 @@
           "slug": "federal-communications-commission"
         }
       ],
-      "comments_close_on": "2027-03-01",
+      "comments_close_on": "2027-01-28",
       "comment_url": null,
-      "effective_on": "2027-01-28",
+      "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
       "comments_count": 0,
@@ -210,9 +443,9 @@
           "slug": "federal-communications-commission"
         }
       ],
-      "comments_close_on": "2027-03-01",
+      "comments_close_on": "2027-01-28",
       "comment_url": null,
-      "effective_on": "2027-01-28",
+      "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
       "comments_count": 0,
@@ -286,6 +519,44 @@
       "docket_id": "DOE-HQ-2026-1123"
     },
     {
+      "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+      "type": "Rule",
+      "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 429 helicopters. This AD was prompted by a report of a main rotor blade (MRB) contacting the tail rotor driveshaft cover during hover maneuvers. This AD requires replacing an affected cyclic stick stop assembly with a new cyclic stick stop assembly. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-26449",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26449/airworthiness-directives-bell-textron-canada-limited-helicopters",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26449.pdf",
+      "publication_date": "2026-12-29",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-12",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15323-0001",
+      "effective_on": "2027-01-13",
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 1,
+      "docket_id": "FAA-2026-15323"
+    },
+    {
       "title": "Airworthiness Directives; Airbus SAS Airplanes",
       "type": "Proposed Rule",
       "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2025-07-05, which applies to certain Airbus SAS Model A350-941 and - 1041 airplanes. AD 2025-07-05 requires an inspection of the affected parts (forward (FWD) cargo door surrounding (CDS) piano hinges 2 and 3), and applicable corrective actions. Since the FAA issued AD 2025-07- 05, findings of sheared fasteners on FWD and AFT CDS at the lower flanges of piano hinges 2 and 3 were reported, which led to identification of additional areas which may be affected by the same unsafe condition and a determination that all Model A350-941 and -1041 airplanes must be inspected. This proposed AD would continue to require the actions in AD 2025-07-05 and would require the inspection to be repetitive and performed on additional affected parts and on additional airplanes. The FAA is proposing this AD to address the unsafe condition on these products.",
@@ -322,6 +593,82 @@
       "significant": false,
       "comments_count": 1,
       "docket_id": "FAA-2026-15300"
+    },
+    {
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "type": "Rule",
+      "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 737-700 and -800 series airplanes. This AD was prompted by a determination that existing inspections are inadequate to detect potential skin cracking on airplanes with an internal doubler modification configuration. This AD requires repetitive post-modification high frequency eddy current (HFEC) and medium frequency eddy current (MFEC) inspections of the fuselage skin for any crack and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-26392",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26392/airworthiness-directives-the-boeing-company-airplanes",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26392.pdf",
+      "publication_date": "2026-12-29",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-12",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15322-0001",
+      "effective_on": "2027-01-13",
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 1,
+      "docket_id": "FAA-2026-15322"
+    },
+    {
+      "title": "Airworthiness Directives; Acro Aircraft Seating Limited Seats",
+      "type": "Rule",
+      "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain Acro Aircraft Seating Limited Series 9 passenger seats. This AD was prompted by reports of seatback pivot bolts found to have loosened over time. This AD requires repetitive inspections of seat back bolts for correct torque and retorque as applicable, repetitively making sure the bolt position paint mark is clear and lined up, and modification of all affected seats. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "document_number": "2026-26391",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26391/airworthiness-directives-acro-aircraft-seating-limited-seats",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26391.pdf",
+      "publication_date": "2026-12-29",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Aviation Administration",
+          "name": "Federal Aviation Administration",
+          "id": 159,
+          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
+          "parent_id": 492,
+          "slug": "federal-aviation-administration"
+        }
+      ],
+      "comments_close_on": "2027-02-12",
+      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-15321-0001",
+      "effective_on": "2027-01-13",
+      "regulation_id_numbers": [
+        "2120-AA64"
+      ],
+      "significant": false,
+      "comments_count": 1,
+      "docket_id": "FAA-2026-15321"
     },
     {
       "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
@@ -376,7 +723,7 @@
         "0960-AJ01"
       ],
       "significant": true,
-      "comments_count": 7,
+      "comments_count": 10,
       "docket_id": "SSA-2025-0816"
     },
     {
@@ -553,7 +900,7 @@
         "1004-AF55"
       ],
       "significant": null,
-      "comments_count": 75,
+      "comments_count": 92,
       "docket_id": "BLM-2026-0365"
     },
     {
@@ -755,7 +1102,7 @@
         "2040-AG55"
       ],
       "significant": null,
-      "comments_count": 9,
+      "comments_count": 10,
       "docket_id": "EPA-HQ-OW-2021-0791"
     },
     {
@@ -935,7 +1282,7 @@
         "1014-AA60"
       ],
       "significant": false,
-      "comments_count": 3,
+      "comments_count": 4,
       "docket_id": "MMA-2026-0174"
     },
     {
@@ -964,7 +1311,7 @@
         "0970-AD29"
       ],
       "significant": null,
-      "comments_count": 618,
+      "comments_count": 620,
       "docket_id": "HHS_FRDOC_0001"
     },
     {
@@ -1103,7 +1450,7 @@
         "2130-AD67"
       ],
       "significant": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "docket_id": "FRA-2026-3335"
     },
     {
@@ -1331,7 +1678,7 @@
         "2130-AD70"
       ],
       "significant": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "docket_id": "FRA-2026-3338"
     },
     {
@@ -1483,7 +1830,7 @@
         "0584-AE71"
       ],
       "significant": true,
-      "comments_count": 20,
+      "comments_count": 21,
       "docket_id": "FNA-2026-0727"
     },
     {
@@ -1803,7 +2150,7 @@
         "1901-AB75"
       ],
       "significant": null,
-      "comments_count": 14,
+      "comments_count": 16,
       "docket_id": "DOE-HQ-2025-0244"
     },
     {
@@ -1908,7 +2255,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 11,
+      "comments_count": 13,
       "docket_id": "FNA-2026-0892"
     },
     {
@@ -1946,7 +2293,7 @@
         "1545-BR91"
       ],
       "significant": null,
-      "comments_count": 54,
+      "comments_count": 55,
       "docket_id": "IRS-2026-1321"
     },
     {
@@ -2250,7 +2597,7 @@
         "1810-AB71"
       ],
       "significant": null,
-      "comments_count": 98,
+      "comments_count": 110,
       "docket_id": "ED-2026-OESE-3303"
     },
     {
@@ -2449,44 +2796,6 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": null
-    },
-    {
-      "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
-      "type": "Proposed Rule",
-      "abstract": "The Coast Guard is proposing to establish a temporary safety zone for certain navigable waters offshore from Miami Beach. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards created by the Red Bull Wings Cup World Final. This proposed rulemaking would prohibit persons and vessels from being in the safety zone unless specifically authorized by the Captain of the Port, Sector Miami. We invite your comments on this proposed rulemaking.",
-      "document_number": "2026-25564",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25564/safety-zone-red-bull-wings-cup-world-final-miami-beach-miami-fl",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25564.pdf",
-      "publication_date": "2026-12-16",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": "2026-12-31",
-      "comment_url": "http://www.regulations.gov/commenton/USCG-2026-1469-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1625-AA00"
-      ],
-      "significant": false,
-      "comments_count": 2,
-      "docket_id": "USCG-2026-1469"
     },
     {
       "title": "Proposed Establishment of the Pocket Peak Viticultural Area",
@@ -2736,7 +3045,7 @@
         "1615-AD25"
       ],
       "significant": null,
-      "comments_count": 65,
+      "comments_count": 66,
       "docket_id": "USCIS-2026-0562"
     },
     {
@@ -2850,7 +3159,7 @@
         "0910-AI70"
       ],
       "significant": false,
-      "comments_count": 620,
+      "comments_count": 637,
       "docket_id": "FDA-2018-N-4845"
     },
     {
@@ -3121,7 +3430,7 @@
         "2137-AF45"
       ],
       "significant": true,
-      "comments_count": 125,
+      "comments_count": 126,
       "docket_id": "PHMSA-2019-0091"
     },
     {
@@ -3262,7 +3571,7 @@
         "0970-AD47"
       ],
       "significant": null,
-      "comments_count": 832,
+      "comments_count": 876,
       "docket_id": "ACF-2026-0958"
     },
     {
@@ -3683,7 +3992,7 @@
         "2126-AC63"
       ],
       "significant": false,
-      "comments_count": 193,
+      "comments_count": 201,
       "docket_id": "FMCSA-2023-0257"
     },
     {
@@ -4070,7 +4379,7 @@
         "2120-AM44"
       ],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FAA-2026-9938"
     },
     {
@@ -4182,46 +4491,8 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "COE-2026-0100"
-    },
-    {
-      "title": "Horse Protection",
-      "type": "Proposed Rule",
-      "abstract": "We are extending the comment period for a proposed rule to revise the regulations promulgated under the Horse Protection Act (the November 2026 proposed rule). On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the Horse Protection Act regulations (the May 2024 Horse Protection final rule). The November 2026 proposed rule proposed to remove the provisions of the May 2024 Horse Protection final rule that have been vacated by court order and proposed to withdraw the remaining non- vacated provisions of the May 2024 Horse Protection final rule to ensure that the regulations afford due process and better align with the Act. It also proposed to amend the regulations by revising, among other things, the certification requirements for training and licensing of designated qualified persons (DQPs); enhancing DQP inspection procedures and the process for appealing APHIS inspections before any possible disqualification by management; and clarifying that if a horse is determined to be sore, it is disqualified from participating in the class in which the inspection took place and not the entire event. This action will allow interested persons additional time to prepare and submit comments.",
-      "document_number": "2026-24771",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24771.pdf",
-      "publication_date": "2026-12-07",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Animal and Plant Health Inspection Service",
-          "name": "Animal and Plant Health Inspection Service",
-          "id": 22,
-          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
-          "parent_id": 12,
-          "slug": "animal-and-plant-health-inspection-service"
-        }
-      ],
-      "comments_close_on": "2026-12-31",
-      "comment_url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
-      "effective_on": "2026-11-13",
-      "regulation_id_numbers": [
-        "0579-AE93"
-      ],
-      "significant": null,
-      "comments_count": 0,
-      "docket_id": "APHIS-2026-0067"
     },
     {
       "title": "Airworthiness Directives; Airbus SAS Airplanes",
@@ -4287,7 +4558,7 @@
         "2070-AL35"
       ],
       "significant": null,
-      "comments_count": 11,
+      "comments_count": 12,
       "docket_id": "EPA-HQ-OPPT-2023-0360"
     },
     {
@@ -4462,7 +4733,7 @@
         "0910-AI05"
       ],
       "significant": true,
-      "comments_count": 19,
+      "comments_count": 20,
       "docket_id": "FDA-2026-N-3565"
     },
     {
@@ -4500,7 +4771,7 @@
         "0584-AF17"
       ],
       "significant": true,
-      "comments_count": 34469,
+      "comments_count": 34988,
       "docket_id": "FNA-2026-0859"
     },
     {
@@ -4711,7 +4982,7 @@
         "1120-AB82"
       ],
       "significant": true,
-      "comments_count": 3371,
+      "comments_count": 3461,
       "docket_id": "DOJ-OAG-2026-0232"
     },
     {
@@ -4852,7 +5123,7 @@
         "0970-AD51"
       ],
       "significant": null,
-      "comments_count": 44,
+      "comments_count": 45,
       "docket_id": "ACF-2026-1057"
     },
     {
@@ -4984,7 +5255,7 @@
       "effective_on": null,
       "regulation_id_numbers": [],
       "significant": null,
-      "comments_count": 8,
+      "comments_count": 10,
       "docket_id": "NOAA-NMFS-2026-2278"
     },
     {
@@ -5015,44 +5286,6 @@
       "significant": null,
       "comments_count": 0,
       "docket_id": null
-    },
-    {
-      "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
-      "type": "Proposed Rule",
-      "abstract": "The Coast Guard is proposing to establish a safety zone during certain conditions for certain navigable waters of the Cooper and Wando River and Charleston Harbor. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards during all dead ship movement maneuvers in the port. This proposed rulemaking would prohibit persons and vessels from being in the safety zone unless specifically authorized by the Captain of the Port, Sector Charleston. We invite your comments on this proposed rulemaking.",
-      "document_number": "2026-24354",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24354/safety-zone-charleston-captain-of-the-port-zone-charleston-sc",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24354.pdf",
-      "publication_date": "2026-12-01",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
-          "name": "Homeland Security Department",
-          "id": 227,
-          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
-          "parent_id": null,
-          "slug": "homeland-security-department"
-        },
-        {
-          "raw_name": "Coast Guard",
-          "name": "Coast Guard",
-          "id": 53,
-          "url": "https://www.federalregister.gov/agencies/coast-guard",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/53",
-          "parent_id": 227,
-          "slug": "coast-guard"
-        }
-      ],
-      "comments_close_on": "2026-12-31",
-      "comment_url": "http://www.regulations.gov/commenton/USCG-2026-1261-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "1625-AA00"
-      ],
-      "significant": false,
-      "comments_count": 2,
-      "docket_id": "USCG-2026-1261"
     },
     {
       "title": "Firearms License Processes When Changing Control",
@@ -5091,44 +5324,6 @@
       "significant": null,
       "comments_count": 7,
       "docket_id": "ATF-2026-0430"
-    },
-    {
-      "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
-      "type": "Proposed Rule",
-      "abstract": "NOAA proposes to amend its regulations governing its review of state coastal zone management programs and National Estuarine Research Reserves and its regulations governing the Federal consistency requirement of the Coastal Zone Management Act. Regarding review, the proposed amendments would remove certain regulatory language to streamline the procedural requirements imposed by regulation and replace certain inaccurate and outdated references. Regarding Federal consistency, the proposed amendments would reflect and restore a proper understanding of the statutory language of \"consistent to the maximum extent practicable\" and thereby provide federal agencies greater flexibility to consider financial constraints when making consistency determinations. These proposed amendments are intended to promote administrative flexibility and efficiency and to ensure fidelity to the text of the Coastal Zone Management Act.",
-      "document_number": "2026-24348",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24348.pdf",
-      "publication_date": "2026-12-01",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF COMMERCE",
-          "name": "Commerce Department",
-          "id": 54,
-          "url": "https://www.federalregister.gov/agencies/commerce-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
-          "parent_id": null,
-          "slug": "commerce-department"
-        },
-        {
-          "raw_name": "National Oceanic and Atmospheric Administration",
-          "name": "National Oceanic and Atmospheric Administration",
-          "id": 361,
-          "url": "https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/361",
-          "parent_id": 54,
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-31",
-      "comment_url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "0648-BO54"
-      ],
-      "significant": null,
-      "comments_count": 6322,
-      "docket_id": "NOAA-NOS-2026-1718"
     },
     {
       "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
@@ -5337,7 +5532,7 @@
         "1018-BH36"
       ],
       "significant": false,
-      "comments_count": 80,
+      "comments_count": 81,
       "docket_id": "FWS-R3-ES-2026-4390"
     },
     {
@@ -5717,7 +5912,7 @@
         "2120-AA64"
       ],
       "significant": false,
-      "comments_count": 7,
+      "comments_count": 8,
       "docket_id": "FAA-2026-13834"
     },
     {
@@ -6077,7 +6272,7 @@
         "0938-AV88"
       ],
       "significant": null,
-      "comments_count": 33018,
+      "comments_count": 33534,
       "docket_id": "CMS-2026-3533"
     },
     {
@@ -6144,7 +6339,7 @@
         "1210-AC37"
       ],
       "significant": true,
-      "comments_count": 1665,
+      "comments_count": 1671,
       "docket_id": "EBSA-2026-0463"
     },
     {
@@ -6173,7 +6368,7 @@
         "2900-AS64"
       ],
       "significant": null,
-      "comments_count": 5,
+      "comments_count": 6,
       "docket_id": "VA-2026-VHA-0496"
     },
     {
@@ -6542,7 +6737,7 @@
         "1018-BJ02"
       ],
       "significant": null,
-      "comments_count": 3160,
+      "comments_count": 3180,
       "docket_id": "FWS-R8-ES-2026-2938"
     },
     {
@@ -6790,7 +6985,7 @@
         "2900-AS94"
       ],
       "significant": null,
-      "comments_count": 19,
+      "comments_count": 21,
       "docket_id": "VA-2026-VBA-0463"
     },
     {
@@ -6936,7 +7131,7 @@
         "0938-AV97"
       ],
       "significant": null,
-      "comments_count": 87,
+      "comments_count": 90,
       "docket_id": "CMS-2026-0826"
     },
     {
@@ -7124,7 +7319,7 @@
         "1205-AC29"
       ],
       "significant": null,
-      "comments_count": 1335,
+      "comments_count": 1339,
       "docket_id": "ETA-2026-0133"
     },
     {
@@ -7164,120 +7359,6 @@
       "significant": true,
       "comments_count": 14,
       "docket_id": "FDA-2025-N-2699"
-    },
-    {
-      "title": "Airworthiness Directives; Dassault Aviation Airplanes",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Dassault Aviation Model FALCON 6X airplanes. This proposed AD was prompted by a determination that new or more restrictive airworthiness limitations are necessary. This proposed AD would require revising the existing maintenance or inspection program, as applicable, to incorporate new or more restrictive airworthiness limitations. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-23229",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23229/airworthiness-directives-dassault-aviation-airplanes",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23229.pdf",
-      "publication_date": "2026-11-16",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-31",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-13815-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 3,
-      "docket_id": "FAA-2026-13815"
-    },
-    {
-      "title": "Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 C-1 and MBB-BK 117 C-2 helicopters with a certain air conditioning system installed in accordance with FAA Supplemental Type Certificate (STC) No. SR00601DE. This proposed AD was prompted by reports of corrosion on the condenser inlet duct, which caused the internal support wire helix to impinge the tail rotor (TR) drive shaft. This proposed AD would require repetitively inspecting the TR drive shaft; repetitively inspecting the exterior of the Air Comm Corporation (ACC) condenser duct assembly (duct assembly); repetitively inspecting (using a borescope) the interior of the ACC duct assembly; and depending on the results of these inspections, replacing certain parts. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-23213",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23213/airworthiness-directives-airbus-helicopters-deutschland-gmbh-ahd-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23213.pdf",
-      "publication_date": "2026-11-16",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-31",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-13816-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 3,
-      "docket_id": "FAA-2026-13816"
-    },
-    {
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2025-24-01, which applies to all Airbus Helicopters Model EC 155 B and EC 155 B1 helicopters. AD 2025-24-01 requires replacement of the jettisonable windows and seals on the sliding doors and fixed panels on the left-hand (LH) and right-hand (RH) sides and the installation of new labels. Since the FAA issued AD 2025-24-01, the manufacturer determined the applicable service information was missing procedures for the tinted windows. This proposed AD would require the same actions as AD 2025-24-01 and would additionally require new actions to include helicopters with the modification of tinted windows. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "document_number": "2026-23212",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23212/airworthiness-directives-airbus-helicopters",
-      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23212.pdf",
-      "publication_date": "2026-11-16",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF TRANSPORTATION",
-          "name": "Transportation Department",
-          "id": 492,
-          "url": "https://www.federalregister.gov/agencies/transportation-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
-          "parent_id": null,
-          "slug": "transportation-department"
-        },
-        {
-          "raw_name": "Federal Aviation Administration",
-          "name": "Federal Aviation Administration",
-          "id": 159,
-          "url": "https://www.federalregister.gov/agencies/federal-aviation-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/159",
-          "parent_id": 492,
-          "slug": "federal-aviation-administration"
-        }
-      ],
-      "comments_close_on": "2026-12-31",
-      "comment_url": "http://www.regulations.gov/commenton/FAA-2026-13814-0001",
-      "effective_on": null,
-      "regulation_id_numbers": [
-        "2120-AA64"
-      ],
-      "significant": false,
-      "comments_count": 5,
-      "docket_id": "FAA-2026-13814"
     },
     {
       "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
@@ -7352,7 +7433,7 @@
         "1219-AC22"
       ],
       "significant": null,
-      "comments_count": 61,
+      "comments_count": 62,
       "docket_id": "MSHA-2026-0200"
     },
     {
@@ -7464,7 +7545,7 @@
         "1004-AF53"
       ],
       "significant": null,
-      "comments_count": 71848,
+      "comments_count": 73047,
       "docket_id": "BLM-2026-0298"
     },
     {
@@ -7502,7 +7583,7 @@
         "0938-AW04"
       ],
       "significant": null,
-      "comments_count": 52545,
+      "comments_count": 59781,
       "docket_id": "CMS-2026-3631"
     },
     {
@@ -7540,7 +7621,7 @@
         "0938-AV83"
       ],
       "significant": null,
-      "comments_count": 40,
+      "comments_count": 41,
       "docket_id": "CMS-2026-2344"
     },
     {
@@ -7616,7 +7697,7 @@
         "0584-AE85"
       ],
       "significant": true,
-      "comments_count": 21,
+      "comments_count": 23,
       "docket_id": "FNA-2026-0595"
     },
     {
